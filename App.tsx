@@ -25,43 +25,48 @@ import { X, ChevronLeft, ChevronRight, MessageCircle } from 'lucide-react';
 // SEO Wrapper Component to handle route-based SEO
 const SEOHandler = () => {
   const location = useLocation();
-  let title = "Consultoría y Tecnología";
-  let description = "Soluciones integrales de ingeniería y construcción.";
+  let title = "Consultoría y Tecnología | KONTE Ingeniería";
+  let description = "Soluciones integrales de ingeniería estructural, licencias, infraestructura vial y desarrollo tecnológico OpenBIM.";
+  let keywords = "KONTE ingeniería, diseño estructural NSR-10, OpenBIM LOD 400, StructoPro, estaciones de servicio Colombia";
 
   // Basic route matching
   const path = location.pathname;
   if (path === '/') {
     title = "Konte Ingeniería | Consultoría estructural y construcción en Colombia";
-    description = "Konte Ingeniería ofrece consultoría estructural, construcción, gestión normativa ANI y soluciones digitales para proyectos en Colombia.";
+    description = "Konte Ingeniería ofrece consultoría estructural, construcción de estaciones de servicio, gestión normativa ANI y soluciones digitales OpenBIM para proyectos en Colombia.";
   } else if (path === '/nosotros') {
-    title = "Nosotros - Experiencia y Equipo";
-    description = "Conozca a KONTE. Más de 15 años de experiencia en ingeniería civil, infraestructura hospitalaria y soluciones técnicas especializadas.";
+    title = "Nosotros - Trayectoria y Cobertura Nacional | KONTE";
+    description = "Conozca a KONTE. Más de 26 años de experiencia en ingeniería civil, cobertura en Boyacá, Meta, Santander, Cundinamarca, Tolima, Casanare y soluciones digitales.";
   } else if (path === '/servicios') {
-    title = "Servicios de Ingeniería";
-    description = "Portafolio de servicios: Gestión normativa ANI, construcción hospitalaria, propiedad horizontal, estudios de suelos y topografía.";
+    title = "Servicios de Ingeniería y Tecnología | KONTE";
+    description = "Portafolio de servicios: Licencias NSR-10, gestión normativa ANI, estaciones de servicio, tanques industriales, StructoPro y transformación digital.";
   } else if (path === '/servicios/gestion-ani') {
-    title = "Gestión Normativa ANI y Licencias";
+    title = "Gestión Normativa ANI y Licencias | KONTE";
     description = "Expertos en permisos de ocupación de vía, trámites ante ANI e INVIAS y licenciamiento urbanístico para estaciones de servicio.";
   } else if (path === '/servicios/propiedad-horizontal') {
-    title = "Mantenimiento Propiedad Horizontal";
+    title = "Mantenimiento Propiedad Horizontal | KONTE";
     description = "Restauración de fachadas, impermeabilización de cubiertas y obras civiles para conjuntos residenciales y edificios.";
   } else if (path === '/servicios/fuel-shield') {
     title = "KONTE Fuel-Shield - Filtración Diésel";
     description = "Diagnóstico y limpieza de tanques de combustible. Micro-filtración y certificación ISO 4406 para protección de motores Euro VI.";
+  } else if (path === '/servicios/tecnologia') {
+    title = "Tecnología, Software e Innovación OpenBIM | KONTE Ingeniería";
+    description = "Avances tecnológicos KONTE y StructoPro: 73 módulos OpenBIM LOD 400, OpenSeesPy estilo SAP2000, exportación IFC4, planos DXF R2018, memorias DOCX/PDF, ERP civil e IA.";
+    keywords = "OpenBIM LOD 400 Colombia, StructoPro OpenSeesPy, automatización planos DXF IFC4, ingeniería de software civil Python, desarrollo web React KONTE, inteligencia artificial obra";
   } else if (path === '/proyectos') {
-    title = "Proyectos Realizados";
-    description = "Galería de proyectos KONTE: Estaciones de servicio, infraestructura clínica, reforzamiento estructural y obras civiles a nivel nacional.";
+    title = "Proyectos Realizados | KONTE Ingeniería";
+    description = "Galería de proyectos KONTE: Estaciones de servicio, puentes Bailey CCP-14, cabañas alpinas NSR-10, infraestructura clínica y obras civiles a nivel nacional.";
   } else if (path === '/contacto') {
-    title = "Contáctenos";
-    description = "Póngase en contacto con nuestros ingenieros. Cotizaciones y asesoría técnica en Duitama, Boyacá y toda Colombia.";
+    title = "Contáctenos | KONTE Ingeniería";
+    description = "Póngase en contacto con nuestros ingenieros. Cotizaciones y asesoría técnica en Duitama, Boyacá, Meta, Santander y toda Colombia.";
   } else if (path === '/servicios/structopro') {
-    title = "StructoPro - Cálculo Estructural en Línea | KONTE";
-    description = "La plataforma profesional de diseño y cálculo estructural. Genera planos DXF y memorias DOCX bajo norma NSR-10 directamente en el navegador.";
+    title = "StructoPro - Suite de Cálculo Estructural OpenBIM | KONTE";
+    description = "La plataforma profesional de diseño y cálculo estructural bajo 14 normas. Genera planos DXF R2018, modelos IFC4 LOD 400 y memorias DOCX/PDF directamente en el navegador.";
   } else if (path === '/servicios/construccion-estaciones-servicio') {
     title = "Construcción de Estaciones de Servicio en Colombia | Konte Ingeniería";
-    description = "Expertos en diseño y construcción de Estaciones de Servicio (EDS) en Colombia. Cumplimiento Resolución 1361, 716, permisos ANI, e ingeniería llave en mano.";
+    description = "Expertos en diseño y construcción de Estaciones de Servicio (EDS) en Colombia. Cumplimiento Resolución 1361, 716, permisos ANI e ingeniería llave en mano.";
   } else if (path === '/dashboard') {
-    title = "Panel de Cliente";
+    title = "Panel de Cliente | KONTE";
     description = "Área privada para clientes KONTE. Gestión de proyectos y documentos.";
   } else if (path === '/spae') {
     title = "Portal de Seguimiento SPAE | KONTE";
@@ -74,7 +79,14 @@ const SEOHandler = () => {
       return null;
   }
 
-  return <SEO title={title} description={description} />;
+  return (
+    <SEO
+      title={title}
+      description={description}
+      keywords={keywords}
+      url={`https://www.konteingenieria.com${path === '/' ? '/' : path}`}
+    />
+  );
 };
 
 const App: React.FC = () => {

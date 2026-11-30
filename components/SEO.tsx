@@ -5,45 +5,54 @@ interface SEOProps {
   description: string;
   keywords?: string;
   image?: string;
+  url?: string;
 }
 
-const SEO: React.FC<SEOProps> = ({ title, description, keywords, image }) => {
+const upsertMeta = (attrName: 'name' | 'property', attrValue: string, content: string) => {
+  let el = document.querySelector(`meta[${attrName}="${attrValue}"]`);
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attrName, attrValue);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
+};
+
+const SEO: React.FC<SEOProps> = ({ title, description, keywords, image, url }) => {
   useEffect(() => {
-    // Update Title
     document.title = title;
 
-    // Update Meta Description
-    let metaDescription = document.querySelector('meta[name="description"]');
-    if (!metaDescription) {
-      metaDescription = document.createElement('meta');
-      metaDescription.setAttribute('name', 'description');
-      document.head.appendChild(metaDescription);
-    }
-    metaDescription.setAttribute('content', description);
+    upsertMeta('name', 'description', description);
+    upsertMeta('property', 'og:title', title);
+    upsertMeta('property', 'og:description', description);
+    upsertMeta('name', 'twitter:title', title);
+    upsertMeta('name', 'twitter:description', description);
 
-    // Update Keywords
     if (keywords) {
-      let metaKeywords = document.querySelector('meta[name="keywords"]');
-      if (!metaKeywords) {
-        metaKeywords = document.createElement('meta');
-        metaKeywords.setAttribute('name', 'keywords');
-        document.head.appendChild(metaKeywords);
-      }
-      metaKeywords.setAttribute('content', keywords);
+      upsertMeta('name', 'keywords', keywords);
     }
 
-    // Update OG Image
     if (image) {
-      let metaImage = document.querySelector('meta[property="og:image"]');
-      if (!metaImage) {
-        metaImage = document.createElement('meta');
-        metaImage.setAttribute('property', 'og:image');
-        document.head.appendChild(metaImage);
-      }
-      metaImage.setAttribute('content', image);
+      upsertMeta('property', 'og:image', image);
+      upsertMeta('name', 'twitter:image', image);
     }
 
-  }, [title, description, keywords, image]);
+    const canonicalUrl =
+      url ||
+      (typeof window !== 'undefined'
+        ? `https://www.konteingenieria.com${window.location.pathname === '/' ? '/' : window.location.pathname}`
+        : 'https://www.konteingenieria.com/');
+
+    upsertMeta('property', 'og:url', canonicalUrl);
+
+    let linkCanonical = document.querySelector('link[rel="canonical"]');
+    if (!linkCanonical) {
+      linkCanonical = document.createElement('link');
+      linkCanonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(linkCanonical);
+    }
+    linkCanonical.setAttribute('href', canonicalUrl);
+  }, [title, description, keywords, image, url]);
 
   return null;
 };

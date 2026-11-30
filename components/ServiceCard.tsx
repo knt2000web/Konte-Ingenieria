@@ -38,8 +38,18 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, openLightbox }) => {
   // Specific styles for StructoPro (id '8')
   const isStructo = service.id === '8';
   
-  // Specific badges and CTA for ANI (id '9')
+  // Specific badges and CTA for ANI (id '9') and Tech (id '7')
   const isANI = service.id === '9';
+  const isTech = service.id === '7';
+
+  const serviceRouteMap: Record<string, string> = {
+    '1': '/servicios/gestion-ani',
+    '5': '/servicios/propiedad-horizontal',
+    '7': '/servicios/tecnologia',
+    '8': '/servicios/structopro',
+    '9': '/servicios/construccion-estaciones-servicio',
+  };
+  const targetRoute = serviceRouteMap[service.id] || '/servicios';
 
   return (
     <div className={`rounded-xl shadow-lg overflow-hidden group hover:shadow-2xl transition-all duration-300 border-2 flex flex-col h-full ${isStructo ? 'border-amber-400/40 hover:border-amber-400/70 bg-[#0a1122]' : 'bg-white dark:bg-gray-800 border-primary/10 dark:border-blue-500/20'}`}>
@@ -131,10 +141,10 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, openLightbox }) => {
         )}
 
         <button
-          onClick={() => navigate(isStructo ? '/servicios/structopro' : isANI ? '/servicios/gestion-ani' : '/servicios')}
+          onClick={() => navigate(targetRoute)}
           className={`w-full py-3 rounded-lg font-bold transition-all text-sm uppercase tracking-wide shadow-md ${isStructo ? 'bg-amber-400 text-slate-900 hover:bg-amber-500' : 'bg-primary dark:bg-blue-600 text-white hover:bg-secondary dark:hover:bg-blue-700'}`}
         >
-          {isStructo ? 'Conocer soluciones digitales' : isANI ? 'Conocer experiencia normativa' : 'VER DETALLES COMPLETOS'}
+          {isStructo ? 'Conocer soluciones digitales' : isTech ? 'Ver avances y tecnología' : isANI ? 'Conocer experiencia normativa' : 'VER DETALLES COMPLETOS'}
         </button>
       </div>
     </div>

@@ -81,6 +81,31 @@ export const SERVICES: Service[] = [
     icon: 'laptop_chromebook'
   },
   {
+    id: '7',
+    category: 'TRANSFORMACIÓN DIGITAL',
+    title: 'Tecnología, OpenBIM e Innovación Digital',
+    description: 'Resumen de avances tecnológicos e ingeniería de software: ecosistema StructoPro OpenBIM (73 módulos y 28 motores SSOT LOD 400), conversión CAD a IFC4, análisis OpenSeesPy, ERP civil, web React e IA aplicada.',
+    image: '/images/projects/cad_to_bim_clear_composite.jpg',
+    images: [
+      '/images/projects/cad_to_bim_clear_composite.jpg',
+      '/images/projects/structopro_oficinas_lod400.jpg',
+      '/images/projects/06_EDS_Guamal_Panoramica_Vial_4K.png'
+    ],
+    features: [
+      '73 Módulos y 28 Motores SSOT LOD 400',
+      'Automatización CAD 2D a OpenBIM IFC4',
+      'Memorias DOCX/PDF y Planos DXF R2018',
+      'Desarrollo Web, ETL e IA Empresarial'
+    ],
+    detailedFeatures: [
+      { title: "Ecosistema StructoPro OpenBIM", desc: "73 módulos y 28 paquetes desacoplados con motores OpenSeesPy, despiece LOD 400 y exportación nativa IFC4." },
+      { title: "CAD a OpenBIM (IFC4)", desc: "Conversión algorítmica de planimetría DWG/DXF en modelos 3D georreferenciados MAGNA-SIRGAS y cubicación 5D." },
+      { title: "Documentación Automática Curadurías", desc: "Emisión dual DOCX/PDF en Python puro, planos DXF R2018 con rótulo ICONTEC y presupuestos APU Nivel 4." },
+      { title: "Web Full-Stack, ETL e IA", desc: "Plataformas web React + TypeScript, bitácoras asistidas por IA, tableros EVM y extracción automatizada de datos." }
+    ],
+    icon: 'terminal'
+  },
+  {
     id: '9',
     category: 'INFRAESTRUCTURA ESPECIALIZADA',
     title: 'Experiencia en gestión normativa y trámites técnicos',
