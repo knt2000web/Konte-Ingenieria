@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import StructoProAnimatedLogo from '../components/StructoProAnimatedLogo';
+import StructoProVideoGallery from '../components/StructoProVideoGallery';
 import {
   MessageCircle, ShieldAlert, Calculator, FileText, Box, Ruler, BarChart3,
   Layers, Zap, ArrowRight, CheckCircle2, ShieldCheck,
@@ -260,8 +262,16 @@ const MODULES: Module[] = [
     solves: "Diseño estructural de fosos de elevadores enterrados bajo nivel freático y cargas dinámicas de amortiguador.",
     verifies: "Flotación (up-lift), impermeabilización, empuje hidrostático y punzonamiento por impacto de pistón.",
     delivers: "Plano de despiece de losa y muros de foso con sellado waterstop.", forWho: "Constructores de edificios residenciales y comerciales con sótanos.", tags: ["Hidrostático", "Ascensores"] },
+  { icon: <IconLayers/>, title: "Recalce de Zapatas con Pilotes", desc: "Collar de refuerzo, sobrelosa, pilotes perforados y dowels epóxicos.", path: "Recalce_Zapatas_Pilotes_OpenBIM", category: "Cimentaciones",
+    solves: "Reforzamiento de zapatas existentes sobrecargadas sin demoler mediante collar perimetral, sobrelosa, pilotes y anclajes epóxicos.",
+    verifies: "Punzonamiento SLS/ULS en columna y pilotes (bo + lambda_s), corte-fricción ACI §22.9 y anclaje §16.4 en lote multi-nodo.",
+    delivers: "Conteo de cartuchos de resina epóxica de 300 ml, planos DXF, modelo IFC4 y presupuesto APU Nivel 4.", forWho: "Ingenieros de rehabilitación estructural, reforzamiento sísmico y ampliación de cargas.", tags: ["Dowels Epóxicos", "Lote CSV", "IFC4"] },
 
   // ── INFRAESTRUCTURA & PUENTES
+  { icon: <IconRows/>, title: "Cárcamos y Cubiertas Voladizo", desc: "Fosas estancas ACI 350 C3-S3 y celosías metálicas cantilever 8.50 m.", path: "Carcamos_y_Cubiertas", category: "Infraestructura & Puentes",
+    solves: "Diseño integral de cárcamos estancos bajo nivel freático alto y cubierta metálica en voladizo para vehículos pesados.",
+    verifies: "Empuje K0 y flotación (ACI 350), modelo 3D OpenSeesPy ante granizo (NSR-10 B.4.4.1) y zapatas medianeras de contrapeso.",
+    delivers: "5 pliegos ICONTEC, planos DXF de uniones A325, modelo OpenBIM IFC4, memorias Word/PDF y APU Nivel 4.", forWho: "Centros de lubricación pesada, estaciones de servicio e infraestructura vial.", tags: ["ACI 350", "OpenSeesPy", "Voladizo"] },
   { icon: <IconBridge/>, title: "Puentes Bailey / Acrow", desc: "Puentes metálicos modulares CCP-14 e Invías. Configuraciones SS a TD.", path: "Puentes_Bailey", category: "Infraestructura & Puentes",
     solves: "Modelado y dimensionamiento integral de puentes metálicos modulares de emergencia y definitivos para vías nacionales y terciarias.",
     verifies: "Líneas de influencia camión C-40-95 y militar, deflexión L/800, nariz de lanzamiento y combinaciones CCP-14 / AASHTO LRFD.",
@@ -396,11 +406,19 @@ const HexIcon = ({ children, gold = true }: { children: React.ReactNode; gold?: 
 const ServiceStructoPro: React.FC<ServiceStructoProProps> = ({ openLightbox }) => {
   const [selectedModule, setSelectedModule] = useState<Module | null>(null);
   const [activeCategory, setActiveCategory] = useState<string>('Todos');
+  const location = useLocation();
 
   useEffect(() => {
-    window.scrollTo(0, 0);
     document.title = 'StructoPro — Suite de Ingeniería Estructural | KONTE';
-  }, []);
+    if (location.hash) {
+      const targetEl = document.getElementById(location.hash.replace('#', ''));
+      if (targetEl) {
+        setTimeout(() => targetEl.scrollIntoView({ behavior: 'smooth' }), 80);
+        return;
+      }
+    }
+    window.scrollTo(0, 0);
+  }, [location.hash]);
 
   const displayedModules = activeCategory === 'Todos'
     ? MODULES
@@ -713,6 +731,9 @@ const ServiceStructoPro: React.FC<ServiceStructoProProps> = ({ openLightbox }) =
           </div>
         </div>
       </section>
+
+      {/* ── VIDEOTECA Y EXPLICACIÓN TÉCNICA POR MÓDULO (EP. 01 AL 12) ── */}
+      <StructoProVideoGallery mode="full" />
 
       {/* ── MÓDULOS ESPECIALIZADOS Y CORPORATIVOS (ACCESO POR SOLICITUD) ── */}
       <section className="py-20 bg-[#060c1d] border-t border-[rgba(20,88,245,0.2)]">

@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X, User, Search, Phone, Sun, Moon, Zap, ArrowRight } from 'lucide-react';
 import { SERVICES, PROJECTS } from '../constants';
+import { STRUCTOPRO_EPISODES } from '../structoproEpisodes';
 
 interface NavbarProps {
   currentPage?: any;
@@ -142,10 +143,18 @@ const Navbar: React.FC<NavbarProps> = ({ onLoginClick, isLoggedIn, isDarkMode, t
       };
     });
 
+    const episodeItems: SearchItem[] = STRUCTOPRO_EPISODES.map((ep) => ({
+      title: `${ep.epNumber}: ${ep.shortTitle}`,
+      subtitle: ep.shortSummary,
+      category: `Video Demo · ${ep.category}`,
+      path: '/servicios/structopro#videoteca',
+      keywords: `video demo episodio ${ep.epNumber} ${ep.title} ${ep.moduleName} ${ep.normativeScope} ${ep.calculations.join(' ')} ${ep.deliverables.join(' ')}`,
+    }));
+
     // Deduplicate by path + title
     const seen = new Set<string>();
     const combined: SearchItem[] = [];
-    for (const item of [...corePages, ...serviceItems, ...projectItems]) {
+    for (const item of [...corePages, ...serviceItems, ...projectItems, ...episodeItems]) {
       const key = `${item.path}|${item.title}`;
       if (!seen.has(key)) {
         seen.add(key);

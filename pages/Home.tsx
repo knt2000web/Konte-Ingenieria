@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { SERVICES, PROJECTS } from '../constants';
 import ServiceCard from '../components/ServiceCard';
+import StructoProVideoGallery from '../components/StructoProVideoGallery';
 import { ArrowRight, CheckCircle, Award, Users, Globe, ZoomIn, Calculator, FileText, Box, Ruler, BarChart3, Layers, TreePine, Zap, CheckCircle2 } from 'lucide-react';
 
 interface HomeProps {
@@ -853,6 +854,10 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
           ))}
         </div>
       </section>
+
+      {/* ── SERIE TÉCNICA STRUCTOPRO (EP. 01 AL 12) EN PORTADA ────── */}
+      <StructoProVideoGallery mode="showcase" />
+
       {/* ========== EXPERIENCIA EN LICENCIAS ========== */}
       {/* Licencias de Construcción & Consultoría Técnica NSR-10 */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 border-t border-gray-100 dark:border-gray-800">
