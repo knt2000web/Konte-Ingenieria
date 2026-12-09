@@ -302,6 +302,28 @@ export const PROJECTS: Project[] = [
     seoKeywords: 'Cabaña Alpina Duitama, Chalet A-Frame Boyacá, Estructuras Mixtas NSR-10 DES, OpenSeesPy AISC 360-16, OpenBIM IFC4 LOD 400, Renders Blender Cycles 4K'
   },
   {
+    id: '2026-carcamo-duitama',
+    title: 'Cárcamos Estancos y Cubierta en Voladizo 8.50 m',
+    location: 'Duitama, Boyacá',
+    type: 'Infraestructura Industrial y Estructuras',
+    year: '2026',
+    image: '/images/projects/carcamo_cubierta_duitama_panoramica.jpg',
+    images: [
+      '/images/projects/carcamo_cubierta_duitama_panoramica.jpg',
+      '/images/projects/carcamo_cubierta_duitama_bahias_fosa.jpg',
+      '/images/projects/carcamo_cubierta_duitama_cantilever.jpg',
+      '/images/projects/carcamo_cubierta_duitama_rayosx_lod400.jpg',
+      '/images/projects/carcamo_cubierta_duitama_bim_inferior_lod400.jpg'
+    ],
+    status: 'Completed',
+    area: '8.50 m Voladizo · 2 Bahías',
+    description: 'Diseño estructural, geotécnico y OpenBIM IFC4 LOD 400 de 2 cárcamos estancos ACI 350 para tractomulas C3-S3, piso industrial MR=4.2 MPa y cubierta metálica cantilever de 8.50 x 12.00 m en Duitama.',
+    slug: 'carcamo-cubierta-voladizo-duitama',
+    seoH1: 'Cárcamos de Lubricación Pesada y Cubierta en Voladizo 8.50 m en Duitama',
+    fullDescription: 'Consultoría estructural, geotécnica y modelado OpenBIM IFC4 LOD 400 desarrollada en Duitama, Boyacá, para centro de lubricación de carga pesada (tractomulas CCP-14 C3-S3). El proyecto integró el cálculo en OpenSeesPy con efectos P-Delta de una cubierta metálica cantilever de 8.50 x 12.00 m (115.80 m²) apoyada exclusivamente sobre 3 columnas en celosía de doble ángulo ASTM A36 cimentadas sobre zapatas medianeras de contrapeso (FS volcamiento 2.11). En infraestructura subterránea se diseñaron 2 cárcamos estancos en concreto reforzado ACI 350 (6.00 x 1.00 x 1.50 m) verificados frente a empujes de suelo K0, flotación (FS = 1.94) y carga vehicular pesada, acompañados de losa rígida industrial e=200 mm (MR = 4.2 MPa), red eléctrica RETIE IP66/IK10 de 21 luminarias, drenaje pluvial, cartilla de despiece NTC 2289, planos ICONTEC, presupuesto APU Nivel 4 y renders Blender Cycles.',
+    seoKeywords: 'Cárcamo Lubricación Pesada Duitama, Cubierta Voladizo 8.50 m, Concreto Estanco ACI 350, OpenSeesPy AISC 360, OpenBIM LOD 400 Boyacá, Cimentación Contrapeso NSR-10'
+  },
+  {
     id: '8',
     title: 'EDS El Triángulo',
     location: 'Duitama, Boyacá',

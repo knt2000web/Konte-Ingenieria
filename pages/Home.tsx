@@ -20,7 +20,9 @@ const SCROLL_IMAGES = [
   '/images/projects/cad_to_bim_clear_composite.jpg',
   '/images/projects/cabana_tato_rayosx_lod400_4k.jpg',
   '/images/projects/tanque_industrial_master.jpg',
-  '/images/projects/cad_to_bim_carriles_lod400.jpg'
+  '/images/projects/cad_to_bim_carriles_lod400.jpg',
+  '/images/projects/carcamo_cubierta_duitama_panoramica.jpg',
+  '/images/projects/carcamo_cubierta_duitama_rayosx_lod400.jpg'
 ];
 
 // Sub-services labels for ALT text
@@ -34,7 +36,9 @@ const SCROLL_LABELS = [
   'Conversor CAD a OpenBIM IFC (LOD 400)',
   'Auditoría Rayos X BIM LOD 400 Cabaña A-Frame',
   'Tanques de Almacenamiento AWWA D103',
-  'Pavimentos Multicapa y Accesos Viales 5D'
+  'Pavimentos Multicapa y Accesos Viales 5D',
+  'Cárcamos Estancos y Cubierta Cantilever 8.50 m (Duitama)',
+  'Auditoría Estructural OpenBIM LOD 400 Cárcamos Duitama'
 ];
 
 // Sub-services specific data for animation for Service 3
@@ -615,43 +619,8 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
           </button>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {/* Proyecto 1: Puentes Bailey */}
-          <div 
-            onClick={() => navigate('/proyectos/diseno-estructural-puentes-bailey')}
-            className="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700 flex flex-col cursor-pointer"
-          >
-            <div className="relative h-52 overflow-hidden">
-              <img 
-                src="/images/projects/puente_bailey_4k.jpg" 
-                alt="Diseño Estructural de Puentes Bailey" 
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-              />
-              <div className="absolute top-3 left-3 bg-blue-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
-                Norma CCP-14
-              </div>
-              <div className="absolute top-3 right-3 bg-slate-900/80 backdrop-blur-sm text-slate-200 text-[10px] font-semibold px-2 py-0.5 rounded">
-                Tolima
-              </div>
-            </div>
-            <div className="p-5 flex flex-col flex-grow">
-              <span className="text-[10px] font-bold text-primary dark:text-blue-400 uppercase tracking-widest mb-1">
-                Infraestructura Vial
-              </span>
-              <h3 className="text-base font-bold text-gray-900 dark:text-white leading-snug mb-2 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
-                Diseño Estructural de Puentes Bailey
-              </h3>
-              <p className="text-xs text-gray-500 dark:text-gray-400 line-clamp-3 mb-4 leading-relaxed flex-grow">
-                Modelado OpenBIM LOD 400, cálculo sismorresistente bajo norma CCP-14, estribos de concreto y despiece de armaduras para puente de 42 m de luz.
-              </p>
-              <div className="pt-3 border-t border-gray-100 dark:border-gray-700 flex items-center justify-between text-xs font-bold text-primary dark:text-blue-400">
-                <span>Ver Detalles</span>
-                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-              </div>
-            </div>
-          </div>
-
-          {/* Proyecto 2: EDS Guamal */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {/* Proyecto 1: EDS Guamal */}
           <div 
             onClick={() => navigate('/proyectos/eds-guamal-infraestructura-vial')}
             className="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700 flex flex-col cursor-pointer"
@@ -686,7 +655,112 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
             </div>
           </div>
 
-          {/* Proyecto 3: Tanques de Almacenamiento */}
+          {/* Proyecto 2: Cárcamos Estancos y Cubierta 8.50 m Duitama */}
+          <div 
+            onClick={() => navigate('/proyectos/carcamo-cubierta-voladizo-duitama')}
+            className="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700 flex flex-col cursor-pointer"
+          >
+            <div className="relative h-52 overflow-hidden">
+              <img 
+                src="/images/projects/carcamo_cubierta_duitama_panoramica.jpg" 
+                alt="Cárcamos Estancos y Cubierta en Voladizo 8.50 m Duitama" 
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+              />
+              <div className="absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
+                ACI 350 · P-Delta
+              </div>
+              <div className="absolute top-3 right-3 bg-slate-900/80 backdrop-blur-sm text-slate-200 text-[10px] font-semibold px-2 py-0.5 rounded">
+                Duitama, Boyacá
+              </div>
+            </div>
+            <div className="p-5 flex flex-col flex-grow">
+              <span className="text-[10px] font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-widest mb-1">
+                Infraestructura Industrial
+              </span>
+              <h3 className="text-base font-bold text-gray-900 dark:text-white leading-snug mb-2 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
+                Cárcamos y Cubierta Voladizo 8.50 m
+              </h3>
+              <p className="text-xs text-gray-500 dark:text-gray-400 line-clamp-3 mb-4 leading-relaxed flex-grow">
+                2 cárcamos estancos ACI 350 para tractomulas C3-S3, cubierta cantilever de 8.50 x 12.00 m en celosía ASTM A36 y gemelo OpenBIM IFC4 LOD 400.
+              </p>
+              <div className="pt-3 border-t border-gray-100 dark:border-gray-700 flex items-center justify-between text-xs font-bold text-primary dark:text-blue-400">
+                <span>Ver Detalles</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+          </div>
+
+          {/* Proyecto 3: Cabaña Tato */}
+          <div 
+            onClick={() => navigate('/proyectos/cabana-campestre-estilo-suizo')}
+            className="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700 flex flex-col cursor-pointer"
+          >
+            <div className="relative h-52 overflow-hidden">
+              <img 
+                src="/images/projects/cabana_tato_frontal_via_4k.jpg" 
+                alt="Cabaña Alpina A-Frame 3 Niveles OpenBIM LOD 400" 
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+              />
+              <div className="absolute top-3 left-3 bg-purple-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
+                Arquitectura BIM
+              </div>
+              <div className="absolute top-3 right-3 bg-slate-900/80 backdrop-blur-sm text-slate-200 text-[10px] font-semibold px-2 py-0.5 rounded">
+                Duitama, Boyacá
+              </div>
+            </div>
+            <div className="p-5 flex flex-col flex-grow">
+              <span className="text-[10px] font-bold text-purple-600 dark:text-purple-400 uppercase tracking-widest mb-1">
+                Estructuras Especiales
+              </span>
+              <h3 className="text-base font-bold text-gray-900 dark:text-white leading-snug mb-2 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
+                Cabaña Alpina A-Frame en 3 Niveles
+              </h3>
+              <p className="text-xs text-gray-500 dark:text-gray-400 line-clamp-3 mb-4 leading-relaxed flex-grow">
+                Cálculo no lineal OpenSeesPy NSR-10 DES y gemelo digital OpenBIM IFC4 LOD 400: pórticos HSS, cerchas Warren y ménsulas C.11.8 en Duitama.
+              </p>
+              <div className="pt-3 border-t border-gray-100 dark:border-gray-700 flex items-center justify-between text-xs font-bold text-primary dark:text-blue-400">
+                <span>Ver Detalles</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+          </div>
+
+          {/* Proyecto 4: Puentes Bailey */}
+          <div 
+            onClick={() => navigate('/proyectos/diseno-estructural-puentes-bailey')}
+            className="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700 flex flex-col cursor-pointer"
+          >
+            <div className="relative h-52 overflow-hidden">
+              <img 
+                src="/images/projects/puente_bailey_4k.jpg" 
+                alt="Diseño Estructural de Puentes Bailey" 
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+              />
+              <div className="absolute top-3 left-3 bg-blue-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
+                Norma CCP-14
+              </div>
+              <div className="absolute top-3 right-3 bg-slate-900/80 backdrop-blur-sm text-slate-200 text-[10px] font-semibold px-2 py-0.5 rounded">
+                Tolima
+              </div>
+            </div>
+            <div className="p-5 flex flex-col flex-grow">
+              <span className="text-[10px] font-bold text-primary dark:text-blue-400 uppercase tracking-widest mb-1">
+                Infraestructura Vial
+              </span>
+              <h3 className="text-base font-bold text-gray-900 dark:text-white leading-snug mb-2 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
+                Diseño Estructural de Puentes Bailey
+              </h3>
+              <p className="text-xs text-gray-500 dark:text-gray-400 line-clamp-3 mb-4 leading-relaxed flex-grow">
+                Modelado OpenBIM LOD 400, cálculo sismorresistente bajo norma CCP-14, estribos de concreto y despiece de armaduras para puente de 42 m de luz.
+              </p>
+              <div className="pt-3 border-t border-gray-100 dark:border-gray-700 flex items-center justify-between text-xs font-bold text-primary dark:text-blue-400">
+                <span>Ver Detalles</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+          </div>
+
+          {/* Proyecto 5: Tanques de Almacenamiento */}
           <div 
             onClick={() => navigate('/servicios')}
             className="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700 flex flex-col cursor-pointer"
@@ -721,36 +795,36 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
             </div>
           </div>
 
-          {/* Proyecto 4: Cabaña Tato */}
+          {/* Proyecto 6: Edificaciones Multi-Piso Curadurías */}
           <div 
-            onClick={() => navigate('/proyectos/cabana-campestre-estilo-suizo')}
+            onClick={() => navigate('/servicios/structopro')}
             className="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700 flex flex-col cursor-pointer"
           >
             <div className="relative h-52 overflow-hidden">
               <img 
-                src="/images/projects/cabana_tato_frontal_via_4k.jpg" 
-                alt="Cabaña Alpina A-Frame 3 Niveles OpenBIM LOD 400" 
+                src="/images/projects/structopro_oficinas_lod400.jpg" 
+                alt="Edificaciones Multi-Piso OpenBIM NSR-10" 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
               />
-              <div className="absolute top-3 left-3 bg-purple-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
-                Arquitectura BIM
+              <div className="absolute top-3 left-3 bg-cyan-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
+                NSR-10 · +10 Curadurías
               </div>
               <div className="absolute top-3 right-3 bg-slate-900/80 backdrop-blur-sm text-slate-200 text-[10px] font-semibold px-2 py-0.5 rounded">
-                Duitama, Boyacá
+                StructoPro
               </div>
             </div>
             <div className="p-5 flex flex-col flex-grow">
-              <span className="text-[10px] font-bold text-purple-600 dark:text-purple-400 uppercase tracking-widest mb-1">
-                Estructuras Especiales
+              <span className="text-[10px] font-bold text-cyan-600 dark:text-cyan-400 uppercase tracking-widest mb-1">
+                Software & Consultoría
               </span>
               <h3 className="text-base font-bold text-gray-900 dark:text-white leading-snug mb-2 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
-                Cabaña Alpina A-Frame en 3 Niveles
+                Edificaciones Multi-Piso OpenBIM
               </h3>
               <p className="text-xs text-gray-500 dark:text-gray-400 line-clamp-3 mb-4 leading-relaxed flex-grow">
-                Cálculo no lineal OpenSeesPy NSR-10 DES y gemelo digital OpenBIM IFC4 LOD 400: pórticos HSS, cerchas Warren y ménsulas C.11.8 en Duitama.
+                Sistemas aporticados y duales con pantallas C.21.9, control de derivas, geotecnia y planos DXF/IFC aprobados en más de 10 proyectos de curaduría.
               </p>
               <div className="pt-3 border-t border-gray-100 dark:border-gray-700 flex items-center justify-between text-xs font-bold text-primary dark:text-blue-400">
-                <span>Ver Detalles</span>
+                <span>Explorar StructoPro</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
             </div>
