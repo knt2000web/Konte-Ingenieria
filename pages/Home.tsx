@@ -14,11 +14,11 @@ const SCROLL_IMAGES = [
   '/images/projects/puente_bailey_4k.jpg',
   '/images/projects/canopy_guamal_lod400.jpg',
   '/images/projects/structopro_oficinas_lod400.jpg',
-  '/images/projects/cabana_tato_exterior_angular_4k.jpg',
+  '/images/projects/cabana_tato_frontal_via_4k.jpg',
   '/images/projects/puente_bailey_monograph.jpg',
   '/images/projects/eds_guamal_estacion.jpg',
   '/images/projects/cad_to_bim_clear_composite.jpg',
-  '/images/projects/cabana_tato_nocturno_glow_4k.jpg',
+  '/images/projects/cabana_tato_rayosx_lod400_4k.jpg',
   '/images/projects/tanque_industrial_master.jpg',
   '/images/projects/cad_to_bim_carriles_lod400.jpg'
 ];
@@ -28,11 +28,11 @@ const SCROLL_LABELS = [
   'Diseño Estructural Puentes Bailey CCP-14',
   'Canopy Metálico en Voladizo Grandes Luces',
   'Edificaciones Multi-Piso en Concreto LOD 400',
-  'Cabaña Campestre Estilo Suizo NSR-10',
+  'Cabaña Alpina A-Frame OpenBIM LOD 400 (Duitama)',
   'Monografía Técnica Puentes OpenBIM LOD 400',
   'EDS Guamal - Infraestructura y Accesos Viales',
   'Conversor CAD a OpenBIM IFC (LOD 400)',
-  'Visualización Arquitectónica 3D Fotorrealista',
+  'Auditoría Rayos X BIM LOD 400 Cabaña A-Frame',
   'Tanques de Almacenamiento AWWA D103',
   'Pavimentos Multicapa y Accesos Viales 5D'
 ];
@@ -728,15 +728,15 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
           >
             <div className="relative h-52 overflow-hidden">
               <img 
-                src="/images/projects/cabana_tato_exterior_angular_4k.jpg" 
-                alt="Cabaña Campestre Estilo Suizo" 
+                src="/images/projects/cabana_tato_frontal_via_4k.jpg" 
+                alt="Cabaña Alpina A-Frame 3 Niveles OpenBIM LOD 400" 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
               />
               <div className="absolute top-3 left-3 bg-purple-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
-                Arquitectura
+                Arquitectura BIM
               </div>
               <div className="absolute top-3 right-3 bg-slate-900/80 backdrop-blur-sm text-slate-200 text-[10px] font-semibold px-2 py-0.5 rounded">
-                Campestre
+                Duitama, Boyacá
               </div>
             </div>
             <div className="p-5 flex flex-col flex-grow">
@@ -744,10 +744,10 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
                 Estructuras Especiales
               </span>
               <h3 className="text-base font-bold text-gray-900 dark:text-white leading-snug mb-2 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
-                Chalet Suizo A-Frame en 3 Niveles
+                Cabaña Alpina A-Frame en 3 Niveles
               </h3>
               <p className="text-xs text-gray-500 dark:text-gray-400 line-clamp-3 mb-4 leading-relaxed flex-grow">
-                Diseño arquitectónico y cálculo estructural NSR-10 para chalet de montaña, estructura mixta acero-concreto y cimentación en ladera.
+                Cálculo no lineal OpenSeesPy NSR-10 DES y gemelo digital OpenBIM IFC4 LOD 400: pórticos HSS, cerchas Warren y ménsulas C.11.8 en Duitama.
               </p>
               <div className="pt-3 border-t border-gray-100 dark:border-gray-700 flex items-center justify-between text-xs font-bold text-primary dark:text-blue-400">
                 <span>Ver Detalles</span>

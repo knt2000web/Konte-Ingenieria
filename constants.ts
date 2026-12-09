@@ -277,24 +277,29 @@ export const PROJECTS: Project[] = [
   },
   {
     id: '2026-cabana',
-    title: 'Cabaña Campestre Estilo Suizo (Swiss Chalet A-Frame)',
-    location: 'Cundinamarca / Meta, Colombia',
+    title: 'Cabaña Campestre Estilo Suizo (A-Frame 3 Niveles)',
+    location: 'Duitama, Boyacá',
     type: 'Arquitectura y Estructuras Especiales',
     year: '2026',
-    image: '/images/projects/cabana_tato_exterior_angular_4k.jpg',
+    image: '/images/projects/cabana_tato_frontal_via_4k.jpg',
     images: [
-      '/images/projects/cabana_tato_exterior_angular_4k.jpg',
-      '/images/projects/cabana_tato_nocturno_glow_4k.jpg',
-      '/images/projects/cabana_tato_interior_chimenea_4k.jpg',
-      '/images/projects/cabana_tato_urbanismo_acceso_4k.jpg'
+      '/images/projects/cabana_tato_frontal_via_4k.jpg',
+      '/images/projects/cabana_tato_frontal_alzado_4k.jpg',
+      '/images/projects/cabana_tato_garaje_detalle_4k.jpg',
+      '/images/projects/cabana_tato_rayosx_lod400_4k.jpg',
+      '/images/projects/cabana_tato_planta_nivel2_4k.jpg',
+      '/images/projects/cabana_tato_planta_nivel3_4k.jpg',
+      '/images/projects/cabana_tato_posterior_4k.jpg',
+      '/images/projects/cabana_tato_valle_duitama_4k.jpg',
+      '/images/projects/cabana_tato_detalle_mensula_rx_4k.jpg'
     ],
     status: 'Completed',
     area: '240 m²',
-    description: 'Diseño arquitectonico contemporaneo y calculo estructural NSR-10 para chalet de montaña en 3 niveles, estructura mixta acero-concreto y cimentacion en ladera.',
+    description: 'Diseño arquitectónico, análisis no lineal OpenSeesPy (NSR-10 DES) y gemelo digital OpenBIM IFC4 LOD 400 para cabaña alpina A-Frame en 3 niveles con luz libre de 8.60 m en parqueadero y cerchas Warren.',
     slug: 'cabana-campestre-estilo-suizo',
-    seoH1: 'Diseño Arquitectonico y Estructural de Chalet Suizo A-Frame',
-    fullDescription: 'Proyecto residencial de alta gama que fusiona la tipologia alpina clasica Swiss Chalet con ingenieria estructural sismorresistente bajo norma NSR-10. La edificacion se estructura en 3 niveles habitables aprovechando la pendiente natural del terreno: primer nivel social y servicios en mamposteria estructural y concreto, segundo nivel habitacional con amplios balcones en voladizo, y tercer nivel en master loft abuhardillado con cerchas trianguladas a la vista. El diseño incluyo calculo de cimentaciones profundas para ladera, conexiones mixtas acero-concreto, envolvente termica y visualizacion arquitectonica 3D fotorrealista.',
-    seoKeywords: 'Chalet Suizo Colombia, Cabaña Alpina A-Frame, Diseño Arquitectonico Campestre, Estructuras Mixtas NSR-10, Visualizacion 3D Chalet'
+    seoH1: 'Diseño Arquitectónico, Estructural OpenSeesPy y OpenBIM de Cabaña A-Frame',
+    fullDescription: 'Proyecto residencial campestre en Duitama, Boyacá, concebido bajo arquitectura alpina A-Frame (9.00 x 10.00 m en planta y 12.15 m de altura a cumbrera) e ingeniería estructural sismorresistente NSR-10 (Grado DES) y AISC 360-16. El Nivel 1 libera un parqueadero cubierto de 90.0 m² (8.60 m libres entre ejes) soportado por 8 pedestales de concreto de 40x40 cm (f\'c=28 MPa) con ménsulas monolíticas NSR-10 C.11.8 y zapatas aisladas. El Nivel 2 (108.0 m² con voladizo frontal de 2.00 m en Steel Deck Cal. 22) se estructura sobre 4 cerchas Warren segmentadas HSS 120x120x4.0 / 80x60x3.0 con uniones end-plate A325 y 7 viguetas HSS 200x150x5.0. El Nivel 3 alberga la Master Suite sobre 4 pórticos A-Frame HSS 200x100x4.5 a 60°. Modelado integral OpenBIM IFC4 LOD 400 con despiece completo, cálculo hidrosanitario NTC 1500, presupuesto BIM 5D Nivel 4 y renders fotorrealistas en Blender Cycles 4K.',
+    seoKeywords: 'Cabaña Alpina Duitama, Chalet A-Frame Boyacá, Estructuras Mixtas NSR-10 DES, OpenSeesPy AISC 360-16, OpenBIM IFC4 LOD 400, Renders Blender Cycles 4K'
   },
   {
     id: '8',
