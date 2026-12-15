@@ -21,6 +21,7 @@ const SCROLL_IMAGES = [
   '/images/projects/cad_to_bim_clear_composite.jpg',
   '/images/projects/cabana_tato_rayosx_lod400_4k.jpg',
   '/images/projects/tanque_industrial_master.jpg',
+  '/images/projects/puente_bailey_blender_rio.jpg',
   '/images/projects/cad_to_bim_carriles_lod400.jpg',
   '/images/projects/carcamo_cubierta_duitama_panoramica.jpg',
   '/images/projects/carcamo_cubierta_duitama_rayosx_lod400.jpg'
@@ -37,6 +38,7 @@ const SCROLL_LABELS = [
   'Conversor CAD a OpenBIM IFC (LOD 400)',
   'Auditoría Rayos X BIM LOD 400 Cabaña A-Frame',
   'Tanques de Almacenamiento AWWA D103',
+  'Modelo 3D Puente Bailey Doble-Doble sobre Río (CCP-14)',
   'Pavimentos Multicapa y Accesos Viales 5D',
   'Cárcamos Estancos y Cubierta Cantilever 8.50 m (Duitama)',
   'Auditoría Estructural OpenBIM LOD 400 Cárcamos Duitama'

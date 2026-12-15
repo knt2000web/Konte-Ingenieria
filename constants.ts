@@ -246,7 +246,8 @@ export const PROJECTS: Project[] = [
     image: '/images/projects/puente_bailey_4k.jpg',
     images: [
       '/images/projects/puente_bailey_4k.jpg',
-      '/images/projects/puente_bailey_monograph.jpg'
+      '/images/projects/puente_bailey_monograph.jpg',
+      '/images/projects/puente_bailey_blender_rio.jpg'
     ],
     status: 'Completed',
     area: '42 m Luz',
