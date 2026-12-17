@@ -66,6 +66,7 @@ const buildSpecialtyJsonLd = (s: SpecialtyPageConfig): Record<string, unknown>[]
       },
       areaServed: [
         { '@type': 'Country', name: 'Colombia' },
+        { '@type': 'Place', name: 'Consultoría Internacional Remota' },
         { '@type': 'AdministrativeArea', name: 'Boyacá' },
         { '@type': 'AdministrativeArea', name: 'Meta' },
         { '@type': 'AdministrativeArea', name: 'Santander' },
@@ -149,9 +150,9 @@ const CORE_STATIC_ROUTES: RouteSeoMeta[] = [
     canonical: `${SITE_URL}/`,
     title: 'KONTE Ingeniería | Diseño Estructural NSR-10, Energía Solar, Python, SQL y Web',
     description:
-      'KONTE Ingeniería y Consultoría en Colombia: diseño estructural NSR-10, licencias, EDS, puentes Bailey, placa huella, energía solar fotovoltaica RETIE/Ley 1715, programación Python, bases de datos SQL, páginas web y OpenBIM StructoPro.',
+      'KONTE Ingeniería y Consultoría en Colombia y el exterior: diseño estructural NSR-10, redes contra incendio, licencias, EDS, puentes Bailey, placa huella, energía solar fotovoltaica RETIE/Ley 1715, programación Python, bases de datos SQL, páginas web y OpenBIM StructoPro.',
     keywords:
-      'diseño estructural NSR-10 Colombia, licencias de construcción Boyacá Meta, estaciones de servicio EDS, gestión normativa ANI INVIAS, puentes Bailey placa huella INVIAS, energía solar fotovoltaica Ley 1715, programación Python SQL, desarrollo páginas web, StructoPro OpenBIM LOD 400',
+      'diseño estructural NSR-10 Colombia, consultoría ingeniería civil Colombia, redes contra incendio Colombia, licencias de construcción, estaciones de servicio EDS, gestión normativa ANI INVIAS, puentes Bailey placa huella INVIAS, energía solar fotovoltaica Ley 1715, programación Python SQL, desarrollo páginas web internacional, StructoPro OpenBIM LOD 400',
     image: DEFAULT_OG_IMAGE,
     changefreq: 'weekly',
     priority: '1.0',
@@ -159,11 +160,11 @@ const CORE_STATIC_ROUTES: RouteSeoMeta[] = [
   {
     path: '/nosotros',
     canonical: `${SITE_URL}/nosotros`,
-    title: 'Nosotros - Trayectoria +26 Años y Cobertura Nacional | KONTE Ingeniería',
+    title: 'Nosotros - Trayectoria +26 Años y Cobertura Nacional e Internacional | KONTE',
     description:
-      'Conozca a KONTE: más de 26 años de experiencia en ingeniería civil y estructural en Boyacá, Meta, Santander, Cundinamarca, Tolima y Casanare, combinada con energía solar fotovoltaica, programación Python, SQL y OpenBIM.',
+      'Conozca a KONTE: más de 26 años de experiencia en ingeniería civil y estructural en los 32 departamentos de Colombia y consultorías internacionales, redes contra incendio, energía solar fotovoltaica, programación Python, SQL y OpenBIM.',
     keywords:
-      'KONTE ingeniería Duitama Boyacá, cobertura nacional ingeniería Meta Santander Tolima Casanare, firma consultora estructural NSR-10',
+      'KONTE ingeniería Duitama Boyacá, cobertura nacional ingeniería Colombia, consultoría estructural internacional, firma consultora estructural NSR-10',
     image: `${SITE_URL}/images/home/konte_cafe_clean.jpg`,
     changefreq: 'monthly',
     priority: '0.8',
@@ -215,7 +216,7 @@ const CORE_STATIC_ROUTES: RouteSeoMeta[] = [
     canonical: `${SITE_URL}/contacto`,
     title: 'Contáctenos - Cotizaciones Ingeniería, Solar, Python, SQL & Web | KONTE',
     description:
-      'Cotice diseño estructural NSR-10, licencias de construcción, obras EDS/ANI, puentes, placa huella, energía solar FV o proyectos en Python, bases de datos SQL y páginas web. Atención desde Duitama para toda Colombia.',
+      'Cotice diseño estructural NSR-10, redes contra incendio, licencias de construcción, obras EDS/ANI, puentes, placa huella, energía solar FV o proyectos en Python, bases de datos SQL y páginas web. Atención para toda Colombia y consultoría internacional.',
     keywords:
       'cotizar diseño estructural NSR-10, contacto ingeniero civil Duitama, contacto desarrollo Python SQL páginas web Colombia, cotizar planta solar Ley 1715',
     image: `${SITE_URL}/images/QR_Konte_Oficial_Casco.png`,

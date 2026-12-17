@@ -87,9 +87,9 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
     relatedProjectIds: ['2026-carcamo-duitama', '2026-cabana', '12'],
     faqs: [
       {
-        question: '¿Sus diseños estructurales sirven para curadurías fuera de Boyacá?',
+        question: '¿Sus diseños estructurales y consultorías sirven para proyectos fuera de Boyacá o en el exterior?',
         answer:
-          'Sí. Diseñamos y firmamos con matrícula profesional nacional COPNIA para proyectos en Boyacá, Meta, Santander, Cundinamarca, Bogotá D.C., Tolima, Casanare y todo el territorio colombiano.',
+          'Sí. Diseñamos y firmamos con matrícula profesional nacional COPNIA para proyectos en los 32 departamentos de Colombia (desde Boyacá, Meta, Santander, Cundinamarca, Tolima y Casanare hasta Nariño, Norte de Santander, Antioquia, Valle o Costa Caribe), y prestamos consultoría técnica remota y modelado bajo códigos internacionales (ACI 318, AISC, ASCE 7, NFPA) para clientes en el exterior.',
       },
       {
         question: '¿Incluyen el modelo BIM o solo planos 2D?',
@@ -301,9 +301,9 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
     relatedProjectIds: ['2026-eds-guamal', '2026-carcamo-duitama'],
     faqs: [
       {
-        question: '¿Realizan proyectos de Python, SQL o páginas web para empresas fuera del sector construcción?',
+        question: '¿Realizan proyectos de Python, SQL o páginas web para empresas fuera del sector construcción o en el exterior?',
         answer:
-          'Sí. Desarrollamos automatizaciones en Python, bases de datos SQL, APIs y sitios web profesionales para comercios, contadores, clínicas, empresas de servicios, logística e industria.',
+          'Sí. Desarrollamos automatizaciones en Python, bases de datos SQL, APIs y sitios web profesionales para empresas de cualquier sector —comercios, firmas contables, seguridad, clínicas, logística e industria— en cualquier ciudad de Colombia o de forma remota internacional (por ejemplo en Estados Unidos).',
       },
       {
         question: '¿Pueden automatizar reportes repetitivos en Excel o cruce de cientos de PDFs?',

@@ -20,14 +20,14 @@ const About: React.FC<AboutProps> = ({ openLightbox }) => {
           <div className="flex-1">
             <span className="text-primary font-bold tracking-widest text-sm uppercase mb-4 block">Firma Híbrida</span>
             <h1 className="text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-6 leading-tight">
-              Construcción, consultoría y tecnología desde Boyacá para Colombia.
+              Construcción, consultoría y tecnología para toda Colombia y el exterior.
             </h1>
             <p className="text-lg text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">
-              KONTE no es una firma tradicional de ingeniería civil. Nacimos en la obra y hemos evolucionado para integrar el diseño estructural riguroso con el desarrollo de soluciones digitales que optimizan el sector técnico industrial.
+              KONTE no es una firma tradicional de ingeniería civil. Nacimos en la obra y hemos evolucionado para integrar el diseño estructural riguroso, las redes contra incendio y la energía solar con el desarrollo de software en Python, bases de datos SQL, páginas web y OpenBIM StructoPro.
             </p>
             <div className="flex items-center gap-4 text-slate-500 dark:text-slate-400 font-medium">
               <MapPin className="w-5 h-5 text-primary" />
-              <span>Sede principal en Duitama. Operación nacional.</span>
+              <span>Sede principal en Duitama, Boyacá. Consultoría nacional e internacional.</span>
             </div>
           </div>
           <div className="flex-1 w-full">
@@ -81,7 +81,7 @@ const About: React.FC<AboutProps> = ({ openLightbox }) => {
             Cobertura Estratégica de Ingeniería
           </h2>
           <p className="text-base md:text-lg text-slate-600 dark:text-slate-300 mt-3 max-w-3xl leading-relaxed">
-            Desde nuestra base central en Boyacá hasta los corredores viales, agroindustriales y de hidrocarburos más exigentes de Colombia, desplegamos ingeniería de precisión, cálculo sismorresistente y gestión técnica in situ.
+            Desde nuestra sede central en Duitama atendemos obra presencial en corredores estratégicos y prestamos consultoría especializada en diseño estructural NSR-10, redes contra incendio, BIM LOD 400, Python, SQL y desarrollo web en los 32 departamentos de Colombia y proyectos internacionales.
           </p>
         </div>
 
@@ -150,15 +150,15 @@ const About: React.FC<AboutProps> = ({ openLightbox }) => {
               </p>
             </div>
 
-            {/* Casanare y Operación Nacional */}
+            {/* Casanare, Todo el País & Consultoría Internacional */}
             <div className="bg-slate-50 dark:bg-slate-800/80 p-5 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-primary dark:hover:border-blue-500 transition-all shadow-sm">
               <div className="flex items-center justify-between mb-2">
-                <span className="text-xs font-bold text-primary dark:text-blue-400 uppercase tracking-wider">Sector Agroindustrial</span>
-                <span className="text-[10px] bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 px-2 py-0.5 rounded font-semibold">Nacional</span>
+                <span className="text-xs font-bold text-primary dark:text-blue-400 uppercase tracking-wider">Alcance sin Límites</span>
+                <span className="text-[10px] bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 px-2 py-0.5 rounded font-semibold">32 Dptos. & Global</span>
               </div>
-              <h3 className="text-base font-bold text-slate-900 dark:text-white mb-1.5">Casanare & Proyectos Especiales</h3>
+              <h3 className="text-base font-bold text-slate-900 dark:text-white mb-1.5">Casanare, Todo Colombia & Exterior</h3>
               <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                Tanques de almacenamiento industrial (AWWA D103 / NFPA 22), obras hidráulicas y cimentaciones para proyectos en todo el país.
+                Tanques industriales (AWWA D103 / NFPA 22), redes contra incendio, diseño estructural NSR-10 y consultorías remotas en cualquier región del país (de Nariño a Norte de Santander) y el exterior.
               </p>
             </div>
 
@@ -189,8 +189,8 @@ const About: React.FC<AboutProps> = ({ openLightbox }) => {
                 <span className="text-lg font-bold text-white">+26 Años</span>
               </div>
               <div className="bg-white/5 border border-white/10 rounded-xl p-3">
-                <span className="text-gray-400 block text-[10px] uppercase">Presencia Activa</span>
-                <span className="text-lg font-bold text-blue-400">6 Dptos.</span>
+                <span className="text-gray-400 block text-[10px] uppercase">Cobertura</span>
+                <span className="text-lg font-bold text-blue-400">Colombia + Int.</span>
               </div>
               <div className="bg-white/5 border border-white/10 rounded-xl p-3">
                 <span className="text-gray-400 block text-[10px] uppercase">Normativa</span>

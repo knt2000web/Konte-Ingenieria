@@ -39,7 +39,7 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
             Contáctenos | KONTE Ingeniería & Consultoría
           </h1>
           <p className="text-xl text-blue-100 max-w-2xl mx-auto font-light">
-            Estamos listos para hacer realidad su proyecto de infraestructura en Duitama y Boyacá. <br />
+            Estamos listos para hacer realidad su proyecto de ingeniería, consultoría o tecnología en toda Colombia y el exterior. <br />
             <span className="font-bold text-white">Respuesta garantizada en menos de 24 horas.</span>
           </p>
         </div>

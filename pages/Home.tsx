@@ -605,7 +605,7 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
           {[
             { icon: Award, label: 'Experiencia', value: '+26 Años' },
             { icon: Users, label: 'Profesionales', value: 'Personal Certificado' },
-            { icon: Globe, label: 'Cobertura', value: 'Boyacá y Nacional' },
+            { icon: Globe, label: 'Cobertura', value: 'Colombia e Internacional' },
           ].map((stat, idx) => (
             <div key={idx} className="flex items-center gap-4 p-4 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
               <div className="bg-blue-50 dark:bg-blue-900/30 p-4 rounded-full text-primary dark:text-blue-400">
