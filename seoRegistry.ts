@@ -147,11 +147,11 @@ const CORE_STATIC_ROUTES: RouteSeoMeta[] = [
   {
     path: '/',
     canonical: `${SITE_URL}/`,
-    title: 'KONTE Ingeniería | Diseño Estructural NSR-10, EDS, Puentes, Electrónica, Python & SQL',
+    title: 'KONTE Ingeniería | Diseño Estructural NSR-10, Energía Solar, Python, SQL y Web',
     description:
-      'KONTE Ingeniería y Consultoría en Colombia: diseño estructural NSR-10, licencias de construcción, estaciones de servicio EDS, trámites ANI/INVIAS, puentes Bailey, tanques AWWA, electrónica, Python, SQL y OpenBIM StructoPro.',
+      'KONTE Ingeniería y Consultoría en Colombia: diseño estructural NSR-10, licencias, EDS, puentes Bailey, placa huella, energía solar fotovoltaica RETIE/Ley 1715, programación Python, bases de datos SQL, páginas web y OpenBIM StructoPro.',
     keywords:
-      'diseño estructural NSR-10 Colombia, licencias de construcción Boyacá Meta, estaciones de servicio EDS, gestión normativa ANI INVIAS, puentes Bailey CCP-14, tanques industriales AWWA NFPA, ingeniería electrónica IoT, desarrollo Python SQL, StructoPro OpenBIM LOD 400',
+      'diseño estructural NSR-10 Colombia, licencias de construcción Boyacá Meta, estaciones de servicio EDS, gestión normativa ANI INVIAS, puentes Bailey placa huella INVIAS, energía solar fotovoltaica Ley 1715, programación Python SQL, desarrollo páginas web, StructoPro OpenBIM LOD 400',
     image: DEFAULT_OG_IMAGE,
     changefreq: 'weekly',
     priority: '1.0',
@@ -161,7 +161,7 @@ const CORE_STATIC_ROUTES: RouteSeoMeta[] = [
     canonical: `${SITE_URL}/nosotros`,
     title: 'Nosotros - Trayectoria +26 Años y Cobertura Nacional | KONTE Ingeniería',
     description:
-      'Conozca a KONTE: más de 26 años de experiencia en ingeniería civil y estructural en Boyacá, Meta, Santander, Cundinamarca, Tolima, Casanare, combinada con electrónica, Python, SQL y OpenBIM.',
+      'Conozca a KONTE: más de 26 años de experiencia en ingeniería civil y estructural en Boyacá, Meta, Santander, Cundinamarca, Tolima y Casanare, combinada con energía solar fotovoltaica, programación Python, SQL y OpenBIM.',
     keywords:
       'KONTE ingeniería Duitama Boyacá, cobertura nacional ingeniería Meta Santander Tolima Casanare, firma consultora estructural NSR-10',
     image: `${SITE_URL}/images/home/konte_cafe_clean.jpg`,
@@ -177,11 +177,11 @@ const CORE_STATIC_ROUTES: RouteSeoMeta[] = [
   {
     path: '/servicios',
     canonical: `${SITE_URL}/servicios`,
-    title: 'Servicios de Ingeniería Civil, Electrónica, Python, SQL y OpenBIM | KONTE',
+    title: 'Servicios de Ingeniería Civil, Energía Solar, Python, SQL y Web | KONTE',
     description:
-      'Portafolio completo KONTE: diseño estructural NSR-10, licencias ante curadurías, estaciones de servicio EDS, trámites ANI/INVIAS, puentes Bailey CCP-14, tanques AWWA, infraestructura hospitalaria, electrónica IoT, Python, SQL y StructoPro.',
+      'Portafolio completo KONTE: diseño estructural NSR-10, licencias ante curadurías, estaciones de servicio EDS, trámites ANI/INVIAS, puentes Bailey, placa huella, paneles solares RETIE/Ley 1715, tanques AWWA, programación Python, SQL y StructoPro.',
     keywords:
-      'servicios ingeniería civil Colombia, diseño estructural NSR-10, licencias construcción, estaciones de servicio EDS, puentes Bailey, tanques industriales, servicios electrónicos, programación Python, bases de datos SQL, StructoPro OpenBIM',
+      'servicios ingeniería civil Colombia, diseño estructural NSR-10, licencias construcción, estaciones de servicio EDS, puentes Bailey placa huella, energía solar fotovoltaica Ley 1715, programación Python, bases de datos SQL, páginas web React, StructoPro OpenBIM',
     image: DEFAULT_OG_IMAGE,
     changefreq: 'weekly',
     priority: '0.95',
@@ -213,11 +213,11 @@ const CORE_STATIC_ROUTES: RouteSeoMeta[] = [
   {
     path: '/contacto',
     canonical: `${SITE_URL}/contacto`,
-    title: 'Contáctenos - Cotizaciones Ingeniería, Electrónica, Python & SQL | KONTE',
+    title: 'Contáctenos - Cotizaciones Ingeniería, Solar, Python, SQL & Web | KONTE',
     description:
-      'Cotice diseño estructural NSR-10, licencias de construcción, obras EDS/ANI, puentes, tanques industriales o proyectos en electrónica, Python y SQL. Atención desde Duitama para toda Colombia.',
+      'Cotice diseño estructural NSR-10, licencias de construcción, obras EDS/ANI, puentes, placa huella, energía solar FV o proyectos en Python, bases de datos SQL y páginas web. Atención desde Duitama para toda Colombia.',
     keywords:
-      'cotizar diseño estructural NSR-10, contacto ingeniero civil Duitama, contacto desarrollo Python SQL Colombia, cotizar licencia construcción Boyacá Meta',
+      'cotizar diseño estructural NSR-10, contacto ingeniero civil Duitama, contacto desarrollo Python SQL páginas web Colombia, cotizar planta solar Ley 1715',
     image: `${SITE_URL}/images/QR_Konte_Oficial_Casco.png`,
     changefreq: 'monthly',
     priority: '0.8',
@@ -288,11 +288,11 @@ const CORE_STATIC_ROUTES: RouteSeoMeta[] = [
   {
     path: '/servicios/tecnologia',
     canonical: `${SITE_URL}/servicios/tecnologia`,
-    title: 'Tecnología, Electrónica IoT, Python, SQL, OpenBIM e IA | KONTE Ingeniería',
+    title: 'Tecnología, Automatización Python, SQL, Páginas Web, OpenBIM e IA | KONTE',
     description:
-      'Avances tecnológicos KONTE: automatización en Python, bases de datos SQL, electrónica e instrumentación IoT, 73 módulos StructoPro OpenBIM LOD 400, OpenSeesPy, DXF R2018, IFC4, ETL e IA.',
+      'Avances tecnológicos KONTE: programación y automatización Python, bases de datos SQL, páginas web React, 73 módulos StructoPro OpenBIM LOD 400, OpenSeesPy, DXF R2018, IFC4, ETL e IA.',
     keywords:
-      'desarrollo Python Colombia, bases de datos SQL PostgreSQL, ingeniería electrónica IoT telemetría, OpenBIM LOD 400, StructoPro OpenSeesPy, automatización DXF IFC4, pipelines ETL IA Gemini',
+      'desarrollo Python Colombia, bases de datos SQL PostgreSQL, desarrollo páginas web React, OpenBIM LOD 400, StructoPro OpenSeesPy, automatización DXF IFC4, pipelines ETL IA Gemini',
     image: `${SITE_URL}/images/projects/cad_to_bim_clear_composite.jpg`,
     changefreq: 'weekly',
     priority: '0.95',
@@ -300,7 +300,7 @@ const CORE_STATIC_ROUTES: RouteSeoMeta[] = [
       buildBreadcrumbLd([
         { name: 'Inicio', path: '/' },
         { name: 'Servicios', path: '/servicios' },
-        { name: 'Tecnología, Electrónica, Python y SQL', path: '/servicios/tecnologia' },
+        { name: 'Tecnología, Python, SQL y OpenBIM', path: '/servicios/tecnologia' },
       ]),
     ],
   },
@@ -417,9 +417,9 @@ export const getSeoMetaForPath = (rawPath: string): RouteSeoMeta => {
       canonical: `${SITE_URL}${path}`,
       title: 'Consultoría, Ingeniería Estructural y Tecnología | KONTE Ingeniería',
       description:
-        'Soluciones de ingeniería estructural NSR-10, licencias, obras viales, electrónica, Python, SQL y software OpenBIM StructoPro en Colombia.',
+        'Soluciones de ingeniería estructural NSR-10, licencias, obras viales, energía solar fotovoltaica, programación en Python, bases de datos SQL, páginas web y software OpenBIM StructoPro en Colombia.',
       keywords:
-        'KONTE ingeniería, diseño estructural NSR-10, OpenBIM LOD 400, electrónica, Python, SQL, StructoPro',
+        'KONTE ingeniería, diseño estructural NSR-10, energía solar fotovoltaica, OpenBIM LOD 400, programación Python, bases de datos SQL, desarrollo web, StructoPro',
       image: DEFAULT_OG_IMAGE,
     }
   );

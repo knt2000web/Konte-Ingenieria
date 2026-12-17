@@ -183,16 +183,18 @@ const App: React.FC = () => {
           <Route path="/servicios/structopro" element={<ServiceStructoPro openLightbox={openLightbox} />} />
           <Route path="/servicios/construccion-estaciones-servicio" element={<ServiceEDS openLightbox={openLightbox} />} />
 
-          {/* Rutas dedicadas por especialidad de ingeniería y electrónica/Python/SQL */}
+          {/* Rutas dedicadas por especialidad de ingeniería, solar y Python/SQL/Web */}
           <Route path="/servicios/diseno-estructural-nsr-10" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['diseno-estructural-nsr-10']} openLightbox={openLightbox} />} />
+          <Route path="/servicios/energia-solar-fotovoltaica" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['energia-solar-fotovoltaica']} openLightbox={openLightbox} />} />
+          <Route path="/servicios/programacion-python-sql-web" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['programacion-python-sql-web']} openLightbox={openLightbox} />} />
           <Route path="/servicios/licencias-construccion-curaduria" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['licencias-construccion-curaduria']} openLightbox={openLightbox} />} />
           <Route path="/servicios/puentes-bailey-obras-viales" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['puentes-bailey-obras-viales']} openLightbox={openLightbox} />} />
           <Route path="/servicios/tanques-almacenamiento-industrial" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['tanques-almacenamiento-industrial']} openLightbox={openLightbox} />} />
           <Route path="/servicios/infraestructura-hospitalaria" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['infraestructura-hospitalaria']} openLightbox={openLightbox} />} />
           <Route path="/servicios/consultoria-patologia-topografia" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['consultoria-patologia-topografia']} openLightbox={openLightbox} />} />
-          <Route path="/servicios/electronica-python-sql" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['electronica-python-sql']} openLightbox={openLightbox} />} />
 
-          {/* Redirecciones limpias para URLs antiguas */}
+          {/* Redirecciones limpias para URLs antiguas o renombradas */}
+          <Route path="/servicios/electronica-python-sql" element={<Navigate to="/servicios/programacion-python-sql-web" replace />} />
           <Route path="/servicios/consultoria-tecnica" element={<Navigate to="/servicios/consultoria-patologia-topografia" replace />} />
           <Route path="/servicios/ingenieria-especializada" element={<Navigate to="/servicios/diseno-estructural-nsr-10" replace />} />
           

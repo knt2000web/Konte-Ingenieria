@@ -19,7 +19,7 @@ const Footer: React.FC<FooterProps> = () => {
               KONTE
             </Link>
             <p className="text-gray-400 text-sm mb-6 leading-relaxed">
-              Ingeniería estructural NSR-10, licencias ante curadurías, estaciones de servicio EDS, puentes Bailey CCP-14, ingeniería electrónica, programación Python, bases de datos SQL y OpenBIM StructoPro desde Duitama, Boyacá para toda Colombia.
+              Ingeniería estructural NSR-10, licencias ante curadurías, estaciones de servicio EDS, puentes Bailey, placa huella, energía solar fotovoltaica, programación Python, bases de datos SQL y OpenBIM StructoPro desde Duitama, Boyacá para toda Colombia.
             </p>
             
           </div>
@@ -64,13 +64,18 @@ const Footer: React.FC<FooterProps> = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/servicios/energia-solar-fotovoltaica" className="text-sm text-gray-400 hover:text-cyan-400 transition-colors text-left">
+                  Paneles Solares RETIE / Ley 1715
+                </Link>
+              </li>
+              <li>
                 <Link to="/servicios/propiedad-horizontal" className="text-sm text-gray-400 hover:text-blue-400 transition-colors text-left">
                   Propiedad Horizontal
                 </Link>
               </li>
               <li>
-                <Link to="/servicios/electronica-python-sql" className="text-sm text-gray-400 hover:text-cyan-400 transition-colors text-left">
-                  Electrónica, Python y SQL
+                <Link to="/servicios/programacion-python-sql-web" className="text-sm text-gray-400 hover:text-cyan-400 transition-colors text-left">
+                  Python, SQL y Páginas Web
                 </Link>
               </li>
               <li>

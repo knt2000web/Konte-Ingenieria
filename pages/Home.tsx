@@ -23,7 +23,12 @@ const SCROLL_IMAGES = [
   '/images/projects/tanque_industrial_master.jpg',
   '/images/projects/puente_bailey_blender_rio.jpg',
   '/images/projects/cad_to_bim_carriles_lod400.jpg',
-  '/images/services/electronica_python_sql_konte.jpg',
+  '/images/services/energia_solar_cubierta_3d.jpg',
+  '/images/projects/placa_huella_invias_3d.jpg',
+  '/images/projects/coliseo_metalico_atirantado_3d.jpg',
+  '/images/projects/geotecnia_talud_anclado_3d.jpg',
+  '/images/projects/edificacion_concreto_grua_3d.jpg',
+  '/images/services/programacion_python_sql_web_konte.jpg',
   '/images/projects/carcamo_cubierta_duitama_panoramica.jpg',
   '/images/projects/carcamo_cubierta_duitama_rayosx_lod400.jpg'
 ];
@@ -41,7 +46,12 @@ const SCROLL_LABELS = [
   'Tanques de Almacenamiento AWWA D103',
   'Modelo 3D Puente Bailey Doble-Doble sobre Río (CCP-14)',
   'Pavimentos Multicapa y Accesos Viales 5D',
-  'Ingeniería Electrónica, Telemetría IoT, Python y SQL',
+  'Ingeniería Solar Fotovoltaica RETIE y Ley 1715',
+  'Vías Rurales en Placa Huella INVIAS LOD 400',
+  'Coliseos y Estructuras Metálicas Atirantadas AISC 360',
+  'Estabilidad de Taludes Anclados y Geotecnia NSR-10',
+  'Edificaciones Aporticadas NSR-10 OpenBIM LOD 400',
+  'Programación Python, Bases de Datos SQL y Desarrollo Web',
   'Cárcamos Estancos y Cubierta Cantilever 8.50 m (Duitama)',
   'Auditoría Estructural OpenBIM LOD 400 Cárcamos Duitama'
 ];
@@ -431,14 +441,14 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
                   <Link to="/servicios/diseno-estructural-nsr-10" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
                     Norma NSR-10 & Licencias
                   </Link>
-                  <Link to="/servicios/structopro" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
-                    OpenBIM IFC LOD 400
+                  <Link to="/servicios/energia-solar-fotovoltaica" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
+                    Paneles Solares RETIE / Ley 1715
                   </Link>
                   <Link to="/servicios/puentes-bailey-obras-viales" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
-                    Puentes, EDS & Tanques AWWA
+                    Puentes, Placa Huella & Taludes
                   </Link>
-                  <Link to="/servicios/electronica-python-sql" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
-                    Electrónica, Python & SQL
+                  <Link to="/servicios/programacion-python-sql-web" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
+                    Python, SQL & Páginas Web
                   </Link>
                 </div>
 

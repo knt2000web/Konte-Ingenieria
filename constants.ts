@@ -5,28 +5,29 @@ export const SERVICES: Service[] = [
   {
     id: '3',
     category: 'INGENIERÍA ESTRUCTURAL NSR-10',
-    title: 'Diseño Estructural NSR-10 y Vulnerabilidad Sísmica',
-    description: 'Análisis dinámico modal espectral y diseño sismo-resistente de edificaciones nuevas y existentes bajo NSR-10, cimentaciones, estudios de vulnerabilidad sísmica (Cap. A.10), reforzamientos, peritajes técnicos y memorias firmadas con matrícula COPNIA.',
-    image: 'https://i.imgur.com/gy1Wtmv.jpeg',
+    title: 'Diseño Estructural NSR-10, Metálicas y Vulnerabilidad Sísmica',
+    description: 'Análisis modal espectral y no lineal OpenSeesPy bajo NSR-10 para edificios en concreto, coliseos metálicos atirantados AISC 360, estructuras en guadua Título G, estudios de vulnerabilidad sísmica, reforzamientos y memorias firmadas COPNIA.',
+    image: '/images/projects/edificacion_concreto_grua_3d.jpg',
     images: [
-      'https://i.imgur.com/gy1Wtmv.jpeg',
+      '/images/projects/edificacion_concreto_grua_3d.jpg',
+      '/images/projects/edificacion_concreto_rayosx_lod400.jpg',
+      '/images/projects/coliseo_metalico_atirantado_3d.jpg',
+      '/images/projects/estructura_guadua_bambu_3d.jpg',
       '/images/projects/structopro_oficinas_lod400.jpg',
-      '/images/projects/cabana_tato_rayosx_lod400_4k.jpg',
-      'https://i.imgur.com/kWPgJzL.jpeg',
-      'https://i.imgur.com/lWor1n4.jpeg'
+      'https://i.imgur.com/gy1Wtmv.jpeg'
     ],
     route: '/servicios/diseno-estructural-nsr-10',
     features: [
-      'Análisis y Diseño Sismo-resistente NSR-10',
-      'Estudios de Vulnerabilidad Sísmica',
-      'Diseño de Cimentaciones y Pantallas',
-      'Reforzamientos Estructurales y Memorias'
+      'Edificios NSR-10 y Vulnerabilidad Sísmica',
+      'Coliseos y Naves Metálicas AISC 360',
+      'Conexiones en Guadua / Bambú Título G',
+      'Despiece OpenBIM LOD 400 y Memorias COPNIA'
     ],
     detailedFeatures: [
-      { title: "Diseño Estructural NSR-10", desc: "Análisis modal espectral, no lineal OpenSeesPy y despiece LOD 400 para viviendas, edificios y naves industriales." },
-      { title: "Vulnerabilidad Sísmica", desc: "Evaluación patológica y diagnóstico estructural de edificaciones existentes según Capítulo A.10 NSR-10." },
-      { title: "Reforzamientos y Cimentaciones", desc: "Zapatas aisladas, losas de cimentación, pilotes y encamisados para incrementar capacidad portante." },
-      { title: "Memorias y Planos Curaduría", desc: "Entregables técnicos en DXF, IFC4 y memorias DOCX/PDF listas para radicación ante curaduría." }
+      { title: "Diseño Estructural NSR-10", desc: "Análisis modal espectral, OpenSeesPy y despiece LOD 400 para edificios, bodegas y comercio." },
+      { title: "Estructuras Metálicas y Guadua", desc: "Cubiertas deportivas atirantadas, cerchas tubulares HSS y uniones industrializadas NSR-10 Título G." },
+      { title: "Vulnerabilidad Sísmica y Reforzamientos", desc: "Evaluación estructural Cap. A.10, encamisados, pantallas C.21 y cimentaciones profundas." },
+      { title: "Memorias y Planos Curaduría", desc: "Entregables en DXF R2018 ICONTEC, IFC4 y memorias DOCX/PDF listas para curaduría." }
     ],
     icon: 'layers'
   },
@@ -38,10 +39,10 @@ export const SERVICES: Service[] = [
     image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800',
     images: [
       '/images/projects/structopro_oficinas_lod400.jpg',
+      '/images/projects/edificacion_concreto_grua_3d.jpg',
       'https://i.imgur.com/0cakZKT.jpeg',
       'https://i.imgur.com/ZUrsq3i.jpeg',
-      'https://i.imgur.com/SKOTGe5.jpeg',
-      'https://i.imgur.com/DH3xrOm.jpeg'
+      'https://i.imgur.com/SKOTGe5.jpeg'
     ],
     route: '/servicios/licencias-construccion-curaduria',
     features: ['Obra Nueva y Ampliación', 'Reconocimiento de Edificaciones', 'Acompañamiento ante Curadurías', 'Planos y Memorias NSR-10'],
@@ -86,9 +87,9 @@ export const SERVICES: Service[] = [
     image: '/images/projects/eds_guamal_carriles_rx.png',
     images: [
       '/images/projects/eds_guamal_carriles_rx.png',
+      '/images/projects/corredor_vial_obra_drenaje_3d.jpg',
       'https://i.imgur.com/pXQd2kW.jpeg',
-      'https://i.imgur.com/JtVDBtW.jpeg',
-      'https://i.imgur.com/pKKUadd.jpeg'
+      'https://i.imgur.com/JtVDBtW.jpeg'
     ],
     route: '/servicios/gestion-ani',
     features: [
@@ -107,29 +108,59 @@ export const SERVICES: Service[] = [
   },
   {
     id: '11',
-    category: 'PUENTES Y OBRAS CIVILES PESADAS',
-    title: 'Diseño de Puentes Bailey CCP-14 y Muros de Contención',
-    description: 'Cálculo estructural de puentes vehiculares modulares tipo Bailey bajo norma colombiana CCP-14, estribos en concreto reforzado, muros cantilever de gran altura, cárcamos estancos ACI 350 para tráfico pesado C3-S3 y cubiertas industriales en voladizo.',
+    category: 'PUENTES, PLACA HUELLA Y VÍAS',
+    title: 'Puentes Bailey CCP-14, Placa Huella, Taludes y Cárcamos',
+    description: 'Cálculo estructural de puentes vehiculares Bailey bajo CCP-14, diseño de vías en placa huella INVIAS (plano PH-01 y alcantarillas), estabilidad de taludes anclados, muros cantilever y cárcamos estancos ACI 350 para tráfico pesado C3-S3.',
     image: '/images/projects/puente_bailey_4k.jpg',
     images: [
       '/images/projects/puente_bailey_4k.jpg',
-      '/images/projects/puente_bailey_blender_rio.jpg',
+      '/images/projects/placa_huella_invias_3d.jpg',
+      '/images/projects/placa_huella_rayosx_lod400.jpg',
+      '/images/projects/geotecnia_talud_anclado_3d.jpg',
       '/images/projects/carcamo_cubierta_duitama_panoramica.jpg',
-      '/images/projects/eds_guamal_muro_rx.png'
+      '/images/projects/puente_bailey_blender_rio.jpg'
     ],
     route: '/servicios/puentes-bailey-obras-viales',
     features: [
-      'Puentes Bailey Norma CCP-14 (HL-93)',
-      'Estribos y Pilas en Concreto',
-      'Muros en Voladizo (Cantilever)',
+      'Puentes Bailey CCP-14 (HL-93)',
+      'Diseño Placa Huella INVIAS PH-01',
+      'Taludes Anclados y Muros Cantilever',
       'Cárcamos Tráfico Pesado ACI 350'
     ],
     detailedFeatures: [
       { title: "Puentes Modulares Bailey", desc: "Análisis sísmico, modelado OpenBIM LOD 400 y despiece de armaduras metálicas y estribos hasta 42+ m." },
-      { title: "Muros de Contención Cantilever", desc: "Diseño geotécnico y estructural contra volcamiento, deslizamiento y presiones sísmicas de tierra." },
-      { title: "Cárcamos y Cubiertas Industriales", desc: "Obras subterráneas estancas ACI 350 y cerchas metálicas en voladizo de gran luz." }
+      { title: "Placa Huella INVIAS LOD 400", desc: "Riostras, huellas, concreto ciclópeo, alcantarilla D=36\", cartilla NTC 2289 y APU oficial." },
+      { title: "Taludes Anclados y Muros Cantilever", desc: "Diseño geotécnico Bishop/Fellenius, anclajes activos/pasivos y muros en voladizo." },
+      { title: "Cárcamos y Cubiertas Industriales", desc: "Fosas estancas ACI 350 y cerchas metálicas en voladizo de gran luz." }
     ],
     icon: 'foundation'
+  },
+  {
+    id: '13',
+    category: 'ENERGÍA SOLAR RETIE · LEY 1715',
+    title: 'Diseño de Paneles Solares y Plantas Fotovoltaicas',
+    description: 'Ingeniería eléctrica y estructural de sistemas solares fotovoltaicos en cubierta con respaldo en baterías de litio (5 a 8 días) y plantas en terreno hasta 250 kW. Incluye protecciones RETIE, anclajes antiviento NSR-10, estudio solar 365 días con dron RTK y evaluación Ley 1715.',
+    image: '/images/services/energia_solar_cubierta_3d.jpg',
+    images: [
+      '/images/services/energia_solar_cubierta_3d.jpg',
+      '/images/services/energia_solar_rayosx_3d.jpg',
+      '/images/services/energia_solar_plano_cubierta.jpg',
+      '/images/services/energia_solar_plano_terreno.jpg'
+    ],
+    route: '/servicios/energia-solar-fotovoltaica',
+    features: [
+      'Cubierta c/ Litio (5-8 Días) y Terreno 250 kW',
+      'Protecciones RETIE y Unifilar NTC 2050',
+      'Anclajes Antiviento NSR-10 Título B.6',
+      'Estudio Solar 365 Días Dron RTK + Ley 1715'
+    ],
+    detailedFeatures: [
+      { title: "Ingeniería Solar en Cubierta y Respaldo", desc: "Dimensionamiento de paneles, inversor híbrido, baterías de litio y transferencia ATS bajo RETIE." },
+      { title: "Plantas en Terreno Hasta 250 kW", desc: "Implantación CTM12, cimentaciones, zapatas/hincado, caseta de equipos y conexión a red CREG 174." },
+      { title: "Cálculo Estructural Antiviento NSR-10", desc: "Verificación de correas y anclajes L-Foot impermeabilizados EPDM contra succión de viento." },
+      { title: "Estudio Solar 365 Días + Ley 1715", desc: "Medición en campo (20 días) con dron RTK, carta estereográfica 360°, APU y flujo de caja." }
+    ],
+    icon: 'solar_power'
   },
   {
     id: '6',
@@ -159,53 +190,53 @@ export const SERVICES: Service[] = [
   },
   {
     id: '4',
-    category: 'INFRAESTRUCTURA DE SALUD',
-    title: 'Diseño y Construcción Hospitalario (Res. 3100)',
-    description: 'Especialistas en diseño, adecuación y reforzamiento sísmico de clínicas, ESE y hospitales bajo estándares de habilitación Resolución 3100 y Grupo de Uso IV NSR-10, incluyendo quirófanos, gases medicinales y blindaje radiológico.',
+    category: 'INFRAESTRUCTURA DE SALUD Y GRUPO IV',
+    title: 'Diseño Hospitalario (Res. 3100) y Albergues Grupo IV',
+    description: 'Especialistas en diseño, adecuación y reforzamiento sísmico de clínicas, ESE, hospitales y albergues comunitarios Grupo IV bajo estándares de habilitación Resolución 3100, norma Esfera/UNGRD y NSR-10 (coeficiente I=1.50).',
     image: 'https://i.imgur.com/2MSg8r8.jpeg',
     images: [
-      'https://i.imgur.com/ufW0oT0.jpeg',
       'https://i.imgur.com/2MSg8r8.jpeg',
-      'https://i.imgur.com/QdUq7DJ.jpeg',
-      'https://i.imgur.com/NMAw6HO.jpeg'
+      '/images/projects/albergue_grupo_iv_openbim_3d.jpg',
+      '/images/projects/albergue_grupo_iv_rayosx_lod400.jpg',
+      'https://i.imgur.com/ufW0oT0.jpeg'
     ],
     route: '/servicios/infraestructura-hospitalaria',
     features: [
       'Adecuación de Quirófanos y UCI',
-      'Redes de Gases Medicinales',
-      'Habilitación Res. 3100',
-      'Blindaje de Salas RX y Sísmica IV'
+      'Albergues Modulares Grupo IV (I=1.50)',
+      'Redes Gases Medicinales y Res. 3100',
+      'Blindaje Salas RX y OpenBIM LOD 400'
     ],
     detailedFeatures: [
       { title: "Habilitación Res. 3100", desc: "Cumplimiento técnico integral ante secretarías de salud para apertura o remodelación de IPS." },
-      { title: "Redes Especializadas", desc: "Gases medicinales, climatización con presión positiva/negativa y redes eléctricas hospitalarias." },
-      { title: "Edificaciones Indispensables", desc: "Reforzamiento estructural para hospitales Grupo de Uso IV sin interrumpir operación." }
+      { title: "Albergues Comunitarios Grupo IV", desc: "Edificaciones indispensables Esfera/UNGRD con despiece OpenBIM, reserva hídrica y APU oficial." },
+      { title: "Edificaciones Indispensables", desc: "Reforzamiento estructural para hospitales Grupo IV sin interrumpir operación clínica." }
     ],
     icon: 'local_hospital'
   },
   {
     id: '2',
-    category: 'INSPECCIÓN Y DIAGNÓSTICO',
-    title: 'Consultoría Técnica, Patología y Estudios de Campo',
-    description: 'Peritajes forenses de estructuras, evaluación de patologías en concreto y acero (AIS-410), levantamientos topográficos, coordinación de estudios geotécnicos e interventoría técnica para proyectos civiles e industriales.',
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800',
+    category: 'INSPECCIÓN, GEOTECNIA Y DIAGNÓSTICO',
+    title: 'Consultoría Técnica, Patología y Geotecnia de Campo',
+    description: 'Peritajes forenses de estructuras, evaluación de patologías en concreto y acero (AIS-410), estabilidad de taludes anclados, levantamientos topográficos, coordinación geotécnica e interventoría técnica para proyectos civiles.',
+    image: '/images/projects/geotecnia_talud_anclado_3d.jpg',
     images: [
+      '/images/projects/geotecnia_talud_anclado_3d.jpg',
+      '/images/projects/geotecnia_talud_rayosx_lod400.jpg',
       'https://i.imgur.com/AoBxnOX.jpeg',
-      'https://i.imgur.com/Y4aW5ud.jpeg',
-      'https://i.imgur.com/yF6bs24.jpeg',
-      'https://i.imgur.com/taxhIth.jpeg'
+      'https://i.imgur.com/Y4aW5ud.jpeg'
     ],
     route: '/servicios/consultoria-patologia-topografia',
     features: [
       'Patología Estructural Forense',
+      'Geotecnia y Taludes Anclados',
       'Inspección e Interventoría Técnica',
-      'Levantamientos Topográficos',
-      'Estudios de Viabilidad Predial'
+      'Levantamientos y Viabilidad Predial'
     ],
     detailedFeatures: [
-      { title: "Patología y Diagnóstico", desc: "Inspección de fisuras, asentamientos diferenciales, carbonatación y capacidad residual de carga." },
-      { title: "Coordinación Geotécnica", desc: "Sondeos, capacidad portante del suelo y recomendaciones para cimentación segura." },
-      { title: "Soporte de Legalización", desc: "Levantamientos arquitectónicos/estructurales y conceptos técnicos para reconocimiento de obra." }
+      { title: "Patología y Diagnóstico", desc: "Inspección de fisuras, asentamientos diferenciales, carbonatación y capacidad residual." },
+      { title: "Geotecnia y Taludes", desc: "Estabilidad Bishop/Fellenius, pantallas con anclajes, capacidad portante y suelos Título H." },
+      { title: "Soporte de Legalización", desc: "Levantamientos arquitectónicos/estructurales y conceptos técnicos firmados COPNIA." }
     ],
     icon: 'architecture'
   },
@@ -237,52 +268,26 @@ export const SERVICES: Service[] = [
   },
   {
     id: '12',
-    category: 'ELECTRÓNICA, PYTHON & SQL',
-    title: 'Ingeniería Electrónica, Automatización, Python y SQL',
-    description: 'Soluciones integradas de electrónica, instrumentación industrial, telemetría IoT y desarrollo de software con Python y bases de datos SQL. Unimos hardware de monitoreo y control con backend robusto, APIs, automatización de datos e interfaces web.',
-    image: '/images/services/electronica_python_sql_konte.jpg',
+    category: 'SOFTWARE · PYTHON · SQL · WEB',
+    title: 'Programación Python, Bases de Datos SQL, Automatización y Web',
+    description: 'Desarrollo de software a la medida para empresas: automatización de procesos y reportes en Python, diseño y optimización de bases de datos SQL (PostgreSQL, SQL Server, MySQL, Supabase), APIs REST, pipelines ETL, páginas web React y plataformas con IA.',
+    image: '/images/services/programacion_python_sql_web_konte.jpg',
     images: [
-      '/images/services/electronica_python_sql_konte.jpg',
+      '/images/services/programacion_python_sql_web_konte.jpg',
       '/images/projects/cad_to_bim_clear_composite.jpg'
     ],
-    route: '/servicios/electronica-python-sql',
+    route: '/servicios/programacion-python-sql-web',
     features: [
-      'Ingeniería Electrónica, Sensores e IoT',
-      'Desarrollo de Aplicaciones en Python',
+      'Programación y Automatización Python',
       'Bases de Datos SQL y Pipelines ETL',
-      'Telemetría, Control y Tableros en Tiempo Real'
+      'Páginas Web Corporativas & SEO Técnico',
+      'APIs FastAPI, Tableros KPI e IA Gemini'
     ],
     detailedFeatures: [
-      { title: "Electrónica, Telemetría e IoT", desc: "Integración de sensores, microcontroladores, instrumentación de campo, control automático y monitoreo remoto." },
-      { title: "Programación Python Profesional", desc: "Motores de cálculo, APIs REST (FastAPI/Streamlit), scraping técnico, ETL y automatización documental PDF/Excel." },
-      { title: "Bases de Datos SQL", desc: "Arquitectura relacional en PostgreSQL, SQL Server, MySQL y Supabase con consultas optimizadas y trazabilidad." },
-      { title: "Hardware + Software + Ingeniería", desc: "Sistemas a medida para monitoreo de tanques, estaciones EDS, inventarios técnicos e industria." }
-    ],
-    icon: 'memory'
-  },
-  {
-    id: '7',
-    category: 'TRANSFORMACIÓN DIGITAL & IA',
-    title: 'Software Python, SQL, OpenBIM e Inteligencia Artificial',
-    description: 'Avances tecnológicos e ingeniería de software empresarial: ecosistema StructoPro (73 módulos y 28 motores SSOT LOD 400), conversión CAD a IFC4, análisis OpenSeesPy, bases de datos SQL, automatización Python, desarrollo web React e IA aplicada.',
-    image: '/images/projects/cad_to_bim_clear_composite.jpg',
-    images: [
-      '/images/projects/cad_to_bim_clear_composite.jpg',
-      '/images/services/electronica_python_sql_konte.jpg',
-      '/images/projects/structopro_oficinas_lod400.jpg'
-    ],
-    route: '/servicios/tecnologia',
-    features: [
-      'Automatización Python y SQL / ETL',
-      'CAD 2D a OpenBIM IFC4 LOD 400',
-      'Integración de IA Gemini y ERP Civil',
-      'Desarrollo Web Full-Stack React + TS'
-    ],
-    detailedFeatures: [
-      { title: "Python, ETL & Bases de Datos SQL", desc: "Pipelines automatizados para procesar PDFs, planos DXF, SQL relacional y reportes corporativos." },
-      { title: "Ecosistema StructoPro OpenBIM", desc: "73 módulos y 28 paquetes desacoplados con OpenSeesPy, despiece LOD 400 y exportación nativa IFC4." },
-      { title: "CAD a OpenBIM (IFC4)", desc: "Conversión algorítmica de planimetría DWG/DXF en modelos 3D georreferenciados MAGNA-SIRGAS." },
-      { title: "Web Full-Stack e IA Aplicada", desc: "Plataformas React + TypeScript, bitácoras asistidas por IA y tableros ejecutivos EVM." }
+      { title: "Automatización con Python", desc: "Scripts, APIs REST (FastAPI/Streamlit), extracción masiva PDF/Excel y emisión automática de reportes." },
+      { title: "Bases de Datos SQL", desc: "Arquitectura relacional PostgreSQL, SQL Server, MySQL y Supabase con consultas optimizadas y seguridad." },
+      { title: "Páginas Web y Aplicaciones React", desc: "Sitios corporativos de alto rendimiento con SEO estático pre-renderizado, portales web y dashboards." },
+      { title: "Software a Medida e IA", desc: "Flujos inteligentes de documentos, tableros ejecutivos EVM/KPI y transformación digital empresarial." }
     ],
     icon: 'terminal'
   },
@@ -290,7 +295,7 @@ export const SERVICES: Service[] = [
     id: '8',
     category: 'SOFTWARE SAAS OPENBIM',
     title: 'StructoPro — Suite de Cálculo Estructural LOD 400',
-    description: 'Plataforma web SaaS de cálculo y diseño sismorresistente bajo 14 normativas internacionales (NSR-10, ACI 318, CCP-14, Eurocódigo). Genera planos DXF R2018, modelos IFC4 nativos, memorias DOCX/PDF y presupuestos APU Nivel 4 desde el navegador.',
+    description: 'Plataforma web SaaS de cálculo y diseño sismorresistente bajo 14 normativas internacionales (NSR-10, ACI 318, CCP-14, RETIE, INVIAS). Genera planos DXF R2018, modelos IFC4 nativos, memorias DOCX/PDF y presupuestos APU Nivel 4 desde el navegador.',
     image: '/images/structopro/banner_structopro_cinematico.png',
     images: [
       '/images/structopro/banner_structopro_cinematico.png',
@@ -308,7 +313,7 @@ export const SERVICES: Service[] = [
       'Control ERP Civil y Presupuesto APU Nivel 4'
     ],
     detailedFeatures: [
-      { title: "StructoPro Engineering Suite", desc: "Plataforma SaaS en Python/Streamlit para cálculo estructural de edificios, cimentaciones, muros, puentes y canopies." },
+      { title: "StructoPro Engineering Suite", desc: "Plataforma SaaS en Python/Streamlit para cálculo estructural de edificios, cimentaciones, muros, puentes, placa huella y solar FV." },
       { title: "Modelado OpenBIM LOD 400", desc: "Exportación nativa IFC4 con despiece real de varillas, ganchos 135 grados y pernos AISC." },
       { title: "Suite ERP Civil", desc: "Control financiero, bitácora IA, inventarios SQL en Supabase y actas de obra en tiempo real." },
       { title: "Documentación Automática", desc: "Memorias legales listas para curaduría con fórmulas, verificaciones D/C y cartilla de acero." }

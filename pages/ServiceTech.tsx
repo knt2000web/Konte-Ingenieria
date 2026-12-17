@@ -87,56 +87,56 @@ const ServiceTech: React.FC<ServiceTechProps> = ({ openLightbox }) => {
 
   const solutions = [
     {
-      title: 'Desarrollo Web Profesional',
+      title: 'Desarrollo Web y SEO Técnico',
       icon: Globe,
-      desc: 'Diseño y desarrollo de sitios web corporativos, portales de seguimiento (SPAE / clientes) y plataformas web completas con React, TypeScript y optimización SEO técnica.',
-      items: ['Sitios web corporativos', 'Portales de clientes y trazabilidad', 'Aplicaciones web React + TS', 'SEO técnico y pre-renderizado'],
+      desc: 'Diseño y desarrollo de sitios web corporativos, portales de seguimiento (SPAE / clientes) y plataformas web completas con React, TypeScript y pre-renderizado estático para posicionar en Google.',
+      items: ['Sitios web corporativos', 'Pre-renderizado SSG + Schema.org', 'Portales web React + TypeScript', 'Diseño responsive y rápido'],
       color: 'from-blue-600 to-blue-700',
     },
     {
-      title: 'Electrónica, Sensores y Telemetría IoT',
+      title: 'APIs REST y Automatización Empresarial',
       icon: Cpu,
-      desc: 'Diseño e integración de soluciones electrónicas, instrumentación de campo, adquisición de señales, control industrial y monitoreo remoto conectado a la nube.',
-      items: ['Instrumentación y sensores IoT', 'Microcontroladores y telemetría', 'Automatización y control técnico', 'Monitoreo de obras y tanques'],
+      desc: 'Integración automática entre formularios, Excel, facturación, PDFs e inventarios mediante servicios backend en Python (FastAPI) para eliminar digitación manual.',
+      items: ['APIs FastAPI y microservicios', 'Lectura masiva de PDFs y planos', 'Automatización de reportes y actas', 'Conector de sistemas y formularios'],
       color: 'from-sky-600 to-blue-700',
     },
     {
       title: 'Ingeniería de Datos y ETL en Python',
       icon: Database,
-      desc: 'Pipelines automatizados en Python para extraer, transformar y estructurar información técnica desde PDFs, planos, Excel, APIs y equipos en tiempo real.',
-      items: ['Pipelines ETL en Python', 'Extracción masiva de PDFs', 'APIs FastAPI y microservicios', 'Reportes ejecutivos automatizados'],
+      desc: 'Pipelines automatizados en Python para extraer, limpiar y transformar información técnica desde archivos locales, tablas Excel, consultas web y APIs.',
+      items: ['Pipelines ETL en Python', 'Procesamiento con Pandas y JSON', 'Validación automática de calidad', 'Reportes ejecutivos automatizados'],
       color: 'from-emerald-600 to-teal-600',
     },
     {
-      title: 'Bases de Datos y SQL',
+      title: 'Bases de Datos Relacionales SQL',
       icon: Layers,
-      desc: 'Diseño, optimización y administración de bases de datos relacionales PostgreSQL, SQL Server, MySQL y Supabase para inventarios, APUs y control empresarial.',
-      items: ['Diseño de esquemas relacionales', 'Consultas SQL optimizadas', 'Migración y sincronización JWT', 'Control de integridad de datos'],
+      desc: 'Diseño, optimización y administración de bases de datos PostgreSQL, SQL Server, MySQL y Supabase para inventarios, catálogos APU, clientes y trazabilidad.',
+      items: ['Modelado relacional SQL', 'Consultas y rendimiento optimizado', 'Migración de Excel a SQL con JWT', 'Control de integridad y respaldos'],
       color: 'from-indigo-600 to-blue-600',
     },
     {
       title: 'Automatización Científica con Python',
       icon: Terminal,
-      desc: 'Motores paramétricos personalizados para eliminar tareas manuales repetitivas: cálculo matricial, generación automática de planos DXF, archivos IFC4 y memorias PDF/Word.',
-      items: ['Cálculos normativos automáticos', 'Generación DXF R2018 e IFC4', 'Compilación automática DOCX / PDF', 'Scripts de validación y calidad'],
+      desc: 'Motores paramétricos personalizados para cálculos normativos NSR-10/RETIE/CCP-14, generación automática de planos DXF R2018, archivos IFC4 y memorias PDF/Word.',
+      items: ['Cálculos normativos en Python', 'Generación DXF R2018 e IFC4', 'Compilación automática DOCX / PDF', 'Motores de ingeniería reutilizables'],
       color: 'from-cyan-600 to-blue-600',
     },
     {
       title: 'Integración de IA y Dashboards',
       icon: Bot,
       desc: 'Inteligencia artificial aplicada, visores 3D WebGL LOD 400 y tableros financieros EVM con Curva S conectados directamente a bases de datos SQL.',
-      items: ['Bitácora e IA con modelos Gemini', 'Tableros KPI, EVM y Curva S', 'Visores 3D WebGL interactivos', 'Análisis documental inteligente'],
+      items: ['Asistentes IA con modelos Gemini', 'Tableros KPI, EVM y Curva S', 'Visores 3D WebGL interactivos', 'Análisis documental inteligente'],
       color: 'from-purple-600 to-indigo-600',
     },
   ];
 
   const techStack = [
-    { name: 'Electrónica & IoT', desc: 'Sensores · Telemetría · Control', icon: Cpu },
     { name: 'Python & FastAPI', desc: 'APIs · OpenSeesPy · ETL', icon: Terminal },
-    { name: 'SQL & PostgreSQL', desc: 'Modelado · Consultas · Supabase', icon: Database },
+    { name: 'SQL & PostgreSQL', desc: 'SQL Server · MySQL · Supabase', icon: Database },
+    { name: 'React & TypeScript', desc: 'Páginas Web & Portales', icon: Code },
+    { name: 'Automatización Cloud', desc: 'Scripts · PDF · Excel · APIs', icon: Cpu },
     { name: 'OpenBIM / ifcopenshell', desc: 'IFC4 · LOD 400', icon: Box },
     { name: 'ezdxf & ReportLab', desc: 'DXF R2018 · PDF / DOCX', icon: FileText },
-    { name: 'React & TypeScript', desc: 'Web & Portales SaaS', icon: Code },
     { name: 'Plotly WebGL 3D', desc: 'Rayos X y Modos SAP', icon: BarChart3 },
     { name: 'IA / Modelos Gemini', desc: 'Bitácora y Análisis', icon: BrainCircuit },
   ];
@@ -205,10 +205,10 @@ const ServiceTech: React.FC<ServiceTechProps> = ({ openLightbox }) => {
                 </p>
                 <div className="flex flex-wrap gap-3">
                   <button
-                    onClick={() => navigate('/servicios/electronica-python-sql')}
+                    onClick={() => navigate('/servicios/programacion-python-sql-web')}
                     className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-600 hover:bg-cyan-700 text-white text-sm font-bold rounded-xl transition-all shadow-md"
                   >
-                    <span>Servicios de Electrónica, Python y SQL</span>
+                    <span>Servicios Python, SQL y Páginas Web</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
                   <button
@@ -359,6 +359,125 @@ const ServiceTech: React.FC<ServiceTechProps> = ({ openLightbox }) => {
                       </li>
                     ))}
                   </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* 3B. NUEVAS LÍNEAS DE SERVICIO CON RENDERS 3D OPENBIM (ENTREGABLES_FINALES) */}
+          <div className="mb-20 pt-10 border-t border-slate-200 dark:border-slate-700">
+            <div className="text-center mb-10">
+              <span className="text-indigo-600 dark:text-blue-400 font-bold tracking-widest text-xs uppercase bg-indigo-50 dark:bg-blue-500/10 px-3 py-1 rounded-full border border-indigo-200 dark:border-blue-500/20">
+                Catálogo Audiovisual y Renders OpenBIM 2026
+              </span>
+              <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white mt-3">
+                9 Especialidades Modeladas en Blender 3D y Rayos X LOD 400
+              </h2>
+              <p className="text-slate-600 dark:text-slate-400 max-w-3xl mx-auto mt-3 text-sm md:text-base">
+                Muestra visual de las líneas de servicio desarrolladas con cálculo paramétrico Python, planos DXF ICONTEC, memorias DOCX/PDF y gemelo OpenBIM IFC4.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {[
+                {
+                  title: '01 · Puentes Bailey CCP-14',
+                  norm: 'CCP-14 · HL-93 · 5–8 Días',
+                  img: '/images/projects/puente_bailey_4k.jpg',
+                  alt: 'Puente Bailey CCP-14 KONTE',
+                  route: '/servicios/puentes-bailey-obras-viales',
+                },
+                {
+                  title: '02 · Placa Huella INVIAS',
+                  norm: 'Cartilla INVIAS · PH-01 · D=36"',
+                  img: '/images/projects/placa_huella_invias_3d.jpg',
+                  alt: 'Diseño Placa Huella INVIAS 3D',
+                  route: '/servicios/puentes-bailey-obras-viales',
+                },
+                {
+                  title: '03 · Edificaciones Concreto NSR-10',
+                  norm: 'NSR-10 · Pantallas C.21 · LOD 400',
+                  img: '/images/projects/edificacion_concreto_grua_3d.jpg',
+                  alt: 'Edificación en Concreto NSR-10 con Grúa 3D',
+                  route: '/servicios/diseno-estructural-nsr-10',
+                },
+                {
+                  title: '04 · Albergues Modulares Grupo IV',
+                  norm: 'NSR-10 I=1.50 · Esfera / UNGRD',
+                  img: '/images/projects/albergue_grupo_iv_openbim_3d.jpg',
+                  alt: 'Albergue Comunitario Grupo IV OpenBIM',
+                  route: '/servicios/infraestructura-hospitalaria',
+                },
+                {
+                  title: '05 · Coliseos y Estructuras Metálicas',
+                  norm: 'NSR-10 Tít. F · AISC 360 · AWS D1.1',
+                  img: '/images/projects/coliseo_metalico_atirantado_3d.jpg',
+                  alt: 'Coliseo Metálico Atirantado 3D',
+                  route: '/servicios/diseno-estructural-nsr-10',
+                },
+                {
+                  title: '06 · Corredores Viales y Drenajes',
+                  norm: 'ANI / INVIAS · Res. 1361 / 716',
+                  img: '/images/projects/corredor_vial_obra_drenaje_3d.jpg',
+                  alt: 'Corredor Vial y Drenajes 3D',
+                  route: '/servicios/gestion-ani',
+                },
+                {
+                  title: '07 · Geotecnia y Taludes Anclados',
+                  norm: 'Bishop / Fellenius · NSR-10 Tít. H',
+                  img: '/images/projects/geotecnia_talud_anclado_3d.jpg',
+                  alt: 'Estabilidad de Taludes Anclados 3D',
+                  route: '/servicios/consultoria-patologia-topografia',
+                },
+                {
+                  title: '08 · Energía Solar FV (Con Video)',
+                  norm: 'RETIE · Ley 1715 · Hasta 250 kW',
+                  img: '/images/services/energia_solar_cubierta_3d.jpg',
+                  alt: 'Ingeniería Solar Fotovoltaica 3D',
+                  route: '/servicios/energia-solar-fotovoltaica',
+                },
+                {
+                  title: '09 · Conexiones en Guadua y Bambú',
+                  norm: 'NSR-10 Título G.12 · Acero Inox.',
+                  img: '/images/projects/estructura_guadua_bambu_3d.jpg',
+                  alt: 'Estructuras en Guadua y Bambú 3D',
+                  route: '/servicios/diseno-estructural-nsr-10',
+                },
+              ].map((item, idx) => (
+                <div
+                  key={idx}
+                  className="bg-slate-50 dark:bg-slate-900/80 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition-all shadow-sm hover:shadow-xl flex flex-col group"
+                >
+                  <div
+                    className="relative h-44 overflow-hidden cursor-pointer bg-slate-900"
+                    onClick={() => openLightbox(0, [item.img])}
+                  >
+                    <img
+                      src={item.img}
+                      alt={item.alt}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute top-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity bg-black/50 p-1.5 rounded-lg">
+                      <ZoomIn className="w-4 h-4 text-white" />
+                    </div>
+                  </div>
+                  <div className="p-4 flex flex-col flex-grow justify-between">
+                    <div>
+                      <span className="text-[11px] font-bold text-indigo-600 dark:text-blue-400 uppercase tracking-wider block mb-1">
+                        {item.norm}
+                      </span>
+                      <h4 className="font-bold text-base text-slate-900 dark:text-white mb-2">
+                        {item.title}
+                      </h4>
+                    </div>
+                    <button
+                      onClick={() => navigate(item.route)}
+                      className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-primary dark:text-blue-400 hover:underline w-fit"
+                    >
+                      <span>Ver especialidad y ficha técnica</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
                 </div>
               ))}
             </div>

@@ -46,6 +46,11 @@ export interface SpecialtyPageConfig {
   waMessage: string;
   ctaTitle: string;
   ctaSubtitle: string;
+  galleryImages?: string[];
+  videoUrl?: string;
+  videoPoster?: string;
+  videoTitle?: string;
+  videoDescription?: string;
 }
 
 export interface Project {

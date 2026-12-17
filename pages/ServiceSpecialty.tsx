@@ -29,6 +29,7 @@ const ServiceSpecialty: React.FC<ServiceSpecialtyProps> = ({ specialty, openLigh
 
   const heroGallery = [
     specialty.heroImage,
+    ...(specialty.galleryImages || []).filter((img) => img !== specialty.heroImage),
     ...relatedProjects.map((p) => p.image).filter((img) => img !== specialty.heroImage),
   ];
 
@@ -223,6 +224,75 @@ const ServiceSpecialty: React.FC<ServiceSpecialtyProps> = ({ specialty, openLigh
             </div>
           </section>
 
+          {/* Optional Gallery Images Strip */}
+          {specialty.galleryImages && specialty.galleryImages.length > 0 && (
+            <section className="mb-16 pt-12 border-t border-slate-200 dark:border-slate-700">
+              <div className="mb-6">
+                <span className="text-xs font-bold uppercase tracking-widest text-primary dark:text-blue-400">
+                  Visualización BIM LOD 400 y Planos Constructivos
+                </span>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">
+                  Galería Técnica de Modelos y Láminas
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                {specialty.galleryImages.map((imgUrl, idx) => (
+                  <div
+                    key={idx}
+                    onClick={() => openLightbox(idx, specialty.galleryImages!)}
+                    className="group relative aspect-video rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 cursor-pointer shadow-sm hover:shadow-xl transition-all"
+                  >
+                    <img
+                      src={imgUrl}
+                      alt={`${specialty.h1} - Vista técnica ${idx + 1}`}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
+                      <ZoomIn className="w-7 h-7 text-white drop-shadow-md" />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* Optional Embedded Presentation Video */}
+          {specialty.videoUrl && (
+            <section className="mb-16 pt-12 border-t border-slate-200 dark:border-slate-700">
+              <div className="bg-slate-950 rounded-2xl overflow-hidden border border-slate-800 shadow-2xl grid grid-cols-1 lg:grid-cols-12 items-center">
+                <div className="lg:col-span-7 bg-black">
+                  <video
+                    src={specialty.videoUrl}
+                    poster={specialty.videoPoster || specialty.heroImage}
+                    controls
+                    preload="metadata"
+                    className="w-full aspect-video object-contain"
+                  />
+                </div>
+                <div className="lg:col-span-5 p-6 sm:p-8 text-white">
+                  <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-sky-400 bg-sky-500/10 border border-sky-500/30 px-3 py-1 rounded-full mb-3">
+                    Video Técnico en Producción
+                  </span>
+                  <h2 className="text-xl sm:text-2xl font-extrabold mb-3 leading-snug">
+                    {specialty.videoTitle || specialty.h1}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
+                    {specialty.videoDescription || specialty.heroSummary}
+                  </p>
+                  <a
+                    href={waLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-5 py-3 bg-primary hover:bg-secondary text-white font-bold rounded-xl text-xs transition-colors shadow-lg"
+                  >
+                    <MessageCircle className="w-4 h-4" />
+                    <span>Cotizar Diseño a la Medida</span>
+                  </a>
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* Related Real Projects */}
           {relatedProjects.length > 0 && (
             <section className="mb-16 pt-12 border-t border-slate-200 dark:border-slate-700">
@@ -337,12 +407,16 @@ const ServiceSpecialty: React.FC<ServiceSpecialtyProps> = ({ specialty, openLigh
                 Diseño Estructural NSR-10
               </Link>
               <span>|</span>
+              <Link to="/servicios/energia-solar-fotovoltaica" className="hover:text-white underline">
+                Paneles Solares RETIE / Ley 1715
+              </Link>
+              <span>|</span>
               <Link to="/servicios/licencias-construccion-curaduria" className="hover:text-white underline">
                 Licencias Curaduría
               </Link>
               <span>|</span>
-              <Link to="/servicios/electronica-python-sql" className="hover:text-white underline">
-                Electrónica, Python y SQL
+              <Link to="/servicios/programacion-python-sql-web" className="hover:text-white underline">
+                Python, SQL y Páginas Web
               </Link>
               <span>|</span>
               <Link to="/servicios/structopro" className="hover:text-white underline">

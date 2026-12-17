@@ -66,18 +66,25 @@ const Navbar: React.FC<NavbarProps> = ({ onLoginClick, isLoggedIn, isDarkMode, t
   const searchCatalog = useMemo<SearchItem[]>(() => {
     const corePages: SearchItem[] = [
       {
-        title: 'Ingeniería Electrónica, Automatización, Python y SQL',
-        subtitle: 'Instrumentación IoT, telemetría, control electrónico, desarrollo Python (APIs/ETL) y bases de datos SQL.',
-        category: 'Electrónica & Datos',
-        path: '/servicios/electronica-python-sql',
-        keywords: 'electronica ingenieria electronica sensores iot telemetria plc control python fastapi etl sql postgresql mysql supabase bases de datos',
+        title: 'Ingeniería Solar Fotovoltaica (Paneles Solares · Ley 1715)',
+        subtitle: 'Diseño solar en cubierta c/ litio (5-8 días), terreno hasta 250 kW, estudio 365d dron RTK y RETIE.',
+        category: 'Energía Solar',
+        path: '/servicios/energia-solar-fotovoltaica',
+        keywords: 'energia solar paneles solares fotovoltaica retie ntc 2050 ley 1715 creg 174 cubierta terreno 250 kw baterias litio dron rtk',
       },
       {
-        title: 'Diseño Estructural NSR-10 y Vulnerabilidad Sísmica',
-        subtitle: 'Cálculo estructural sismorresistente, reforzamientos, cimentaciones y memorias COPNIA para curaduría.',
+        title: 'Programación Python, Bases de Datos SQL, Automatizaciones y Web',
+        subtitle: 'Automatización de procesos y reportes en Python, bases de datos SQL, APIs, ETL y sitios web React SEO.',
+        category: 'Software · Python · SQL',
+        path: '/servicios/programacion-python-sql-web',
+        keywords: 'programacion python automatizaciones excel pdf fastapi etl sql postgresql mysql supabase paginas web react seo',
+      },
+      {
+        title: 'Diseño Estructural NSR-10, Metálicas, Guadua y Vulnerabilidad Sísmica',
+        subtitle: 'Edificios NSR-10, coliseos atirantados AISC 360, guadua Título G, reforzamientos y memorias COPNIA.',
         category: 'Ingeniería Estructural',
         path: '/servicios/diseno-estructural-nsr-10',
-        keywords: 'diseno estructural nsr-10 vulnerabilidad sismica reforzamiento cimentaciones zapatas pantallas copnia memorias calculo',
+        keywords: 'diseno estructural nsr-10 coliseo metalico guadua bambu vulnerabilidad sismica reforzamiento cimentaciones zapatas pantallas copnia',
       },
       {
         title: 'Licencias de Construcción y Trámite ante Curadurías',
@@ -87,11 +94,11 @@ const Navbar: React.FC<NavbarProps> = ({ onLoginClick, isLoggedIn, isDarkMode, t
         keywords: 'licencia construccion curaduria reconocimiento edificaciones ampliacion planos memorias boyaca duitama',
       },
       {
-        title: 'Puentes Bailey CCP-14 y Obras Viales',
-        subtitle: 'Puentes metálicos modulares, estribos en concreto, muros cantilever y cárcamos pesados ACI 350.',
-        category: 'Puentes y Vías',
+        title: 'Puentes Bailey CCP-14, Placa Huella INVIAS, Taludes y Cárcamos',
+        subtitle: 'Puentes modulares, vías placa huella PH-01, taludes anclados, muros cantilever y cárcamos ACI 350.',
+        category: 'Puentes, Vías y Geotecnia',
         path: '/servicios/puentes-bailey-obras-viales',
-        keywords: 'puentes bailey ccp-14 muros contencion cantilever carcamo cubierta voladizo vias 4g',
+        keywords: 'puentes bailey ccp-14 placa huella invias taludes anclados muros contencion cantilever carcamo cubierta voladizo vias 4g',
       },
       {
         title: 'Tanques de Almacenamiento Industrial AWWA D103 / NFPA 22',
@@ -119,7 +126,7 @@ const Navbar: React.FC<NavbarProps> = ({ onLoginClick, isLoggedIn, isDarkMode, t
         subtitle: 'Avances creados: 73 módulos StructoPro, OpenSeesPy, IFC4 LOD 400, CAD a BIM, Python, SQL, ERP Civil e IA.',
         category: 'Tecnología y Avances',
         path: '/servicios/tecnologia',
-        keywords: 'tecnologia software avances openbim ifc4 lod 400 openseespy python sql electronica dxf docx pdf apu erp ia gemini etl desarrollo web',
+        keywords: 'tecnologia software avances openbim ifc4 lod 400 openseespy python sql paginas web dxf docx pdf apu erp ia gemini etl',
       },
       {
         title: 'StructoPro — Suite de Ingeniería Estructural',
@@ -489,7 +496,7 @@ const Navbar: React.FC<NavbarProps> = ({ onLoginClick, isLoggedIn, isDarkMode, t
                 ))
               ) : (
                 <div className="py-10 text-center text-sm text-slate-500 dark:text-slate-400">
-                  No se encontraron coincidencias para "{searchQuery}". Intente con términos como "estructural", "electrónica", "Python", "SQL", "StructoPro", "puentes" o "licencias".
+                  No se encontraron coincidencias para "{searchQuery}". Intente con términos como "estructural", "solar", "placa huella", "Python", "SQL", "StructoPro" o "licencias".
                 </div>
               )}
             </div>

@@ -79,6 +79,18 @@
     <priority>0.92</priority>
   </url>
   <url>
+    <loc>https://www.konteingenieria.com/servicios/energia-solar-fotovoltaica</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://www.konteingenieria.com/servicios/programacion-python-sql-web</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
     <loc>https://www.konteingenieria.com/servicios/licencias-construccion-curaduria</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -104,12 +116,6 @@
   </url>
   <url>
     <loc>https://www.konteingenieria.com/servicios/consultoria-patologia-topografia</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.92</priority>
-  </url>
-  <url>
-    <loc>https://www.konteingenieria.com/servicios/electronica-python-sql</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>

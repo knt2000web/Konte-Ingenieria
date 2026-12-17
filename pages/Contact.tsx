@@ -163,7 +163,7 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
               <>
                 <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Envíenos un Mensaje</h2>
                 <p className="text-gray-600 dark:text-gray-400 mb-10">
-                  Complete el formulario para cotizaciones de ingeniería civil, diseño estructural, infraestructura vial, electrónica, Python, SQL o software a medida.
+                  Complete el formulario para cotizaciones de ingeniería civil, diseño estructural, placa huella, energía solar, Python, SQL o desarrollo de páginas web.
                 </p>
 
                 <form onSubmit={handleSubmit} className="space-y-6">
@@ -224,11 +224,11 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
                       className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-700/50 dark:text-white rounded-xl border border-gray-200 dark:border-gray-600 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all cursor-pointer"
                     >
                       <option>Diseño Estructural NSR-10 / Licencias Curaduría</option>
+                      <option>Paneles Solares y Plantas Fotovoltaicas (RETIE / Ley 1715)</option>
                       <option>Estaciones de Servicio (EDS) / Gestión Normativa ANI e INVIAS</option>
-                      <option>Puentes Bailey CCP-14, Muros de Contención y Obras Viales</option>
+                      <option>Puentes Bailey CCP-14, Placa Huella, Taludes y Cárcamos</option>
                       <option>Tanques Industriales AWWA D103 / NFPA 22</option>
-                      <option>Ingeniería Electrónica, Automatización, IoT y Telemetría</option>
-                      <option>Desarrollo Python, Bases de Datos SQL, ETL e IA</option>
+                      <option>Programación Python, Bases de Datos SQL, Automatizaciones y Web</option>
                       <option>StructoPro OpenBIM LOD 400 (Licencias / Software)</option>
                       <option>Infraestructura Hospitalaria (Res. 3100) / Patología / Propiedad Horizontal</option>
                     </select>
@@ -245,7 +245,7 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-700/50 dark:text-white rounded-xl border border-gray-200 dark:border-gray-600 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all resize-none"
-                      placeholder="Describa brevemente su proyecto de ingeniería, obra o sistema electrónico / Python / SQL..."
+                      placeholder="Describa brevemente su proyecto de ingeniería, obra solar o desarrollo Python / SQL / web..."
                     ></textarea>
                   </div>
 

@@ -5,59 +5,65 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
     slug: 'diseno-estructural-nsr-10',
     route: '/servicios/diseno-estructural-nsr-10',
     badge: 'Ingeniería Estructural NSR-10',
-    h1: 'Diseño Estructural NSR-10 y Vulnerabilidad Sísmica en Colombia',
+    h1: 'Diseño Estructural NSR-10, Metálicas, Guadua y Vulnerabilidad Sísmica',
     seoTitle: 'Diseño Estructural NSR-10 y Vulnerabilidad Sísmica | KONTE Ingeniería',
     seoDescription:
-      'Firma de diseño estructural NSR-10 en Colombia: cálculo sismorresistente, estudios de vulnerabilidad sísmica, reforzamientos, cimentaciones y memorias firmadas COPNIA para curaduría.',
+      'Firma de diseño estructural NSR-10 en Colombia: edificios en concreto, estructuras metálicas atirantadas, guadua Título G, albergues Grupo IV, vulnerabilidad sísmica y memorias COPNIA.',
     seoKeywords:
-      'diseño estructural NSR-10, firma de ingeniería de diseño estructural, cálculo estructural Colombia, estudios de vulnerabilidad sísmica, reforzamiento estructural, planos estructurales curaduría, OpenBIM LOD 400',
-    heroImage: '/images/projects/structopro_oficinas_lod400.jpg',
-    heroAlt: 'Diseño estructural aporticado y pantallas sismo-resistentes NSR-10 KONTE',
+      'diseño estructural NSR-10, firma de ingeniería de diseño estructural, cálculo estructural Colombia, estudios de vulnerabilidad sísmica, estructuras metálicas AISC 360, conexiones guadua bambú NSR-10, planos estructurales curaduría, OpenBIM LOD 400',
+    heroImage: '/images/projects/edificacion_concreto_grua_3d.jpg',
+    heroAlt: 'Diseño estructural aporticado NSR-10 y pantallas sismo-resistentes KONTE',
     heroSummary:
-      'Análisis dinámico modal espectral, diseño en concreto reforzado y acero estructural AISC 360, cimentaciones y memorias legales NSR-10 listas para aprobación en curaduría.',
+      'Análisis dinámico modal espectral y no lineal OpenSeesPy en concreto reforzado, estructuras metálicas AISC 360 y guadua/bambú Título G con memorias firmadas COPNIA.',
+    galleryImages: [
+      '/images/projects/edificacion_concreto_grua_3d.jpg',
+      '/images/projects/edificacion_concreto_rayosx_lod400.jpg',
+      '/images/projects/coliseo_metalico_atirantado_3d.jpg',
+      '/images/projects/estructura_guadua_bambu_3d.jpg',
+    ],
     introBadge: 'Carrera Principal · Rigor Normativo',
     introTitle: 'Ingeniería Estructural Calculada Para Aprobación Curatorial y Obra Segura',
     introParagraphs: [
-      'En KONTE diseñamos y verificamos estructuras residenciales, comerciales, industriales e institucionales bajo cumplimiento estricto del Reglamento Colombiano de Construcción Sismo Resistente (NSR-10, Títulos A, B, C, D, E, F, H, J y K). Cada proyecto combina más de 26 años de criterio constructivo con modelado computacional matricial avanzado y verificación en OpenSeesPy.',
-      'Entregamos expedientes completos sin reprocesos: modelos geométricos 3D OpenBIM IFC4 LOD 400, control estricto de derivas inelásticas, despiece detallado de acero con longitudes de anclaje y ganchos sísmicos a 135 grados, planos DXF R2018 con rótulo técnico y memorias de cálculo firmadas por ingeniero civil matriculado COPNIA.',
+      'En KONTE diseñamos y verificamos edificaciones residenciales, comerciales, coliseos metálicos, albergues comunitarios Grupo IV y estructuras industriales bajo cumplimiento estricto del Reglamento Colombiano de Construcción Sismo Resistente (NSR-10, Títulos A al K). Cada proyecto integra más de 26 años de criterio constructivo con cálculo matricial en OpenSeesPy y despiece OpenBIM LOD 400.',
+      'Entregamos expedientes completos listos para curaduría y construcción: modelos tridimensionales IFC4 con cero interferencias, control riguroso de derivas, despiece sísmico con estribos cerrados a 135 grados, planos DXF R2018 ICONTEC, cartilla comercial de acero y memorias de cálculo firmadas con matrícula profesional COPNIA.',
     ],
     kpis: [
       { value: '+26 Años', label: 'Experiencia Estructural' },
-      { value: 'NSR-10 · ACI 318', label: 'Cálculo Sismo-Resistente' },
+      { value: 'NSR-10 · ACI 318', label: 'Concreto, Acero y Guadua' },
       { value: 'IFC4 + DXF', label: 'Entregables OpenBIM LOD 400' },
     ],
-    normsOrStack: ['NSR-10 Títulos A–K', 'ACI 318-19', 'AISC 360 / 341', 'OpenSeesPy', 'OpenBIM IFC4 LOD 400'],
+    normsOrStack: ['NSR-10 Títulos A–K', 'ACI 318-19', 'AISC 360 / AWS D1.1', 'OpenSeesPy', 'OpenBIM IFC4 LOD 400'],
     capabilities: [
       {
         title: 'Edificaciones Aporticadas y Duales',
-        desc: 'Pórticos resistentes a momento y sistemas combinados con muros estructurales C.21 (DES / DMO) para proyectos de vivienda, oficinas y comercio.',
+        desc: 'Pórticos resistentes a momento y sistemas combinados con pantallas sísmicas C.21 (DES / DMO) para proyectos de vivienda, oficinas y edificios multi-piso.',
       },
       {
-        title: 'Estudios de Vulnerabilidad Sísmica',
-        desc: 'Diagnóstico estructural de edificaciones existentes (Capítulo A.10 NSR-10) con índices de sobreesfuerzo, flexibilidad y plan de intervención.',
+        title: 'Estructuras Metálicas Atirantadas y Coliseos',
+        desc: 'Cubiertas deportivas de grandes luces, canopies EDS, cerchas tubulares HSS y perfilería laminada bajo succión de viento NSR-10 B.6 y AISC 360.',
       },
       {
-        title: 'Estructuras Metálicas y Cerchas Especiales',
-        desc: 'Naves industriales, canopies de grandes luces, cubiertas en voladizo y cabañas alpinas mixtas en perfiles tubulares HSS y perfilería IPE/HEA.',
+        title: 'Estudios de Vulnerabilidad Sísmica y Reforzamiento',
+        desc: 'Diagnóstico estructural de edificaciones existentes (Capítulo A.10 NSR-10) y diseño de encamisados, muros adicionados o anclajes epóxicos.',
       },
       {
         title: 'Cimentaciones Superficiales y Profundas',
-        desc: 'Zapatas aisladas, combinadas, vigas de amarre, losas macizas/aligeradas y cabezales sobre pilotes articulados con el estudio geotécnico.',
+        desc: 'Zapatas aisladas, combinadas, vigas de amarre, losas macizas y cabezales sobre pilotes integrados con el estudio geotécnico Título H.',
       },
       {
-        title: 'Reforzamientos Estructurales',
-        desc: 'Ingeniería de intervención mediante encamisados, muros adicionados, anclajes epóxicos y fibras de carbono para ampliaciones o cambios de uso.',
+        title: 'Albergues Modulares Grupo IV y Guadua Título G',
+        desc: 'Edificaciones indispensables Grupo IV y conexiones metálicas industrializadas en bambú/guadua bajo NSR-10 Título G.12.',
       },
       {
-        title: 'Revisión Independiente de Diseños',
-        desc: 'Auditoría normativa de planos y memorias existentes para destrabar observaciones técnicas en curadurías urbanas y planeación municipal.',
+        title: 'Revisión y Contestación Curatorial',
+        desc: 'Auditoría normativa de planos y memorias existentes para resolver actas de observaciones ante curadurías y planeación.',
       },
     ],
     deliverables: [
       'Memoria de cálculo estructural detallada en Word (.docx) y PDF conforme a NSR-10 A.1.5.3',
-      'Planos estructurales completos de cimentación, entrepisos, columnas, vigas, muros y cubierta (DWG/DXF y PDF)',
-      'Despiece constructivo y cartilla comercial de figuración de acero en kilogramos (#2 a #10)',
-      'Modelo tridimensional OpenBIM IFC4 LOD 400 compatible con Revit, Archicad y visores estándar',
+      'Planos estructurales completos de cimentación, entrepisos, columnas, vigas, cubierta y uniones (DWG/DXF y PDF)',
+      'Despiece constructivo y cartilla comercial de figuración de acero en kilogramos (NTC 2289)',
+      'Modelo tridimensional OpenBIM IFC4 LOD 400 compatible con Revit y Archicad',
       'Memorial de responsabilidad civil estructural, copia de matrícula COPNIA y certificado de vigencia',
     ],
     processSteps: [
@@ -67,7 +73,7 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
       },
       {
         title: 'Pre-dimensionamiento y Análisis Sísmico',
-        desc: 'Estructuramos pórticos/muros, combinaciones de carga gravitacionales, viento, nieve y sismo modal espectral.',
+        desc: 'Estructuramos pórticos, muros o cerchas metálicas con combinaciones gravitacionales, viento, granizo y sismo modal espectral.',
       },
       {
         title: 'Diseño de Elementos y Despiece LOD 400',
@@ -107,6 +113,215 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
       'Envíenos su proyecto arquitectónico o requerimientos de obra y reciba una propuesta técnica clara con tiempos y entregables exactos.',
   },
   {
+    slug: 'energia-solar-fotovoltaica',
+    route: '/servicios/energia-solar-fotovoltaica',
+    badge: 'Energía Solar RETIE · NSR-10 · Ley 1715',
+    h1: 'Diseño Integral de Paneles Solares y Plantas Fotovoltaicas (Cubierta y Terreno)',
+    seoTitle: 'Diseño de Paneles Solares y Plantas Fotovoltaicas RETIE Ley 1715 | KONTE',
+    seoDescription:
+      'Ingeniería eléctrica, estructural y financiera de sistemas solares fotovoltaicos en cubierta con baterías de litio, plantas en terreno hasta 250 kW, estudio solar 365 días con dron RTK y beneficios Ley 1715.',
+    seoKeywords:
+      'diseño paneles solares Colombia, ingeniería fotovoltaica RETIE NTC 2050, plantas solares hasta 250 kW, estudio solar 365 días dron RTK, estructura antiviento paneles solares NSR-10, proyectos energía solar Ley 1715 CREG 174',
+    heroImage: '/images/services/energia_solar_cubierta_3d.jpg',
+    heroAlt: 'Diseño 3D de sistema solar fotovoltaico en cubierta industrial con respaldo KONTE',
+    heroSummary:
+      'No empieces comprando equipos sin cálculo. Diseñamos plantas solares a la medida en cubierta con baterías de litio (5 a 8 días) y terreno hasta 250 kW bajo RETIE, NTC 2050, NSR-10 y Ley 1715.',
+    galleryImages: [
+      '/images/services/energia_solar_cubierta_3d.jpg',
+      '/images/services/energia_solar_rayosx_3d.jpg',
+      '/images/services/energia_solar_plano_cubierta.jpg',
+      '/images/services/energia_solar_plano_terreno.jpg',
+    ],
+    videoUrl: '/videos/konte_energia_solar_fv.mp4',
+    videoPoster: '/images/services/energia_solar_cubierta_3d.jpg',
+    videoTitle: 'Ingeniería Solar KONTE: Cubierta con Respaldo + Terreno hasta 250 kW',
+    videoDescription:
+      'Protección completa desde paneles hasta tablero general y SPT, cálculo estructural antiviento sobre cubierta NSR-10, análisis de sombras 365 días y evaluación financiera bajo Ley 1715.',
+    introBadge: 'Electricidad + Estructura + Ley 1715',
+    introTitle: 'Ingeniería Fotovoltaica Completa: Desde el Anclaje Antiviento Hasta la Conexión a Red',
+    introParagraphs: [
+      'Instalar energía solar sin ingeniería eléctrica y estructural previa expone las cubiertas a filtraciones, fallas por succión de viento, protecciones insuficientes o retornos económicos inflados. En KONTE calculamos integralmente la planta fotovoltaica adaptada a su recibo de energía, cubierta o terreno en Colombia.',
+      'Ofrecemos dos servicios claros y modulares: el diseño de plantas solares en cubierta o terreno en baja tensión hasta 250 kW (entregado en 5 a 8 días hábiles), y el estudio solar en campo durante 365 días opcional mediante dron RTK, carta estereográfica 360 grados y análisis de horizonte topográfico real.',
+    ],
+    kpis: [
+      { value: '5 a 8 Días', label: 'Diseño Solar en Cubierta' },
+      { value: 'Hasta 250 kW', label: 'Plantas en Terreno Baja Tensión' },
+      { value: 'RETIE · Ley 1715', label: 'Planos + Flujo de Caja' },
+    ],
+    normsOrStack: ['RETIE / NTC 2050 Sec. 690', 'NSR-10 Título B.6 Viento', 'Ley 1715 / CREG 174', 'Carta Solar 360° + Dron RTK', 'OpenBIM IFC4 + DXF'],
+    capabilities: [
+      {
+        title: 'Diseño Solar en Cubierta con Respaldo en Litio',
+        desc: 'Dimensionamiento completo de arreglos PV, inversor híbrido u on-grid, banco de baterías de litio, transferencia ATS, protecciones DC/AC y puesta a tierra.',
+      },
+      {
+        title: 'Cálculo Estructural Antiviento y Anclajes NSR-10',
+        desc: 'Verificación de correas y cubierta existente por succión de viento NSR-10 Título B.6, selección de rieles 6063-T6 y anclajes L-Foot impermeabilizados con EPDM.',
+      },
+      {
+        title: 'Plantas Solares en Terreno Hasta 250 kW',
+        desc: 'Implantación georreferenciada CTM12, estructuras de soporte hincadas o con zapatas en concreto, cerramiento y caseta de inversores y transformador.',
+      },
+      {
+        title: 'Estudio Solar 365 Días con Dron RTK (Opcional)',
+        desc: 'Medición de terreno en 20 días en campo con levantamiento fotogramétrico, perfil topográfico de horizonte 360°, mapa horario de irradiación y sombras reales.',
+      },
+      {
+        title: 'Diagrama Unifilar y Matriz de Protecciones RETIE',
+        desc: 'Planos listos para radicación ante operador de red y dictamen RETIE: fusibles gPV, descargadores SPD DC/AC, seccionamiento bajo carga y RCD Tipo B.',
+      },
+      {
+        title: 'Evaluación Financiera y Beneficios Tributarios',
+        desc: 'Análisis horario 24h generación vs consumo, presupuesto APU en pesos colombianos, TIR, tiempo de recuperación y beneficios Ley 1715 (renta e IVA).',
+      },
+    ],
+    deliverables: [
+      'Planos constructivos ICONTEC (Lámina FV-01 / SOL-01): implantación CTM12, diagrama unifilar completo y corte de anclaje',
+      'Memoria de cálculo eléctrico RETIE / NTC 2050 Sec. 690 (caída de tensión, cortocircuito, conductores y puesta a tierra)',
+      'Verificación estructural de cubierta, succión de viento y cimentaciones bajo NSR-10',
+      'Lista comercial exacta de equipos, presupuesto APU detallado y flujo de caja proyectado bajo Ley 1715 y CREG 174',
+    ],
+    processSteps: [
+      {
+        title: 'Análisis de Factura y Geometría del Predio',
+        desc: 'Evaluamos perfil de consumo energético, área de cubierta o terreno y ubicación para obtener radiación satelital oficial.',
+      },
+      {
+        title: 'Diseño Eléctrico y Verificación Estructural',
+        desc: 'Calculamos strings, inversor, banco de litio, protecciones RETIE y esfuerzos de viento sobre estructura de montaje.',
+      },
+      {
+        title: 'Estudio Solar en Campo (Si Aplica en Terreno)',
+        desc: 'Ejecutamos campaña topográfica con dron RTK (20 días) para mapear horizonte 360 grados y pérdidas reales por sombreado.',
+      },
+      {
+        title: 'Entrega de Expediente Técnico Firmado',
+        desc: 'Recibe planos DXF/PDF, unifilar, APU y memoria lista para compra controlada de equipos, conexión a red o licitación.',
+      },
+    ],
+    relatedProjectIds: ['2026-eds-guamal', '2026-cabana'],
+    faqs: [
+      {
+        question: '¿Por qué hacer el diseño antes de comprar los paneles e inversores?',
+        answer:
+          'Porque evita sobredimensionar equipos, asegura compatibilidad de voltaje en strings, protege su techo contra levantamiento por viento o goteras y garantiza cumplimiento previo ante el operador de red y RETIE.',
+      },
+      {
+        question: '¿Cuánto demora el diseño solar en cubierta vs el estudio de terreno?',
+        answer:
+          'Los plazos son claros y separados: el diseño integral en cubierta se entrega en 5 a 8 días hábiles; si su proyecto es en terreno y requiere campaña opcional de medición solar en campo con dron RTK, toma 20 días en campo.',
+      },
+      {
+        question: '¿Entregan análisis de rentabilidad bajo Ley 1715?',
+        answer:
+          'Sí. Incluimos balance horario, cálculo de ahorro estimado en factura, análisis APU de inversión y proyección financiera considerando deducciones y exclusiones de Ley 1715 y CREG 174.',
+      },
+    ],
+    waMessage: 'Hola KONTE, me interesa cotizar el diseño de un sistema o planta de Energía Solar Fotovoltaica.',
+    ctaTitle: 'Diseñe su Planta Solar Con Respaldo Eléctrico, Estructural y Financiero',
+    ctaSubtitle:
+      'Envíenos su última factura de energía y ubicación del predio para presentar una propuesta técnica a la medida.',
+  },
+  {
+    slug: 'programacion-python-sql-web',
+    route: '/servicios/programacion-python-sql-web',
+    badge: 'Python · SQL · Páginas Web · Automatización',
+    h1: 'Programación en Python, Bases de Datos SQL, Automatizaciones y Páginas Web',
+    seoTitle: 'Desarrollo Python, Bases de Datos SQL y Páginas Web en Colombia | KONTE',
+    seoDescription:
+      'Servicios profesionales en Colombia de programación Python, automatización de procesos y reportes, arquitectura y consultas en bases de datos SQL, APIs, desarrollo web React y soluciones empresariales.',
+    seoKeywords:
+      'programación Python Colombia, automatización procesos Python, bases de datos SQL PostgreSQL SQL Server MySQL, desarrollo web React TypeScript Colombia, APIs FastAPI Python, pipelines ETL Excel PDF a SQL, optimización consultas SQL, KONTE software',
+    heroImage: '/images/services/programacion_python_sql_web_konte.jpg',
+    heroAlt: 'Estación de desarrollo de software en Python, arquitectura SQL y aplicaciones web KONTE',
+    heroSummary:
+      'Automatizamos procesos empresariales en Python, diseñamos y optimizamos bases de datos SQL y construimos páginas web corporativas y plataformas en la nube listas para producir resultados.',
+    introBadge: 'Software Empresarial, Datos y Automatización',
+    introTitle: 'Código Limpio, Automatización Real y Bases de Datos Confiables Para Su Negocio',
+    introParagraphs: [
+      'Muchas empresas pierden horas valiosas consolidando hojas de Excel a mano, cruzando facturas o PDFs repetitivos y sufriendo consultas lentas o páginas web que nadie encuentra en Google. En KONTE combinamos ingeniería de software práctica con rigor analítico para resolver esos cuellos de botella con soluciones limpias, rápidas y escalables.',
+      'Trabajamos proyectos independientes de programación Python, arquitectura y optimización SQL, desarrollo de sitios web corporativos con SEO técnico pre-renderizado, portales administrativos y sistemas integrados con Inteligencia Artificial.',
+    ],
+    kpis: [
+      { value: 'Python / FastAPI', label: 'Automatización, ETL y APIs' },
+      { value: 'SQL / PostgreSQL', label: 'Bases de Datos Optimizadas' },
+      { value: 'React + SEO SSG', label: 'Webs y Portales Corporativos' },
+    ],
+    normsOrStack: ['Python 3 · FastAPI · Pandas', 'PostgreSQL · SQL Server · MySQL · Supabase', 'React · TypeScript · Tailwind', 'ETL · PDF / Excel Automation', 'SEO Técnico & Pre-renderizado'],
+    capabilities: [
+      {
+        title: 'Programación y Automatización en Python',
+        desc: 'Scripts robustos, motores matemáticos, lectura/extracción masiva desde PDFs y Excel, generación automática de documentos Word/PDF/DXF y automatización de tareas diarias.',
+      },
+      {
+        title: 'Bases de Datos Relacionales SQL',
+        desc: 'Diseño limpio de tablas y relaciones, optimización de consultas lentas, migración de hojas sueltas hacia PostgreSQL, SQL Server, MySQL o Supabase con seguridad JWT.',
+      },
+      {
+        title: 'Desarrollo de Páginas Web y SEO Técnico',
+        desc: 'Sitios web corporativos ultra rápidos, arquitectura multipágina indexable en Google (SSG + Sitemap + Schema.org), diseño responsive y conversión directa por WhatsApp.',
+      },
+      {
+        title: 'APIs REST, Backend y Microservicios',
+        desc: 'Integración entre sistemas contables, inventarios, formularios web y plataformas internas mediante APIs documentadas en FastAPI / Node.',
+      },
+      {
+        title: 'Pipelines ETL y Analítica de Negocio',
+        desc: 'Limpieza automática de datos crudos para alimentar tableros de indicadores ejecutivos, auditorías financieras y reportes gerenciales sin trabajo manual.',
+      },
+      {
+        title: 'Aplicaciones Web a Medida e IA Aplicada',
+        desc: 'Portales para clientes, ERP livianos, buscadores internos y flujos inteligentes asistidos por modelos de lenguaje (Gemini / LLM) sobre documentos propios.',
+      },
+    ],
+    deliverables: [
+      'Código fuente modular, documentado y versionado en GitHub bajo buenas prácticas',
+      'Modelo entidad-relación SQL, diccionario de datos, scripts reproducibles y respaldo automático',
+      'Página web o aplicación desplegada en la nube (Vercel / Streamlit / servidor propio) lista para producción',
+      'Capacitación práctica y transferencia completa del proyecto al equipo de su empresa',
+    ],
+    processSteps: [
+      {
+        title: 'Diagnóstico del Proceso Manual o Sistema Actual',
+        desc: 'Identificamos cuellos de botella en Excel, SQL, reportes o visibilidad web y definimos la arquitectura más simple y efectiva.',
+      },
+      {
+        title: 'Prototipo Funcional y Esquema de Datos',
+        desc: 'Validamos scripts Python, estructura de base de datos SQL o bocetos web interactivos desde los primeros días.',
+      },
+      {
+        title: 'Desarrollo, Pruebas y Optimización',
+        desc: 'Implementamos pruebas automatizadas, afinamos rendimiento de consultas SQL y aseguramos indexación SEO.',
+      },
+      {
+        title: 'Puesta en Producción y Soporte',
+        desc: 'Publicamos en la nube con seguimiento inicial y documentación clara para operar sin fricciones.',
+      },
+    ],
+    relatedProjectIds: ['2026-eds-guamal', '2026-carcamo-duitama'],
+    faqs: [
+      {
+        question: '¿Realizan proyectos de Python, SQL o páginas web para empresas fuera del sector construcción?',
+        answer:
+          'Sí. Desarrollamos automatizaciones en Python, bases de datos SQL, APIs y sitios web profesionales para comercios, contadores, clínicas, empresas de servicios, logística e industria.',
+      },
+      {
+        question: '¿Pueden automatizar reportes repetitivos en Excel o cruce de cientos de PDFs?',
+        answer:
+          'Sí. Es uno de los servicios más solicitados: reemplazamos horas de digitación manual por un flujo en Python que lee los archivos, valida reglas, guarda en SQL y entrega el reporte final en segundos.',
+      },
+      {
+        question: '¿Las páginas web que desarrollan quedan listas para posicionarse en Google?',
+        answer:
+          'Sí. Entregamos sitios con pre-renderizado estático multi-ruta, etiquetas canónicas correctas, datos estructurados Schema.org, sitemap XML automático y alta velocidad de carga.',
+      },
+    ],
+    waMessage: 'Hola KONTE, me interesa cotizar un desarrollo en Python, base de datos SQL, automatización o página web.',
+    ctaTitle: '¿Quiere Automatizar con Python, Ordenar su SQL o Lanzar su Web?',
+    ctaSubtitle:
+      'Cuéntenos qué proceso quiere automatizar o qué plataforma necesita construir y le entregamos propuesta técnica y alcance claro.',
+  },
+  {
     slug: 'licencias-construccion-curaduria',
     route: '/servicios/licencias-construccion-curaduria',
     badge: 'Curadurías y Planeación',
@@ -115,7 +330,7 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
     seoDescription:
       'Trámite integral de licencias de construcción, reconocimiento de edificaciones, ampliación, modificación y reforzamiento estructural ante curadurías urbanas en Colombia.',
     seoKeywords:
-      'licencias de construcción Boyacá, licencia de construcción Duitama, reconocimiento de edificaciones existentes, trámite ante curaduría urbana, planes y memorias NSR-10, licencia ampliación comercial',
+      'licencias de construcción Boyacá, licencia de construcción Duitama, reconocimiento de edificaciones existentes, trámite ante curaduría urbana, planos y memorias NSR-10, licencia ampliación comercial',
     heroImage: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1600',
     heroAlt: 'Gestión técnica y radicación de licencias de construcción ante curaduría - KONTE',
     heroSummary:
@@ -209,96 +424,102 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
   {
     slug: 'puentes-bailey-obras-viales',
     route: '/servicios/puentes-bailey-obras-viales',
-    badge: 'Puentes CCP-14 y Obras Viales',
-    h1: 'Diseño Estructural de Puentes Bailey (CCP-14) y Obras Viales Pesadas',
-    seoTitle: 'Diseño de Puentes Bailey CCP-14, Muros Cantilever y Cárcamos | KONTE',
+    badge: 'Puentes · Placa Huella · Taludes · Cárcamos',
+    h1: 'Puentes Bailey (CCP-14), Placa Huella INVIAS, Taludes y Obras Viales',
+    seoTitle: 'Puentes Bailey CCP-14, Placa Huella, Taludes Anclados y Cárcamos | KONTE',
     seoDescription:
-      'Ingeniería estructural para puentes vehiculares modulares Bailey bajo norma CCP-14, estribos en concreto, muros de contención en voladizo, carriles de aceleración y cárcamos ACI 350 en Colombia.',
+      'Ingeniería vial y geotécnica en Colombia: puentes vehiculares Bailey CCP-14, diseño de placa huella INVIAS, estabilidad de taludes anclados, muros cantilever y cárcamos ACI 350.',
     seoKeywords:
-      'puentes Bailey Colombia, diseño puentes CCP-14, estribos concreto puentes, muros de contención cantilever, carriles de aceleración INVIAS ANI, cárcamos tráfico pesado ACI 350, obras viales Meta Boyacá',
+      'puentes Bailey Colombia, diseño puentes CCP-14, diseño placa huella INVIAS, estabilidad de taludes anclados geotecnia, muros de contención cantilever, carriles de aceleración INVIAS ANI, cárcamos tráfico pesado ACI 350',
     heroImage: '/images/projects/puente_bailey_4k.jpg',
     heroAlt: 'Diseño estructural de puente vehicular modular Bailey bajo norma CCP-14 KONTE',
     heroSummary:
-      'Diseño integral de puentes vehiculares tipo Bailey con carga viva HL-93, estribos cimentados, muros de contención en voladizo, accesos viales 4G y cárcamos industriales.',
-    introBadge: 'Infraestructura Vial & Carga Pesada',
-    introTitle: 'Estructuras Viales de Gran Luz Calculadas Para Tráfico Pesado C3-S3 y Carga HL-93',
+      'Diseño de puentes Bailey con carga HL-93, vías en placa huella INVIAS, estabilización de taludes con anclajes, muros de contención en voladizo y cárcamos pesados.',
+    galleryImages: [
+      '/images/projects/puente_bailey_4k.jpg',
+      '/images/projects/placa_huella_invias_3d.jpg',
+      '/images/projects/geotecnia_talud_anclado_3d.jpg',
+      '/images/projects/corredor_vial_obra_drenaje_3d.jpg',
+    ],
+    introBadge: 'Infraestructura Vial, Placa Huella y Contención',
+    introTitle: 'Estructuras Viales y Geotécnicas Calculadas Para Corredores Rurales y Tráfico Pesado',
     introParagraphs: [
-      'Los cruces viales, accesos industriales sobre corredores concesionados y zonas de patio para transporte de carga exigen ingeniería especializada distinta a la edificación convencional. En KONTE aplicamos la Norma Colombiana de Diseño de Puentes (CCP-14) y criterios ACI 350 para obras civiles sometidas a impacto, presiones de tierra y sobrecargas vehiculares severas.',
-      'Nuestro motor OpenBIM LOD 400 permite validar desde el modelado de las cerchas metálicas de puentes Bailey (configuraciones simple, doble-doble o triple reforzada) hasta el despiece detallado de estribos en concreto, aletas, pilas y muros cantilever de contención.',
+      'Los cruces fluviales, vías terciarias en placa huella, taludes de corte y corredores logísticos exigen diseño estructural y geotécnico integrado bajo Norma Colombiana de Diseño de Puentes (CCP-14), Manuales INVIAS y criterios ACI 350.',
+      'Con metodología OpenBIM LOD 400 elaboramos los planos vectoriales completos, despieces de acero NTC 2289 (incluyendo estribos sísmicos a 135 grados y sillas S-01), programación de obra CPM y presupuestos APU oficiales para alcaldías, gobernaciones, consorcios e industria.',
     ],
     kpis: [
-      { value: 'CCP-14 / HL-93', label: 'Norma Oficial de Puentes' },
-      { value: 'C3-S3 / ACI 350', label: 'Tráfico Pesado y Cárcamos' },
-      { value: 'Hasta 42+ m', label: 'Luces Libres Modulares' },
+      { value: 'CCP-14 · INVIAS', label: 'Normativa Vial y de Puentes' },
+      { value: 'C3-S3 / ACI 350', label: 'Tráfico Pesado y Drenaje' },
+      { value: '5 a 8 Días', label: 'Entrega Expediente Técnico' },
     ],
-    normsOrStack: ['CCP-14 (AASHTO LRFD)', 'Manual INVIAS', 'ACI 350 Estructuras Estancas', 'NSR-10 Título H', 'OpenBIM IFC4'],
+    normsOrStack: ['CCP-14 (AASHTO LRFD)', 'Cartilla Placa Huella INVIAS', 'ACI 350 Estructuras Estancas', 'NSR-10 Título H Taludes', 'OpenBIM IFC4 + DXF'],
     capabilities: [
       {
         title: 'Puentes Vehiculares Modulares Bailey',
-        desc: 'Verificación de paneles, cordones de refuerzo, vigas transversales, apoyos elastoméricos de neopreno y estribos en concreto reforzado.',
+        desc: 'Cálculo de cerchas, apoyos elastoméricos y estribos cimentados en concreto reforzado bajo carga viva HL-93 y análisis sísmico CCP-14.',
+      },
+      {
+        title: 'Diseño de Placa Huella INVIAS a la Medida',
+        desc: 'Corredores tipo con riostras transversales, viguetas, huellas, concreto ciclópeo, cuneta en V, alcantarilla D=36", cartilla NTC 2289 y plano PH-01.',
+      },
+      {
+        title: 'Estabilidad de Taludes, Anclajes y Geotecnia',
+        desc: 'Análisis de equilibrio límite (Bishop / Fellenius), pantallas con anclajes activos/pasivos, mallas lanzadas y subdrenajes horizontales.',
       },
       {
         title: 'Muros de Contención en Voladizo (Cantilever)',
-        desc: 'Cálculo contra volcamiento, deslizamiento, capacidad portante y presiones sísmicas de tierra (Mononobe-Okabe) con dentellón y subdrenajes.',
+        desc: 'Cálculo contra volcamiento, deslizamiento, capacidad portante y presiones sísmicas de tierra (Mononobe-Okabe) con dentellón.',
       },
       {
-        title: 'Carriles de Aceleración y Desaceleración',
-        desc: 'Diseño geométrico, estructura de pavimento, señalización vertical/horizontal y alcantarillas de drenaje para permisos ANI / INVIAS.',
+        title: 'Carriles de Aceleración y Accesos 4G',
+        desc: 'Diseño geométrico, estructura de pavimento, señalización y obras de arte para permisos ante ANI e INVIAS.',
       },
       {
         title: 'Cárcamos Estancos y Patios Pesados',
-        desc: 'Fosas de mantenimiento e inspección vehicular (ACI 350) impermeables para tractomulas y maquinaria amarilla con cubierta en voladizo.',
-      },
-      {
-        title: 'Box Culverts y Obras de Drenaje Vial',
-        desc: 'Estructuras hidráulicas enterradas bajo terraplén diseñadas para cargas de tránsito pesado, socavación y crecientes máximas.',
-      },
-      {
-        title: 'Cubiertas Cantilever de Gran Luz',
-        desc: 'Estructuras metálicas AISC 360 en voladizo de 8.5 m a 37 m para zonas logísticas, bahías de mantenimiento y estaciones de servicio.',
+        desc: 'Fosas impermeables ACI 350 para mantenimiento de tractomulas con trampa de grasas y cubierta metálica en voladizo.',
       },
     ],
     deliverables: [
-      'Memorias de cálculo bajo CCP-14 / INVIAS con envolventes de momento, cortante y fatiga',
-      'Planos detallados de estribos, aletas, pilas, muros de contención y drenajes en DXF/PDF',
-      'Cartilla de aceros de refuerzo y cuantificación de volúmenes en presupuesto APU Nivel 4',
-      'Modelo OpenBIM IFC4 LOD 400 georreferenciado para coordinación de obra y trazado topográfico',
+      'Memorias de cálculo bajo CCP-14 / INVIAS / NSR-10 Título H con factores de seguridad verificados',
+      'Pliegos vectoriales DXF R2018 ICONTEC de estribos, placa huella, taludes, muros cantilever y alcantarillas',
+      'Cartilla comercial de figuración de acero en kilogramos, ítems APU oficiales y cronograma Gantt CPM',
+      'Modelo tridimensional OpenBIM IFC4 LOD 400 georreferenciado para replanteo en obra',
     ],
     processSteps: [
       {
-        title: 'Levantamiento Topográfico e Hidráulico',
-        desc: 'Analizamos ancho de cauce o banca, nivel de aguas máximas, eje geométrico y capacidad portante del suelo.',
+        title: 'Levantamiento Topográfico y Suelos',
+        desc: 'Analizamos eje geométrico, pendientes longitudinales, estratigrafía geotécnica y caudal de drenaje.',
       },
       {
-        title: 'Selección de Tipología y Luz Libre',
-        desc: 'Definimos configuración Bailey, geometría de muros cantilever o sección hidráulica óptima.',
+        title: 'Modelación Vial, Estructural y Geotécnica',
+        desc: 'Evaluamos carga HL-93, estabilidad sísmica de taludes, capacidad portante y secciones hidráulicas.',
       },
       {
-        title: 'Modelado Sísmico CCP-14 y Despiece',
-        desc: 'Ejecutamos simulaciones de carga HL-93, sismo, empuje lateral y detallado sísmico completo.',
+        title: 'Detallado LOD 400 y Presupuesto INVIAS',
+        desc: 'Generamos despieces constructivos libres de interferencias y análisis unitarios oficiales.',
       },
       {
-        title: 'Entrega Técnica Para Obra y Entidades',
-        desc: 'Generamos planos constructivos, especificaciones y expediente para interventoría o concesionaria.',
+        title: 'Expediente Listo Para Obra o Licitación',
+        desc: 'Entregamos planos, memorias firmadas COPNIA y archivos editables listos para interventoría.',
       },
     ],
     relatedProjectIds: ['2026-bailey', '2026-eds-guamal', '2026-carcamo-duitama'],
     faqs: [
       {
-        question: '¿Calculan únicamente los estribos o también verifican la superestructura Bailey?',
+        question: '¿Realizan diseños de placa huella para municipios, veredas o condominios privados?',
         answer:
-          'Ambos. Modelamos y verificamos la configuración del tablero y cerchas metálicas tipo Bailey junto con el diseño integral de estribos, aletas y cimentación en concreto reforzado.',
+          'Sí. Entregamos el diseño adaptado a su longitud y pendiente real conforme a norma INVIAS: láminas PH-01, cartilla de varillas, cantidades exactas y APU listo para radicación o construcción.',
       },
       {
-        question: '¿Pueden convertir planos viales 2D existentes a un modelo BIM 3D?',
+        question: '¿Incluyen el análisis de taludes y muros cuando la vía tiene media ladera?',
         answer:
-          'Sí. Contamos con herramientas propias de conversión CAD a OpenBIM IFC4 para transformar planimetría vial y muros de contención en gemelos digitales cuantificados.',
+          'Sí. Integramos el estudio de estabilidad del talud, muros cantilever o muros anclados directamente con el paquete vial para garantizar estabilidad integral.',
       },
     ],
-    waMessage: 'Hola KONTE, solicito información sobre diseño de Puente Bailey, muros de contención u obras viales.',
-    ctaTitle: 'Ingeniería Vial y Puentes Con Criterio de Campo',
+    waMessage: 'Hola KONTE, solicito información sobre diseño de Puente Bailey, Placa Huella INVIAS, taludes o muros viales.',
+    ctaTitle: 'Ingeniería Vial, Puentes y Geotecnia Con Criterio de Campo',
     ctaSubtitle:
-      'Diseñamos accesos viales, muros cantilever y puentes Bailey listos para aprobación de concesiones e interventorías.',
+      'Diseñamos puentes Bailey, placa huella INVIAS, muros cantilever y estabilización de taludes listos para interventoría.',
   },
   {
     slug: 'tanques-almacenamiento-industrial',
@@ -389,57 +610,63 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
   {
     slug: 'infraestructura-hospitalaria',
     route: '/servicios/infraestructura-hospitalaria',
-    badge: 'Habilitación Res. 3100',
-    h1: 'Diseño y Construcción de Infraestructura Hospitalaria (Resolución 3100)',
-    seoTitle: 'Diseño y Construcción Hospitalaria Res. 3100 | KONTE Ingeniería',
+    badge: 'Habilitación Res. 3100 y Grupo IV',
+    h1: 'Diseño y Construcción Hospitalaria y Albergues Grupo IV (Res. 3100)',
+    seoTitle: 'Diseño Hospitalario Res. 3100 y Albergues Grupo IV | KONTE Ingeniería',
     seoDescription:
-      'Especialistas en consultoría, reforzamiento estructural Grupo IV NSR-10 y adecuación de clínicas, ESE, quirófanos, gases medicinales y blindaje RX bajo Resolución 3100 en Colombia.',
+      'Especialistas en consultoría, reforzamiento estructural Grupo IV NSR-10, albergues comunitarios Esfera/UNGRD y adecuación de clínicas, quirófanos y gases medicinales bajo Resolución 3100 en Colombia.',
     seoKeywords:
-      'construcción hospitalaria Colombia, habilitación Resolución 3100 infraestructura, diseño quirófanos y UCI, redes de gases medicinales, reforzamiento sísmico hospitales Grupo IV NSR-10, blindaje salas RX',
+      'construcción hospitalaria Colombia, habilitación Resolución 3100 infraestructura, diseño quirófanos y UCI, redes de gases medicinales, reforzamiento sísmico hospitales Grupo IV NSR-10, diseño albergues comunitarios NSR-10',
     heroImage: 'https://i.imgur.com/2MSg8r8.jpeg',
-    heroAlt: 'Infraestructura clínica y hospitalaria bajo norma Resolución 3100 KONTE',
+    heroAlt: 'Infraestructura clínica, hospitalaria y edificaciones indispensables Grupo IV KONTE',
     heroSummary:
-      'Infraestructura de salud diseñada para cumplir estándares de habilitación Resolución 3100 y seguridad estructural de Edificaciones Indispensables (Grupo de Uso IV NSR-10).',
-    introBadge: 'Clínicas · ESE · Salas Especiales',
-    introTitle: 'Obras Hospitalarias Sin Contratiempos en Visitas de Habilitación',
+      'Infraestructura de salud y atención comunitaria bajo estándares Resolución 3100 y la máxima seguridad sísmica en Colombia (Grupo de Uso IV NSR-10, coeficiente I=1.50).',
+    galleryImages: [
+      'https://i.imgur.com/2MSg8r8.jpeg',
+      '/images/projects/albergue_grupo_iv_openbim_3d.jpg',
+      '/images/projects/albergue_grupo_iv_rayosx_lod400.jpg',
+      'https://i.imgur.com/QdUq7DJ.jpeg',
+    ],
+    introBadge: 'Clínicas · ESE · Albergues Grupo IV',
+    introTitle: 'Edificaciones Indispensables Calculadas Para Operar Incluso Tras Sismos Severos',
     introParagraphs: [
-      'La infraestructura asistencial combina exigencias sanitarias estrictas de flujos limpios/sucios, acabados asépticos, climatización especializada y la máxima categoría de seguridad sísmica en Colombia (Grupo IV, coeficiente de importancia 1.50 en la NSR-10).',
-      'En KONTE hemos intervenido hospitales regionales, ESE municipales y unidades privadas en Boyacá y a nivel nacional, ejecutando adecuaciones de quirófanos, unidades de cuidado intensivo, lavanderías clínicas y sistemas de soporte vital.',
+      'La infraestructura asistencial y de atención a emergencias combina exigencias sanitarias estrictas de flujos limpios/sucios, acabados asépticos, climatización especializada y la máxima categoría de seguridad sísmica en Colombia (Grupo de Uso IV, coeficiente de importancia 1.50 en la NSR-10).',
+      'En KONTE hemos intervenido hospitales regionales, ESE municipales, unidades privadas y albergues modulares institucionales en Boyacá y a nivel nacional, ejecutando adecuaciones de quirófanos, UCI, lavanderías clínicas y diseño OpenBIM LOD 400 completo.',
     ],
     kpis: [
       { value: 'Res. 3100', label: 'Habilitación Ministerial' },
-      { value: 'Grupo IV NSR-10', label: 'Edificaciones Indispensables' },
-      { value: 'Experiencia Real', label: 'Hospitales Regionales y ESE' },
+      { value: 'Grupo IV (I=1.50)', label: 'Edificaciones Indispensables' },
+      { value: 'Esfera / UNGRD', label: 'Albergues & Atención Clínica' },
     ],
-    normsOrStack: ['Resolución 3100 de 2019', 'NSR-10 Grupo Uso IV', 'NTC 2050 Hospitalario', 'NFPA 99 Gases Medicinales', 'Acabados Asépticos'],
+    normsOrStack: ['Resolución 3100 de 2019', 'NSR-10 Grupo Uso IV', 'NTC 2050 Hospitalario', 'Norma Esfera / ACNUR', 'OpenBIM IFC4 LOD 400'],
     capabilities: [
       {
         title: 'Adecuación de Quirófanos, UCI y Urgencias',
         desc: 'Pisos conductivos y vinílicos termofusionados, medias cañas sanitarias, muros asépticos y flujos hospitalarios diferenciados.',
       },
       {
+        title: 'Albergues Modulares y Centros Comunitarios Grupo IV',
+        desc: 'Diseño integral sísmico I=1.50, cerchas metálicas, reserva hídrica, planos ICONTEC A2 y presupuestos oficiales para entidades territoriales.',
+      },
+      {
         title: 'Redes de Gases Medicinales y Climatización',
         desc: 'Oxígeno, vacío médico, aire medicinal y presiones positivas/negativas con filtrado HEPA para áreas críticas.',
       },
       {
-        title: 'Blindaje Radiológico y Salas de Imágenes',
-        desc: 'Protección en plomo / barita y cálculos de espesor para tomógrafos, rayos X convencionales y salas de procedimientos.',
-      },
-      {
-        title: 'Reforzamiento Sísmico Hospitalario',
-        desc: 'Actualización estructural de clínicas existentes para cumplir NSR-10 Grupo IV manteniendo la continuidad operativa del servicio.',
+        title: 'Reforzamiento Sísmico y Blindaje Radiológico',
+        desc: 'Actualización estructural de clínicas existentes Grupo IV y protección plomada para rayos X y tomografía.',
       },
     ],
     deliverables: [
-      'Diagnóstico de brechas arquitectónicas y estructurales frente a Resolución 3100',
+      'Diagnóstico de brechas arquitectónicas y estructurales frente a Resolución 3100 / NSR-10 Grupo IV',
       'Planos de adecuación asistencial, redes eléctricas grado médico y gases medicinales',
-      'Estudios de vulnerabilidad sísmica y reforzamiento estructural Grupo IV',
-      'Ejecución civil, remodelación aséptica y entrega documentada para visita de habilitación',
+      'Estudios de vulnerabilidad sísmica, despiece OpenBIM LOD 400 y presupuestos APU',
+      'Ejecución civil, remodelación aséptica y dossier documental para visita de habilitación',
     ],
     processSteps: [
       {
-        title: 'Auditoría de Normativa Sanitaria',
-        desc: 'Levantamos estado actual de la sede frente a estándares de habilitación y capacidad sísmica.',
+        title: 'Auditoría de Normativa Sanitaria y Sísmica',
+        desc: 'Levantamos estado actual de la sede frente a estándares de habilitación y capacidad sísmica Grupo IV.',
       },
       {
         title: 'Diseño Multidisciplinario Asistencial',
@@ -462,12 +689,12 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
           'Sí. Contamos con experiencia ejecutando adecuaciones e instalaciones hospitalarias mediante cerramientos sanitarios temporales y programación por fases sin detener la operación clínica.',
       },
       {
-        question: '¿Incluyen el análisis estructural para edificaciones indispensables?',
+        question: '¿Incluyen el análisis estructural para edificaciones indispensables Grupo IV?',
         answer:
-          'Sí. Realizamos tanto el estudio de vulnerabilidad sísmica como los diseños de reforzamiento exigidos para instituciones de salud bajo NSR-10.',
+          'Sí. Realizamos tanto el estudio de vulnerabilidad sísmica como los diseños de reforzamiento u obra nueva Grupo IV bajo NSR-10.',
       },
     ],
-    waMessage: 'Hola KONTE, solicito asesoría para diseño, reforzamiento o adecuación de infraestructura hospitalaria.',
+    waMessage: 'Hola KONTE, solicito asesoría para diseño, reforzamiento o adecuación de infraestructura hospitalaria o albergue Grupo IV.',
     ctaTitle: 'Asegure la Habilitación y Seguridad de su Institución de Salud',
     ctaSubtitle:
       'Integramos ingeniería estructural Grupo IV y estándares hospitalarios Resolución 3100 en un solo equipo técnico.',
@@ -475,41 +702,47 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
   {
     slug: 'consultoria-patologia-topografia',
     route: '/servicios/consultoria-patologia-topografia',
-    badge: 'Inspección y Diagnóstico',
-    h1: 'Consultoría Técnica, Patología Estructural y Estudios de Campo',
-    seoTitle: 'Patología Estructural, Peritajes y Consultoría Civil | KONTE Ingeniería',
+    badge: 'Inspección, Geotecnia y Patología',
+    h1: 'Consultoría Técnica, Patología Estructural, Taludes y Estudios de Campo',
+    seoTitle: 'Patología Estructural, Peritajes y Geotecnia de Campo | KONTE Ingeniería',
     seoDescription:
-      'Peritajes estructurales, diagnóstico forense de grietas y asentamientos, inspección técnica de obra, coordinación geotécnica y levantamientos topográficos en Boyacá y Colombia.',
+      'Peritajes estructurales, diagnóstico forense de grietas y asentamientos, geotecnia de suelos y estabilidad de taludes, inspección de obra y topografía en Colombia.',
     seoKeywords:
-      'patología estructural Colombia, peritaje estructural grietas fisuras, evaluación patológica concreto AIS 410, interventoría técnica obra civil, estudios preliminares construcción, topografía ingeniería',
-    heroImage: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=1600',
-    heroAlt: 'Consultoría técnica, peritaje e inspección patológica de estructuras - KONTE',
+      'patología estructural Colombia, peritaje estructural grietas fisuras, evaluación patológica concreto AIS 410, estabilidad de taludes geotecnia Colombia, interventoría técnica obra civil, topografía ingeniería',
+    heroImage: '/images/projects/geotecnia_talud_anclado_3d.jpg',
+    heroAlt: 'Diagnóstico técnico, patología estructural y estabilización geotécnica de taludes KONTE',
     heroSummary:
-      'Ingeniería forense para diagnosticar fisuras, corrosión o asentamientos diferenciales, peritajes técnicos legales, inspección de obra y estudios de viabilidad predial.',
-    introBadge: 'Diagnóstico Forense & Control de Calidad',
+      'Ingeniería forense para diagnosticar fisuras, corrosión o asentamientos diferenciales, peritajes técnicos legales, análisis geotécnico de taludes e inspección de obra.',
+    galleryImages: [
+      '/images/projects/geotecnia_talud_anclado_3d.jpg',
+      '/images/projects/geotecnia_talud_rayosx_lod400.jpg',
+      'https://i.imgur.com/AoBxnOX.jpeg',
+      'https://i.imgur.com/lgTMxUw.jpeg',
+    ],
+    introBadge: 'Diagnóstico Forense & Geotecnia de Campo',
     introTitle: 'Conceptos Técnicos Con Evidencia de Campo Antes de Comprar, Reforzar o Construir',
     introParagraphs: [
-      'Tomar decisiones sobre una edificación con fisuras, humedad crónica o deficiencias constructivas sin un estudio técnico riguroso suele derivar en reparaciones cosméticas que fallan de nuevo. En KONTE inspeccionamos la estructura real desde la cimentación hasta la cubierta bajo lineamientos NSR-10 y metodologías patológicas AIS-410.',
-      'Realizamos peritajes independientes, inspección de avance en obra, levantamientos planimétricos y coordinación geotécnica para inversionistas, copropiedades, bancos, aseguradoras y constructoras.',
+      'Tomar decisiones sobre una edificación con fisuras, un talud inestable o deficiencias constructivas sin un estudio técnico riguroso suele derivar en reparaciones cosméticas que fallan de nuevo. En KONTE inspeccionamos la estructura real desde la cimentación y el suelo hasta la cubierta bajo lineamientos NSR-10 y metodologías patológicas AIS-410.',
+      'Realizamos peritajes independientes, inspección de avance en obra, levantamientos planimétricos y estudios geotécnicos de estabilidad para inversionistas, copropiedades, bancos, aseguradoras y constructoras.',
     ],
     kpis: [
       { value: 'AIS-410 / NSR-10', label: 'Metodología de Auscultación' },
-      { value: 'Campo + Modelo', label: 'Diagnóstico Verificado' },
+      { value: 'Campo + Modelo', label: 'Diagnóstico Geotécnico y Estructural' },
       { value: 'Informe Firmado', label: 'Validez Técnica y Legal' },
     ],
-    normsOrStack: ['NSR-10 / Título H', 'Guía Patológica AIS', 'Esclerometría & Núcleos', 'Levantamiento Topográfico', 'Memorias Forenses'],
+    normsOrStack: ['NSR-10 Título H', 'Guía Patológica AIS-410', 'Bishop / Fellenius Taludes', 'Esclerometría & Núcleos', 'Levantamiento Topográfico'],
     capabilities: [
       {
         title: 'Patología Estructural Forense',
         desc: 'Evaluación de causas raíz de grietas en losas, vigas o muros, deflexiones excesivas, corrosión de armaduras y asentamientos diferenciales.',
       },
       {
-        title: 'Peritajes Para Compraventa o Litigios',
-        desc: 'Concepto técnico imparcial sobre el estado constructivo y estructural de inmuebles comerciales, bodegas o edificios antes de inversión.',
+        title: 'Geotecnia de Cimentaciones y Taludes',
+        desc: 'Evaluación de capacidad portante, estabilidad sísmica de taludes, anclajes activos/pasivos y mitigación de socavación.',
       },
       {
-        title: 'Levantamiento Estructural y Topográfico',
-        desc: 'Medición geométrica exacta en campo cuando no existen planos originales de la construcción.',
+        title: 'Peritajes Para Compraventa o Litigios',
+        desc: 'Concepto técnico imparcial sobre el estado constructivo y estructural de inmuebles comerciales, bodegas o edificios antes de inversión.',
       },
       {
         title: 'Inspección e Interventoría Técnica',
@@ -518,17 +751,17 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
     ],
     deliverables: [
       'Informe técnico de inspección patológica con registro fotográfico geolocalizado y mapeo de lesiones',
-      'Diagnóstico estructural sobre seguridad, habitabilidad y urgencia de intervención',
-      'Plan de reparación constructiva o anteproyecto de reforzamiento estructural presupuestado',
+      'Diagnóstico estructural y geotécnico sobre seguridad, habitabilidad y urgencia de intervención',
+      'Plan de reparación constructiva o anteproyecto de reforzamiento / contención presupuestado',
       'Concepto firmado por ingeniero civil especialista con matrícula COPNIA vigente',
     ],
     processSteps: [
       {
         title: 'Visita Técnica y Levantamiento',
-        desc: 'Inspección visual instrumental en sitio, mapeo de fisuras, verificación de armaduras y geometría.',
+        desc: 'Inspección visual instrumental en sitio, mapeo de fisuras, verificación de armaduras, suelo y geometría.',
       },
       {
-        title: 'Ensayos y Correlación de Suelos',
+        title: 'Ensayos y Correlación Geotécnica',
         desc: 'Coordinación de pruebas destructivas/no destructivas (núcleos, esclerometría) y apiques de cimentación.',
       },
       {
@@ -548,114 +781,15 @@ export const SPECIALTY_PAGES: SpecialtyPageConfig[] = [
           'Solo mediante inspección en campo revisando dirección, espesor, patrón de propagación y elemento afectado (muro divisorio vs viga/columna/pantalla). Entregamos dictamen claro con fotos y recomendaciones concretas.',
       },
       {
-        question: '¿El estudio patológico incluye la solución de reparación?',
+        question: '¿El estudio patológico incluye la solución de reparación o estabilización?',
         answer:
-          'Sí. Cada informe concluye con especificaciones concretas de reparación, materiales recomendados o alcance de reforzamiento estructural si es requerido.',
+          'Sí. Cada informe concluye con especificaciones concretas de reparación o alcance de reforzamiento estructural y contención.',
       },
     ],
-    waMessage: 'Hola KONTE, solicito un diagnóstico técnico, estudio de suelos o peritaje de patología estructural.',
+    waMessage: 'Hola KONTE, solicito un diagnóstico técnico, estudio geotécnico o peritaje de patología estructural.',
     ctaTitle: 'Diagnóstico Técnico Preciso Antes de Intervenir su Obra',
     ctaSubtitle:
-      'Agende una visita de inspección técnica con nuestros ingenieros especialistas en patología y estructuras.',
-  },
-  {
-    slug: 'electronica-python-sql',
-    route: '/servicios/electronica-python-sql',
-    badge: 'Electrónica · Python · SQL',
-    h1: 'Ingeniería Electrónica, Automatización, Python y Bases de Datos SQL',
-    seoTitle: 'Servicios de Electrónica, Programación Python y SQL | KONTE Colombia',
-    seoDescription:
-      'Servicios profesionales en Colombia de ingeniería electrónica, automatización e IoT, programación en Python, APIs, bases de datos SQL (PostgreSQL/SQL Server/MySQL) y analítica aplicada.',
-    seoKeywords:
-      'ingeniería electrónica Colombia, servicios electrónicos automatización IoT, telemetría y sensores industriales, programación en Python Colombia, desarrollo APIs Python FastAPI, bases de datos SQL PostgreSQL SQL Server, automatización ETL Python, KONTE tecnología',
-    heroImage: '/images/services/electronica_python_sql_konte.jpg',
-    heroAlt: 'Estación de ingeniería electrónica, telemetría de sensores, programación Python y bases de datos SQL KONTE',
-    heroSummary:
-      'Integramos diseño e instrumentación electrónica, telemetría IoT y automatización con software en Python y bases de datos SQL optimizadas para empresas, industria y proyectos de ingeniería.',
-    introBadge: 'Electrónica + Software + Datos en Producción',
-    introTitle: 'De los Sensores en Campo Hasta la Base de Datos SQL y Tableros Web en Tiempo Real',
-    introParagraphs: [
-      'Hoy las empresas e industrias no necesitan soluciones fragmentadas donde quien instala la parte electrónica no entiende el software, ni quien programa desconoce la física de los procesos reales. En KONTE combinamos formación técnica en electrónica y programación científica con nuestra base sólida de ingeniería de proyectos para construir sistemas completos y confiables.',
-      'Desarrollamos tanto proyectos independientes de electrónica, automatización en Python, migraciones y consultas SQL corporativas, como soluciones híbridas que conectan sensores, equipos de medición o infraestructura física directamente con APIs, bases de datos relacionales y paneles web en la nube.',
-    ],
-    kpis: [
-      { value: 'Electrónica + IoT', label: 'Sensores, Control y Telemetría' },
-      { value: 'Python / FastAPI', label: 'Automatización, ETL y Motores' },
-      { value: 'SQL / PostgreSQL', label: 'Bases de Datos y Dashboards' },
-    ],
-    normsOrStack: ['Electrónica Embebida & IoT', 'Python 3 / FastAPI / Asyncio', 'PostgreSQL · SQL Server · MySQL', 'Pandas / ETL / Reportes', 'React & TypeScript'],
-    capabilities: [
-      {
-        title: 'Servicios Electrónicos, Sensores y Telemetría IoT',
-        desc: 'Integración de microcontroladores, instrumentación industrial, lectura de sensores (nivel, caudal, temperatura, vibración/deformación) y enlaces de monitoreo remoto.',
-      },
-      {
-        title: 'Automatización y Desarrollo en Python',
-        desc: 'Desarrollo de scripts de alto rendimiento, APIs web REST (FastAPI/Flask), extracción masiva de PDFs/Excel, cálculos científicos y emisión automática de reportes.',
-      },
-      {
-        title: 'Arquitectura y Bases de Datos SQL',
-        desc: 'Modelado relacional normalizado, optimización de consultas lentas, procedimientos almacenados, migraciones y administración en PostgreSQL, SQL Server, MySQL y Supabase.',
-      },
-      {
-        title: 'Pipelines ETL y Procesamiento de Datos',
-        desc: 'Conexión automática entre fuentes heterogéneas (archivos locales, APIs, hojas de cálculo y sensores) para consolidar datos limpios listos para auditoría.',
-      },
-      {
-        title: 'Control de Equipos y Monitoreo para Industria',
-        desc: 'Soluciones de instrumentación y registro digital aplicadas a estaciones de servicio, tanques de almacenamiento, bombas, inventarios y control operativo.',
-      },
-      {
-        title: 'Portales Web, Dashboards e Integración IA',
-        desc: 'Interfaces en React/TypeScript conectadas a backend Python + SQL con gráficos ejecutivos en vivo, alertas automáticas y asistentes basados en IA.',
-      },
-    ],
-    deliverables: [
-      'Código fuente documentado y modular en repositorio privado o institucional con control de versiones',
-      'Esquema relacional SQL limpio, diccionario de datos, scripts de migración y respaldo automatizado',
-      'Documentación técnica de conexiones electrónicas, protocolos de comunicación y puesta en marcha',
-      'Tableros web o reportes automáticos listos para operación diaria y toma de decisiones gerenciales',
-    ],
-    processSteps: [
-      {
-        title: 'Levantamiento Técnico y Arquitectura',
-        desc: 'Definimos variables a medir, volumen de datos, reglas de negocio y tecnología óptima (electrónica, Python y SQL).',
-      },
-      {
-        title: 'Prototipo Funcional en Laboratorio',
-        desc: 'Validamos lectura electrónica o flujo de datos Python + esquema SQL con casos reales antes de desplegar.',
-      },
-      {
-        title: 'Integración, Pruebas y Optimización',
-        desc: 'Ejecutamos pruebas automatizadas, afinación de consultas SQL y validación de estabilidad en operación continua.',
-      },
-      {
-        title: 'Despliegue y Capacitación Técnica',
-        desc: 'Dejamos la solución funcionando en sitio o en la nube con transferencia de conocimiento para su equipo.',
-      },
-    ],
-    relatedProjectIds: ['2026-eds-guamal', '2026-carcamo-duitama'],
-    faqs: [
-      {
-        question: '¿Contratan proyectos de Python o SQL sin necesidad de ser de obra civil?',
-        answer:
-          'Sí. Desarrollamos automatización en Python, APIs, pipelines ETL, bases de datos SQL y sistemas electrónicos para cualquier sector empresarial, comercial, financiero, logístico o industrial.',
-      },
-      {
-        question: '¿También optimizan bases de datos SQL existentes o scripts en Python que ya tienen?',
-        answer:
-          'Sí. Auditamos esquemas SQL con consultas lentas, reestructuramos procesos manuales en Excel hacia scripts automatizados en Python y conectamos reportes directos con SQL.',
-      },
-      {
-        question: '¿Pueden integrar electrónica/sensores con monitoreo web y alertas al celular?',
-        answer:
-          'Sí. Integramos adquisición de señales desde campo o laboratorio con envío hacia APIs en Python, almacenamiento histórico en SQL y visualización en tableros web responsive.',
-      },
-    ],
-    waMessage: 'Hola KONTE, me interesa cotizar un proyecto de electrónica, automatización, programación en Python o bases de datos SQL.',
-    ctaTitle: '¿Necesita Automatizar con Python, Estructurar SQL o Integrar Electrónica?',
-    ctaSubtitle:
-      'Cuéntenos qué sistema, equipo o base de datos quiere construir u optimizar y diseñamos una solución técnica a la medida.',
+      'Agende una visita de inspección técnica con nuestros ingenieros especialistas en patología, geotecnia y estructuras.',
   },
 ];
 

@@ -38,9 +38,9 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, openLightbox }) => {
   // Specific styles for StructoPro (id '8')
   const isStructo = service.id === '8';
   
-  // Specific badges and CTA for ANI (id '9'), Tech (id '7'), and Electronics (id '12')
+  // Specific badges and CTA for ANI (id '9'), Tech (id '7' | '12'), Solar (id '13')
   const isANI = service.id === '9';
-  const isTech = service.id === '7' || service.id === '12';
+  const isTech = service.id === '7' || service.id === '12' || service.id === '13';
 
   const targetRoute = service.route || '/servicios';
 
