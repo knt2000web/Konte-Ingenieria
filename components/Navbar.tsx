@@ -27,14 +27,6 @@ const normalizeText = (text: string) =>
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase();
 
-const SERVICE_PATHS: Record<string, string> = {
-  '1': '/servicios/gestion-ani',
-  '5': '/servicios/propiedad-horizontal',
-  '7': '/servicios/tecnologia',
-  '8': '/servicios/structopro',
-  '9': '/servicios/construccion-estaciones-servicio',
-};
-
 const Navbar: React.FC<NavbarProps> = ({ onLoginClick, isLoggedIn, isDarkMode, toggleDarkMode }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -74,11 +66,60 @@ const Navbar: React.FC<NavbarProps> = ({ onLoginClick, isLoggedIn, isDarkMode, t
   const searchCatalog = useMemo<SearchItem[]>(() => {
     const corePages: SearchItem[] = [
       {
+        title: 'Ingeniería Electrónica, Automatización, Python y SQL',
+        subtitle: 'Instrumentación IoT, telemetría, control electrónico, desarrollo Python (APIs/ETL) y bases de datos SQL.',
+        category: 'Electrónica & Datos',
+        path: '/servicios/electronica-python-sql',
+        keywords: 'electronica ingenieria electronica sensores iot telemetria plc control python fastapi etl sql postgresql mysql supabase bases de datos',
+      },
+      {
+        title: 'Diseño Estructural NSR-10 y Vulnerabilidad Sísmica',
+        subtitle: 'Cálculo estructural sismorresistente, reforzamientos, cimentaciones y memorias COPNIA para curaduría.',
+        category: 'Ingeniería Estructural',
+        path: '/servicios/diseno-estructural-nsr-10',
+        keywords: 'diseno estructural nsr-10 vulnerabilidad sismica reforzamiento cimentaciones zapatas pantallas copnia memorias calculo',
+      },
+      {
+        title: 'Licencias de Construcción y Trámite ante Curadurías',
+        subtitle: 'Obra nueva, reconocimiento de edificaciones, ampliación, planos y coordinación técnica integral.',
+        category: 'Curadurías',
+        path: '/servicios/licencias-construccion-curaduria',
+        keywords: 'licencia construccion curaduria reconocimiento edificaciones ampliacion planos memorias boyaca duitama',
+      },
+      {
+        title: 'Puentes Bailey CCP-14 y Obras Viales',
+        subtitle: 'Puentes metálicos modulares, estribos en concreto, muros cantilever y cárcamos pesados ACI 350.',
+        category: 'Puentes y Vías',
+        path: '/servicios/puentes-bailey-obras-viales',
+        keywords: 'puentes bailey ccp-14 muros contencion cantilever carcamo cubierta voladizo vias 4g',
+      },
+      {
+        title: 'Tanques de Almacenamiento Industrial AWWA D103 / NFPA 22',
+        subtitle: 'Tanques pernados y vitrificados de 4 a 4.000 m³ con cálculo sísmico de cimentación NSR-10.',
+        category: 'Almacenamiento Industrial',
+        path: '/servicios/tanques-almacenamiento-industrial',
+        keywords: 'tanques almacenamiento awwa d103 nfpa 22 pernados vitrificados agua potable incendio cimentacion',
+      },
+      {
+        title: 'Infraestructura Hospitalaria (Resolución 3100)',
+        subtitle: 'Diseño, adecuación de quirófanos, gases medicinales, blindaje RX y reforzamiento Grupo IV.',
+        category: 'Salud e Infraestructura',
+        path: '/servicios/infraestructura-hospitalaria',
+        keywords: 'hospitalaria clinicas quirofanos gases medicinales resolucion 3100 grupo iv habilitacion salud',
+      },
+      {
+        title: 'Consultoría Técnica, Patología Estructural y Topografía',
+        subtitle: 'Peritajes estructurales, diagnóstico forense de fisuras, geotecnia y levantamientos.',
+        category: 'Diagnóstico Técnico',
+        path: '/servicios/consultoria-patologia-topografia',
+        keywords: 'patologia estructural peritaje forense topografia levantamientos geotecnia interventoria',
+      },
+      {
         title: 'Tecnología, OpenBIM e Innovación Digital',
-        subtitle: 'Avances creados: 73 módulos StructoPro, OpenSeesPy, IFC4 LOD 400, CAD a BIM, DXF R2018, DOCX/PDF, ERP Civil e IA.',
+        subtitle: 'Avances creados: 73 módulos StructoPro, OpenSeesPy, IFC4 LOD 400, CAD a BIM, Python, SQL, ERP Civil e IA.',
         category: 'Tecnología y Avances',
         path: '/servicios/tecnologia',
-        keywords: 'tecnologia software avances openbim ifc4 lod 400 openseespy python dxf docx pdf apu erp ia gemini etl desarrollo web',
+        keywords: 'tecnologia software avances openbim ifc4 lod 400 openseespy python sql electronica dxf docx pdf apu erp ia gemini etl desarrollo web',
       },
       {
         title: 'StructoPro — Suite de Ingeniería Estructural',
@@ -128,7 +169,7 @@ const Navbar: React.FC<NavbarProps> = ({ onLoginClick, isLoggedIn, isDarkMode, t
       title: s.title,
       subtitle: s.description,
       category: s.category,
-      path: SERVICE_PATHS[s.id] || '/servicios',
+      path: s.route || '/servicios',
       keywords: `${s.title} ${s.category} ${s.description} ${s.features.join(' ')}`,
     }));
 
@@ -448,7 +489,7 @@ const Navbar: React.FC<NavbarProps> = ({ onLoginClick, isLoggedIn, isDarkMode, t
                 ))
               ) : (
                 <div className="py-10 text-center text-sm text-slate-500 dark:text-slate-400">
-                  No se encontraron coincidencias para "{searchQuery}". Intente con términos como "tecnología", "StructoPro", "OpenBIM", "Guamal" o "licencias".
+                  No se encontraron coincidencias para "{searchQuery}". Intente con términos como "estructural", "electrónica", "Python", "SQL", "StructoPro", "puentes" o "licencias".
                 </div>
               )}
             </div>

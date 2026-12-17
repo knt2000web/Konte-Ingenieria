@@ -409,7 +409,6 @@ const ServiceStructoPro: React.FC<ServiceStructoProProps> = ({ openLightbox }) =
   const location = useLocation();
 
   useEffect(() => {
-    document.title = 'StructoPro — Suite de Ingeniería Estructural | KONTE';
     if (location.hash) {
       const targetEl = document.getElementById(location.hash.replace('#', ''));
       if (targetEl) {

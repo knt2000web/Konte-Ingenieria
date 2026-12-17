@@ -1,8 +1,9 @@
 
 {
+  "trailingSlash": false,
   "rewrites": [
     {
-      "source": "/((?!sitemap.xml|robots.txt|favicon.ico|assets/).*)",
+      "source": "/((?!sitemap\\.xml|robots\\.txt|favicon\\.ico|favicon\\.png|apple-touch-icon\\.png|google.*\\.html|assets/|images/).*)",
       "destination": "/index.html"
     }
   ]

@@ -7,14 +7,25 @@ interface ContactProps {
 
 const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
   const [formStatus, setFormStatus] = useState<'idle' | 'submitting' | 'success'>('idle');
+  const [formData, setFormData] = useState({
+    name: '',
+    phone: '',
+    email: '',
+    type: 'Diseño Estructural NSR-10 / Licencias Curaduría',
+    message: '',
+  });
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setFormStatus('submitting');
     setTimeout(() => {
       setFormStatus('success');
-    }, 1500);
+    }, 350);
   };
+
+  const compiledLeadSummary = `Hola KONTE, solicito cotización técnica.\nNombre: ${formData.name}\nTeléfono: ${formData.phone}\nEmail: ${formData.email}\nÁrea: ${formData.type}\nDetalle: ${formData.message}`;
+  const leadWaUrl = `https://wa.me/573227696769?text=${encodeURIComponent(compiledLeadSummary)}`;
+  const leadMailUrl = `mailto:contacto@konteingenieria.com,konte2000@gmail.com?subject=${encodeURIComponent(`[Cotización Web KONTE] ${formData.type} - ${formData.name}`)}&body=${encodeURIComponent(compiledLeadSummary)}`;
 
   return (
     <main className="pt-20 pb-12 animate-in fade-in duration-500 bg-bg-light dark:bg-bg-dark">
@@ -84,9 +95,9 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
           </div>
 
           {/* QR Contact Card (Oficial con Casco) */}
-          <div className="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-xl border-b-4 border-[#f5c842] hover:-translate-y-1 transition-transform flex flex-col items-center justify-between text-center">
+          <div className="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-xl border-b-4 border-primary hover:-translate-y-1 transition-transform flex flex-col items-center justify-between text-center">
             <div>
-              <div className="bg-amber-100 dark:bg-amber-900/30 w-14 h-14 rounded-full flex items-center justify-center text-[#c99f24] dark:text-[#f5c842] mb-3 mx-auto">
+              <div className="bg-blue-100 dark:bg-blue-900/30 w-14 h-14 rounded-full flex items-center justify-center text-primary dark:text-blue-400 mb-3 mx-auto">
                 <QrCode className="w-7 h-7" aria-hidden="true" />
               </div>
               <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-1">Escanear QR</h3>
@@ -117,26 +128,42 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
           {/* Main Form Section */}
           <section className="lg:col-span-2 bg-white dark:bg-gray-800 rounded-2xl shadow-2xl p-8 md:p-12 border border-gray-100 dark:border-gray-700">
             {formStatus === 'success' ? (
-              <div className="text-center py-12 animate-in zoom-in duration-300">
+              <div className="text-center py-10 animate-in zoom-in duration-300">
                 <div className="w-20 h-20 bg-emerald-100 dark:bg-emerald-900/30 rounded-full flex items-center justify-center text-emerald-600 dark:text-emerald-400 mb-6 mx-auto">
                   <CheckCircle2 className="w-10 h-10" />
                 </div>
-                <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">¡Mensaje Enviado!</h2>
-                <p className="text-lg text-gray-600 dark:text-gray-400 max-w-md mx-auto mb-8">
-                  Gracias por contactar a KONTE. Uno de nuestros ingenieros se pondrá en contacto con usted en breve para asesorarlo.
+                <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-3">Solicitud Preparada</h2>
+                <p className="text-base text-gray-600 dark:text-gray-400 max-w-lg mx-auto mb-6">
+                  Para garantizar entrega inmediata sin intermediarios, envíe su resumen directo a nuestro equipo por WhatsApp o correo electrónico:
                 </p>
-                <button 
+                <div className="flex flex-col sm:flex-row gap-3 justify-center mb-6">
+                  <a
+                    href={leadWaUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-6 py-3.5 bg-green-600 hover:bg-green-700 text-white font-bold rounded-xl transition-all shadow-lg flex items-center justify-center gap-2 text-sm"
+                  >
+                    Enviar Ahora por WhatsApp
+                  </a>
+                  <a
+                    href={leadMailUrl}
+                    className="px-6 py-3.5 bg-primary hover:bg-secondary text-white font-bold rounded-xl transition-all shadow-lg flex items-center justify-center gap-2 text-sm"
+                  >
+                    Enviar por Correo Electrónico
+                  </a>
+                </div>
+                <button
                   onClick={() => setFormStatus('idle')}
-                  className="px-8 py-3 bg-primary text-white font-bold rounded-xl hover:bg-secondary transition-all shadow-lg shadow-primary/30"
+                  className="text-sm font-semibold text-gray-500 hover:text-primary dark:text-gray-400 underline"
                 >
-                  Enviar otro mensaje
+                  Editar o preparar otra solicitud
                 </button>
               </div>
             ) : (
               <>
                 <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Envíenos un Mensaje</h2>
                 <p className="text-gray-600 dark:text-gray-400 mb-10">
-                  Complete el formulario y le responderemos con una cotización técnica o asesoría especializada.
+                  Complete el formulario para cotizaciones de ingeniería civil, diseño estructural, infraestructura vial, electrónica, Python, SQL o software a medida.
                 </p>
 
                 <form onSubmit={handleSubmit} className="space-y-6">
@@ -149,6 +176,8 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
                         id="name"
                         type="text" 
                         required
+                        value={formData.name}
+                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-700/50 dark:text-white rounded-xl border border-gray-200 dark:border-gray-600 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
                         placeholder="Su nombre"
                       />
@@ -161,6 +190,8 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
                         id="phone"
                         type="tel" 
                         required
+                        value={formData.phone}
+                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-700/50 dark:text-white rounded-xl border border-gray-200 dark:border-gray-600 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
                         placeholder="+57 300 000 0000"
                       />
@@ -175,6 +206,8 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
                       id="email"
                       type="email" 
                       required
+                      value={formData.email}
+                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-700/50 dark:text-white rounded-xl border border-gray-200 dark:border-gray-600 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
                       placeholder="nombre@empresa.com"
                     />
@@ -182,17 +215,22 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
 
                   <div className="space-y-2">
                     <label htmlFor="type" className="text-sm font-bold text-gray-700 dark:text-gray-300 ml-1">
-                      Tipo de Solicitud
+                      Especialidad / Tipo de Solicitud
                     </label>
                     <select 
                       id="type"
+                      value={formData.type}
+                      onChange={(e) => setFormData({ ...formData, type: e.target.value })}
                       className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-700/50 dark:text-white rounded-xl border border-gray-200 dark:border-gray-600 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all cursor-pointer"
                     >
-                      <option>Solicitud de Cotización</option>
-                      <option>Consultoría Normativa (ANI)</option>
-                      <option>Diseño Estructural / BIM</option>
-                      <option>Infraestructura Hospitalaria</option>
-                      <option>Otros Servicios</option>
+                      <option>Diseño Estructural NSR-10 / Licencias Curaduría</option>
+                      <option>Estaciones de Servicio (EDS) / Gestión Normativa ANI e INVIAS</option>
+                      <option>Puentes Bailey CCP-14, Muros de Contención y Obras Viales</option>
+                      <option>Tanques Industriales AWWA D103 / NFPA 22</option>
+                      <option>Ingeniería Electrónica, Automatización, IoT y Telemetría</option>
+                      <option>Desarrollo Python, Bases de Datos SQL, ETL e IA</option>
+                      <option>StructoPro OpenBIM LOD 400 (Licencias / Software)</option>
+                      <option>Infraestructura Hospitalaria (Res. 3100) / Patología / Propiedad Horizontal</option>
                     </select>
                   </div>
 
@@ -204,8 +242,10 @@ const Contact: React.FC<ContactProps> = ({ openLightbox }) => {
                       id="message"
                       required
                       rows={4}
+                      value={formData.message}
+                      onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-700/50 dark:text-white rounded-xl border border-gray-200 dark:border-gray-600 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all resize-none"
-                      placeholder="Describa brevemente su proyecto o necesidad técnica..."
+                      placeholder="Describa brevemente su proyecto de ingeniería, obra o sistema electrónico / Python / SQL..."
                     ></textarea>
                   </div>
 

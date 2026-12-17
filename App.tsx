@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { Routes, Route, useLocation } from 'react-router-dom';
+import { Routes, Route, useLocation, Navigate } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import SEO from './components/SEO';
@@ -12,6 +12,7 @@ import ServiceDiesel from './pages/ServiceDiesel';
 import ServiceTech from './pages/ServiceTech';
 import ServiceStructoPro from './pages/ServiceStructoPro';
 import ServiceEDS from './pages/ServiceEDS';
+import ServiceSpecialty from './pages/ServiceSpecialty';
 import Projects from './pages/Projects';
 import ProjectDetail from './pages/ProjectDetail';
 import Contact from './pages/Contact';
@@ -20,71 +21,30 @@ import Privacidad from './pages/Privacidad';
 import ClientDashboard from './pages/ClientDashboard';
 import PortalSPAE from './pages/PortalSPAE';
 import LoginModal from './components/LoginModal';
+import { SPECIALTY_PAGES_BY_SLUG } from './serviceSpecialties';
+import { getSeoMetaForPath } from './seoRegistry';
 import { X, ChevronLeft, ChevronRight, MessageCircle } from 'lucide-react';
 
-// SEO Wrapper Component to handle route-based SEO
+// SEO Wrapper Component driven from SSOT seoRegistry
 const SEOHandler = () => {
   const location = useLocation();
-  let title = "Consultoría y Tecnología | KONTE Ingeniería";
-  let description = "Soluciones integrales de ingeniería estructural, licencias, infraestructura vial y desarrollo tecnológico OpenBIM.";
-  let keywords = "KONTE ingeniería, diseño estructural NSR-10, OpenBIM LOD 400, StructoPro, estaciones de servicio Colombia";
-
-  // Basic route matching
   const path = location.pathname;
-  if (path === '/') {
-    title = "Konte Ingeniería | Consultoría estructural y construcción en Colombia";
-    description = "Konte Ingeniería ofrece consultoría estructural, construcción de estaciones de servicio, gestión normativa ANI y soluciones digitales OpenBIM para proyectos en Colombia.";
-  } else if (path === '/nosotros') {
-    title = "Nosotros - Trayectoria y Cobertura Nacional | KONTE";
-    description = "Conozca a KONTE. Más de 26 años de experiencia en ingeniería civil, cobertura en Boyacá, Meta, Santander, Cundinamarca, Tolima, Casanare y soluciones digitales.";
-  } else if (path === '/servicios') {
-    title = "Servicios de Ingeniería y Tecnología | KONTE";
-    description = "Portafolio de servicios: Licencias NSR-10, gestión normativa ANI, estaciones de servicio, tanques industriales, StructoPro y transformación digital.";
-  } else if (path === '/servicios/gestion-ani') {
-    title = "Gestión Normativa ANI y Licencias | KONTE";
-    description = "Expertos en permisos de ocupación de vía, trámites ante ANI e INVIAS y licenciamiento urbanístico para estaciones de servicio.";
-  } else if (path === '/servicios/propiedad-horizontal') {
-    title = "Mantenimiento Propiedad Horizontal | KONTE";
-    description = "Restauración de fachadas, impermeabilización de cubiertas y obras civiles para conjuntos residenciales y edificios.";
-  } else if (path === '/servicios/fuel-shield') {
-    title = "KONTE Fuel-Shield - Filtración Diésel";
-    description = "Diagnóstico y limpieza de tanques de combustible. Micro-filtración y certificación ISO 4406 para protección de motores Euro VI.";
-  } else if (path === '/servicios/tecnologia') {
-    title = "Tecnología, Software e Innovación OpenBIM | KONTE Ingeniería";
-    description = "Avances tecnológicos KONTE y StructoPro: 73 módulos OpenBIM LOD 400, OpenSeesPy estilo SAP2000, exportación IFC4, planos DXF R2018, memorias DOCX/PDF, ERP civil e IA.";
-    keywords = "OpenBIM LOD 400 Colombia, StructoPro OpenSeesPy, automatización planos DXF IFC4, ingeniería de software civil Python, desarrollo web React KONTE, inteligencia artificial obra";
-  } else if (path === '/proyectos') {
-    title = "Proyectos Realizados | KONTE Ingeniería";
-    description = "Galería de proyectos KONTE: Estaciones de servicio, puentes Bailey CCP-14, cabañas alpinas NSR-10, infraestructura clínica y obras civiles a nivel nacional.";
-  } else if (path === '/contacto') {
-    title = "Contáctenos | KONTE Ingeniería";
-    description = "Póngase en contacto con nuestros ingenieros. Cotizaciones y asesoría técnica en Duitama, Boyacá, Meta, Santander y toda Colombia.";
-  } else if (path === '/servicios/structopro') {
-    title = "StructoPro - Suite de Cálculo Estructural OpenBIM | KONTE";
-    description = "La plataforma profesional de diseño y cálculo estructural bajo 14 normas. Genera planos DXF R2018, modelos IFC4 LOD 400 y memorias DOCX/PDF directamente en el navegador.";
-  } else if (path === '/servicios/construccion-estaciones-servicio') {
-    title = "Construcción de Estaciones de Servicio en Colombia | Konte Ingeniería";
-    description = "Expertos en diseño y construcción de Estaciones de Servicio (EDS) en Colombia. Cumplimiento Resolución 1361, 716, permisos ANI e ingeniería llave en mano.";
-  } else if (path === '/dashboard') {
-    title = "Panel de Cliente | KONTE";
-    description = "Área privada para clientes KONTE. Gestión de proyectos y documentos.";
-  } else if (path === '/spae') {
-    title = "Portal de Seguimiento SPAE | KONTE";
-    description = "Plataforma de seguimiento y control de proyectos SPAE.";
-  }
-  // Note: Individual Project SEO is handled inside ProjectDetail component
 
-  // Don't render SEO here if it's a project detail page to avoid overwriting
+  // Individual project SEO + JSON-LD is rendered directly by ProjectDetail
   if (path.startsWith('/proyectos/')) {
-      return null;
+    return null;
   }
 
+  const meta = getSeoMetaForPath(path);
   return (
     <SEO
-      title={title}
-      description={description}
-      keywords={keywords}
-      url={`https://www.konteingenieria.com${path === '/' ? '/' : path}`}
+      title={meta.title}
+      description={meta.description}
+      keywords={meta.keywords}
+      image={meta.image}
+      url={meta.canonical}
+      noindex={meta.noindex}
+      jsonLd={meta.jsonLd}
     />
   );
 };
@@ -93,17 +53,19 @@ const App: React.FC = () => {
   const [isLoginModalOpen, setLoginModalOpen] = useState(false);
   const location = useLocation();
 
-  // Initialize Login State from LocalStorage
+  // Initialize Login State from LocalStorage (SSR-safe)
   const [isLoggedIn, setIsLoggedIn] = useState(() => {
-    if (typeof window !== 'undefined') {
+    if (typeof window !== 'undefined' && typeof localStorage !== 'undefined') {
       return localStorage.getItem('konte-auth') === 'true';
     }
     return false;
   });
-  
+
   // Scroll to top whenever page changes
   useEffect(() => {
-    window.scrollTo(0, 0);
+    if (typeof window !== 'undefined') {
+      window.scrollTo(0, 0);
+    }
   }, [location.pathname]);
 
   // Lightbox State
@@ -112,11 +74,19 @@ const App: React.FC = () => {
     currentIndex: number;
   } | null>(null);
 
-  // Dark Mode Logic
-  const [isDarkMode, setIsDarkMode] = useState(localStorage.getItem('konte-theme') === 'dark');
-  const [cookiesAccepted, setCookiesAccepted] = useState(
-    localStorage.getItem('konte-cookies') === 'true'
-  );
+  // Dark Mode Logic (SSR-safe)
+  const [isDarkMode, setIsDarkMode] = useState(() => {
+    if (typeof window !== 'undefined' && typeof localStorage !== 'undefined') {
+      return localStorage.getItem('konte-theme') === 'dark';
+    }
+    return false;
+  });
+  const [cookiesAccepted, setCookiesAccepted] = useState(() => {
+    if (typeof window !== 'undefined' && typeof localStorage !== 'undefined') {
+      return localStorage.getItem('konte-cookies') === 'true';
+    }
+    return false;
+  });
 
   useEffect(() => {
     if (isDarkMode) {
@@ -212,10 +182,19 @@ const App: React.FC = () => {
           <Route path="/servicios/tecnologia" element={<ServiceTech setPage={() => {}} openLightbox={openLightbox} />} />
           <Route path="/servicios/structopro" element={<ServiceStructoPro openLightbox={openLightbox} />} />
           <Route path="/servicios/construccion-estaciones-servicio" element={<ServiceEDS openLightbox={openLightbox} />} />
-          {/* Fallback routes for specific services to main services page */}
-          <Route path="/servicios/consultoria-tecnica" element={<Services setPage={() => {}} openLightbox={openLightbox} />} />
-          <Route path="/servicios/ingenieria-especializada" element={<Services setPage={() => {}} openLightbox={openLightbox} />} />
-          <Route path="/servicios/infraestructura-hospitalaria" element={<Services setPage={() => {}} openLightbox={openLightbox} />} />
+
+          {/* Rutas dedicadas por especialidad de ingeniería y electrónica/Python/SQL */}
+          <Route path="/servicios/diseno-estructural-nsr-10" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['diseno-estructural-nsr-10']} openLightbox={openLightbox} />} />
+          <Route path="/servicios/licencias-construccion-curaduria" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['licencias-construccion-curaduria']} openLightbox={openLightbox} />} />
+          <Route path="/servicios/puentes-bailey-obras-viales" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['puentes-bailey-obras-viales']} openLightbox={openLightbox} />} />
+          <Route path="/servicios/tanques-almacenamiento-industrial" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['tanques-almacenamiento-industrial']} openLightbox={openLightbox} />} />
+          <Route path="/servicios/infraestructura-hospitalaria" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['infraestructura-hospitalaria']} openLightbox={openLightbox} />} />
+          <Route path="/servicios/consultoria-patologia-topografia" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['consultoria-patologia-topografia']} openLightbox={openLightbox} />} />
+          <Route path="/servicios/electronica-python-sql" element={<ServiceSpecialty specialty={SPECIALTY_PAGES_BY_SLUG['electronica-python-sql']} openLightbox={openLightbox} />} />
+
+          {/* Redirecciones limpias para URLs antiguas */}
+          <Route path="/servicios/consultoria-tecnica" element={<Navigate to="/servicios/consultoria-patologia-topografia" replace />} />
+          <Route path="/servicios/ingenieria-especializada" element={<Navigate to="/servicios/diseno-estructural-nsr-10" replace />} />
           
           <Route path="/proyectos" element={<Projects openLightbox={openLightbox} />} />
           <Route path="/proyectos/:slug" element={<ProjectDetail openLightbox={openLightbox} />} />

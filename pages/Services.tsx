@@ -143,26 +143,16 @@ const Services: React.FC<ServicesProps> = ({ openLightbox }) => {
                   </ul>
                 </div>
 
-                {['1', '5', '6', '7', '8', '9'].includes(service.id) ? (
-                  <button 
-                    onClick={() => {
-                      const paths: Record<string, string> = {
-                        '1': '/servicios/gestion-ani',
-                        '5': '/servicios/propiedad-horizontal',
-                        '6': '/contacto',
-                        '7': '/servicios/tecnologia',
-                        '8': '/servicios/structopro',
-                        '9': '/servicios/construccion-estaciones-servicio'
-                      };
-                      navigate(paths[service.id]);
-                    }}
+                {service.route ? (
+                  <button
+                    onClick={() => navigate(service.route!)}
                     className="inline-flex w-full md:w-auto px-8 py-3.5 bg-primary dark:bg-blue-600 text-white text-sm font-bold tracking-wide rounded-xl hover:bg-secondary dark:hover:bg-blue-700 transition-all shadow-lg shadow-blue-900/20 items-center justify-center gap-2 group/cta"
                   >
-                    {service.id === '8' ? 'EXPLORAR PLATAFORMA' : 'CONOCER MÁS DETALLES'} 
+                    {service.id === '8' ? 'EXPLORAR PLATAFORMA' : 'CONOCER MÁS DETALLES'}
                     <ArrowRight className="w-4 h-4 group-hover/cta:translate-x-1 transition-transform" />
                   </button>
                 ) : (
-                  <button 
+                  <button
                     onClick={() => navigate('/contacto')}
                     className="inline-flex w-full md:w-auto px-8 py-3.5 border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-white text-sm font-bold tracking-wide rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700 hover:border-slate-300 dark:hover:border-slate-600 transition-all items-center justify-center shadow-sm group/btn"
                   >

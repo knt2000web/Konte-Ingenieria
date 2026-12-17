@@ -19,7 +19,7 @@ const Footer: React.FC<FooterProps> = () => {
               KONTE
             </Link>
             <p className="text-gray-400 text-sm mb-6 leading-relaxed">
-              Ingeniería estructural y licencias de construcción en Colombia. Tramitamos licencias, diseñamos estructuras NSR-10 y ejecutamos proyectos desde Duitama, Boyacá para todo el país.
+              Ingeniería estructural NSR-10, licencias ante curadurías, estaciones de servicio EDS, puentes Bailey CCP-14, ingeniería electrónica, programación Python, bases de datos SQL y OpenBIM StructoPro desde Duitama, Boyacá para toda Colombia.
             </p>
             
           </div>
@@ -27,47 +27,62 @@ const Footer: React.FC<FooterProps> = () => {
           {/* Links Columns */}
           <div>
             <h3 className="text-sm font-bold text-gray-200 uppercase tracking-wider mb-4">Soluciones</h3>
-            <ul className="space-y-3">
+            <ul className="space-y-2.5">
               <li>
-                <Link to="/servicios" className="text-sm font-semibold text-primary dark:text-blue-400 hover:text-secondary dark:hover:text-blue-300 transition-colors text-left">
+                <Link to="/servicios/diseno-estructural-nsr-10" className="text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors text-left">
+                  Diseño Estructural NSR-10
+                </Link>
+              </li>
+              <li>
+                <Link to="/servicios/licencias-construccion-curaduria" className="text-sm text-gray-400 hover:text-blue-400 transition-colors text-left">
                   Licencias de Construcción
                 </Link>
               </li>
               <li>
-                <Link to="/servicios" className="text-sm text-gray-400 hover:text-primary dark:hover:text-blue-400 transition-colors text-left">
-                  Consultoría General
+                <Link to="/servicios/construccion-estaciones-servicio" className="text-sm text-gray-400 hover:text-blue-400 transition-colors text-left">
+                  Estaciones de Servicio EDS
                 </Link>
               </li>
               <li>
-                <Link to="/servicios/construccion-estaciones-servicio" className="text-sm text-gray-400 hover:text-primary dark:hover:text-blue-400 transition-colors text-left">
-                  Estaciones de Servicio
+                <Link to="/servicios/gestion-ani" className="text-sm text-gray-400 hover:text-blue-400 transition-colors text-left">
+                  Gestión Normativa ANI / INVIAS
                 </Link>
               </li>
               <li>
-                <Link to="/servicios/gestion-ani" className="text-sm text-gray-400 hover:text-primary dark:hover:text-blue-400 transition-colors text-left">
-                  Proyectos ANI
+                <Link to="/servicios/puentes-bailey-obras-viales" className="text-sm text-gray-400 hover:text-blue-400 transition-colors text-left">
+                  Puentes Bailey y Obras Viales
                 </Link>
               </li>
               <li>
-                <Link to="/servicios/propiedad-horizontal" className="text-sm text-gray-400 hover:text-primary dark:hover:text-blue-400 transition-colors text-left">
+                <Link to="/servicios/tanques-almacenamiento-industrial" className="text-sm text-gray-400 hover:text-blue-400 transition-colors text-left">
+                  Tanques Industriales AWWA / NFPA
+                </Link>
+              </li>
+              <li>
+                <Link to="/servicios/infraestructura-hospitalaria" className="text-sm text-gray-400 hover:text-blue-400 transition-colors text-left">
+                  Infraestructura Hospitalaria
+                </Link>
+              </li>
+              <li>
+                <Link to="/servicios/propiedad-horizontal" className="text-sm text-gray-400 hover:text-blue-400 transition-colors text-left">
                   Propiedad Horizontal
                 </Link>
               </li>
               <li>
-                <Link to="/servicios" className="text-sm text-gray-400 hover:text-primary dark:hover:text-blue-400 transition-colors text-left">
-                  Tanques de Almacenamiento
+                <Link to="/servicios/electronica-python-sql" className="text-sm text-gray-400 hover:text-cyan-400 transition-colors text-left">
+                  Electrónica, Python y SQL
                 </Link>
               </li>
-          <li>
-            <Link to="/servicios/tecnologia" className="text-sm text-gray-400 hover:text-primary dark:hover:text-blue-400 transition-colors text-left flex items-center gap-1.5">
-              <span>Tecnología Digital</span>
-            </Link>
-          </li>
-          <li>
-            <Link to="/servicios/structopro" className="text-sm font-semibold text-blue-500 hover:text-blue-400 transition-colors text-left flex items-center gap-1.5 mt-1">
-              StructoPro <span className="text-[10px] bg-blue-500/20 text-blue-400 px-1.5 py-0.5 rounded uppercase tracking-wider">Nuevo</span>
-            </Link>
-          </li>
+              <li>
+                <Link to="/servicios/tecnologia" className="text-sm text-gray-400 hover:text-blue-400 transition-colors text-left">
+                  OpenBIM, ETL e IA
+                </Link>
+              </li>
+              <li>
+                <Link to="/servicios/structopro" className="text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors text-left flex items-center gap-1.5 mt-1">
+                  StructoPro <span className="text-[10px] bg-blue-500/20 text-blue-300 px-1.5 py-0.5 rounded uppercase tracking-wider">73 Módulos</span>
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -123,7 +138,7 @@ const Footer: React.FC<FooterProps> = () => {
 
             {/* Acceso Rápido QR KONTE Oficial con Casco */}
             <div className="mt-5 p-3.5 bg-gray-950/80 border border-gray-800 rounded-xl flex items-center gap-3.5 hover:border-gray-700 transition-colors">
-              <div className="bg-white p-1 rounded-lg shrink-0 border border-[#f5c842]/40 shadow-sm">
+              <div className="bg-white p-1 rounded-lg shrink-0 border border-blue-500/40 shadow-sm">
                 <img 
                   src="/images/QR_Konte_Oficial_Casco.png" 
                   alt="QR Oficial KONTE Ingeniería con Casco" 
@@ -134,7 +149,7 @@ const Footer: React.FC<FooterProps> = () => {
                 <div className="text-xs font-bold text-white">
                   KONTE en tu Móvil
                 </div>
-                <div className="text-[11px] text-[#f5c842] font-semibold mt-0.5">
+                <div className="text-[11px] text-blue-400 font-semibold mt-0.5">
                   Escanea para contacto directo
                 </div>
                 <div className="text-[10px] text-gray-400 mt-0.5 leading-tight">

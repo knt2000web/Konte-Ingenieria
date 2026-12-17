@@ -3,192 +3,165 @@ import { Service, Project } from './types';
 
 export const SERVICES: Service[] = [
   {
-    id: '1',
-    category: 'GESTIÓN NORMATIVA',
-    title: 'Licencias de Construcción y Reconocimiento',
-    description: 'Trámite integral de licencias de construcción, reconocimiento, ampliación, modificación y demolición en cualquier ciudad de Colombia. Incluye revisión normativa, coordinación con arquitectura, planos estructurales firmados por ingeniero con matrícula COPNIA, memorias de cálculo NSR-10 y acompañamiento ante curaduría urbana.',
-    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800',
-    images: [
-      'https://i.imgur.com/0cakZKT.jpeg',
-      'https://i.imgur.com/ZUrsq3i.jpeg',
-      'https://i.imgur.com/SKOTGe5.jpeg',
-      'https://i.imgur.com/DH3xrOm.jpeg',
-      'https://i.imgur.com/kFXSUGb.jpeg'
-    ],
-    features: ['Obra Nueva y Ampliación', 'Reconocimiento de Edificaciones', 'Acompañamiento ante Curadurías', 'Planos y Memorias NSR-10'],
-    detailedFeatures: [
-      { title: "Licenciamiento Urbanístico", desc: "Trámite integral de Licencias de Construcción, Reconocimiento y Demolición." },
-      { title: "Gestión ante Curadurías", desc: "Asesoría técnica y legal para destrabar procesos administrativos y evitar devoluciones." },
-      { title: "Coordinación Técnica", desc: "Integración de arquitectura y diseño estructural NSR-10 firmado por ingeniero." }
-    ],
-    icon: 'verified_user'
-  },
-  {
     id: '3',
-    category: 'INGENIERÍA ESPECIALIZADA',
-    title: 'Diseño Estructural NSR-10',
-    description: 'Diseño y revisión estructural de edificaciones nuevas y existentes conforme a la NSR-10, cimentaciones, reforzamientos, peritajes y estudios de vulnerabilidad sísmica.',
+    category: 'INGENIERÍA ESTRUCTURAL NSR-10',
+    title: 'Diseño Estructural NSR-10 y Vulnerabilidad Sísmica',
+    description: 'Análisis dinámico modal espectral y diseño sismo-resistente de edificaciones nuevas y existentes bajo NSR-10, cimentaciones, estudios de vulnerabilidad sísmica (Cap. A.10), reforzamientos, peritajes técnicos y memorias firmadas con matrícula COPNIA.',
     image: 'https://i.imgur.com/gy1Wtmv.jpeg',
     images: [
       'https://i.imgur.com/gy1Wtmv.jpeg',
+      '/images/projects/structopro_oficinas_lod400.jpg',
+      '/images/projects/cabana_tato_rayosx_lod400_4k.jpg',
       'https://i.imgur.com/kWPgJzL.jpeg',
-      'https://i.imgur.com/lWor1n4.jpeg',
-      'https://i.imgur.com/ZVY54xM.jpeg',
-      'https://i.imgur.com/3N0GclR.jpeg'
+      'https://i.imgur.com/lWor1n4.jpeg'
     ],
+    route: '/servicios/diseno-estructural-nsr-10',
     features: [
-      'Análisis y Diseño Sismo-resistente',
+      'Análisis y Diseño Sismo-resistente NSR-10',
       'Estudios de Vulnerabilidad Sísmica',
-      'Diseño de Cimentaciones',
-      'Reforzamientos Estructurales'
+      'Diseño de Cimentaciones y Pantallas',
+      'Reforzamientos Estructurales y Memorias'
     ],
     detailedFeatures: [
-      { title: "Diseño Estructural NSR-10", desc: "Análisis y diseño sismo-resistente optimizado para viviendas y comercio." },
-      { title: "Vulnerabilidad Sísmica", desc: "Evaluación y diagnóstico de estructuras existentes según normativa." },
-      { title: "Reforzamientos", desc: "Proyectos de intervención para aumentar la capacidad portante y sismo-resistencia." },
-      { title: "Memorias de Cálculo", desc: "Entrega de documentos técnicos detallados listos para radicar." }
+      { title: "Diseño Estructural NSR-10", desc: "Análisis modal espectral, no lineal OpenSeesPy y despiece LOD 400 para viviendas, edificios y naves industriales." },
+      { title: "Vulnerabilidad Sísmica", desc: "Evaluación patológica y diagnóstico estructural de edificaciones existentes según Capítulo A.10 NSR-10." },
+      { title: "Reforzamientos y Cimentaciones", desc: "Zapatas aisladas, losas de cimentación, pilotes y encamisados para incrementar capacidad portante." },
+      { title: "Memorias y Planos Curaduría", desc: "Entregables técnicos en DXF, IFC4 y memorias DOCX/PDF listas para radicación ante curaduría." }
     ],
     icon: 'layers'
   },
   {
-    id: '8',
-    category: 'SOFTWARE Y TECNOLOGÍA',
-    title: 'StructoPro y desarrollo de aplicaciones para empresas',
-    description: 'Desarrollamos soluciones digitales a la medida para empresas del sector técnico, constructor e industrial, incluyendo aplicaciones web, herramientas de cálculo, automatización de procesos, trazabilidad de proyectos y plataformas especializadas como StructoPro.',
-    image: '/images/structopro/banner_structopro_cinematico.png',
+    id: '1',
+    category: 'GESTIÓN NORMATIVA Y CURADURÍAS',
+    title: 'Licencias de Construcción y Reconocimiento',
+    description: 'Trámite integral de licencias de construcción, reconocimiento, ampliación, modificación y demolición en cualquier ciudad de Colombia. Coordinación con arquitectura, planos estructurales firmados COPNIA, memorias NSR-10 y defensa técnica ante curaduría urbana.',
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800',
     images: [
-      '/images/structopro/banner_structopro_cinematico.png',
-      '/images/structopro/aac42829-9bfb-4e5c-8b15-397f5c2ad8ac.jpg',
-      '/images/structopro/card_vigas_1779200176486.png',
-      '/images/structopro/card_zapatas_1779200406483.png',
-      '/images/structopro/card_columnas_completo_1779201147159.png',
-      '/images/structopro/card_presupuestos_1779200418044.png',
-      '/images/structopro/8ca341e4-7d3b-4c5c-afae-377c81a13b3a.jpg',
-      '/images/structopro/a214d25d-0266-412a-9ce0-f5b9980deec8.jpg'
-    ],
-    features: [
-      'Desarrollo de Software a Medida',
-      'Automatización de Procesos',
-      'Herramientas de Cálculo Online',
-      'StructoPro Engineering Suite'
-    ],
-    detailedFeatures: [
-      { title: "Desarrollo a Medida", desc: "Aplicaciones web y plataformas para automatizar procesos en constructoras y firmas de ingeniería." },
-      { title: "StructoPro Suite", desc: "Plataforma SaaS en la nube para cálculo estructural sismo-resistente, puentes CCP-14 y exportación OpenBIM." },
-      { title: "Suite ERP Civil", desc: "Control financiero, bitácora IA, inventarios y actas de obra en tiempo real para constructoras." },
-      { title: "Modelado OpenBIM LOD 400", desc: "Conversión algorítmica de planimetría a IFC, memorias DOCX y planos DXF automáticos." }
-    ],
-    icon: 'laptop_chromebook'
-  },
-  {
-    id: '7',
-    category: 'TRANSFORMACIÓN DIGITAL',
-    title: 'Tecnología, OpenBIM e Innovación Digital',
-    description: 'Resumen de avances tecnológicos e ingeniería de software: ecosistema StructoPro OpenBIM (73 módulos y 28 motores SSOT LOD 400), conversión CAD a IFC4, análisis OpenSeesPy, ERP civil, web React e IA aplicada.',
-    image: '/images/projects/cad_to_bim_clear_composite.jpg',
-    images: [
-      '/images/projects/cad_to_bim_clear_composite.jpg',
       '/images/projects/structopro_oficinas_lod400.jpg',
-      '/images/projects/06_EDS_Guamal_Panoramica_Vial_4K.png'
+      'https://i.imgur.com/0cakZKT.jpeg',
+      'https://i.imgur.com/ZUrsq3i.jpeg',
+      'https://i.imgur.com/SKOTGe5.jpeg',
+      'https://i.imgur.com/DH3xrOm.jpeg'
     ],
-    features: [
-      '73 Módulos y 28 Motores SSOT LOD 400',
-      'Automatización CAD 2D a OpenBIM IFC4',
-      'Memorias DOCX/PDF y Planos DXF R2018',
-      'Desarrollo Web, ETL e IA Empresarial'
-    ],
+    route: '/servicios/licencias-construccion-curaduria',
+    features: ['Obra Nueva y Ampliación', 'Reconocimiento de Edificaciones', 'Acompañamiento ante Curadurías', 'Planos y Memorias NSR-10'],
     detailedFeatures: [
-      { title: "Ecosistema StructoPro OpenBIM", desc: "73 módulos y 28 paquetes desacoplados con motores OpenSeesPy, despiece LOD 400 y exportación nativa IFC4." },
-      { title: "CAD a OpenBIM (IFC4)", desc: "Conversión algorítmica de planimetría DWG/DXF en modelos 3D georreferenciados MAGNA-SIRGAS y cubicación 5D." },
-      { title: "Documentación Automática Curadurías", desc: "Emisión dual DOCX/PDF en Python puro, planos DXF R2018 con rótulo ICONTEC y presupuestos APU Nivel 4." },
-      { title: "Web Full-Stack, ETL e IA", desc: "Plataformas web React + TypeScript, bitácoras asistidas por IA, tableros EVM y extracción automatizada de datos." }
+      { title: "Licenciamiento Urbanístico", desc: "Trámite integral de Licencias de Construcción, Reconocimiento, Modificación y Demolición." },
+      { title: "Gestión ante Curadurías", desc: "Respuesta técnica a actas de observaciones para aprobar expedientes sin devoluciones." },
+      { title: "Coordinación Multidisciplinaria", desc: "Integración de arquitectura, cálculo estructural NSR-10, geotecnia, hidrosanitario y RCI." }
     ],
-    icon: 'terminal'
+    icon: 'verified_user'
   },
   {
-    id: '9',
-    category: 'INFRAESTRUCTURA ESPECIALIZADA',
-    title: 'Experiencia en gestión normativa y trámites técnicos',
-    description: 'Contamos con experiencia en acompañamiento técnico y gestión documental para proyectos que requieren interacción con ANI, INVIAS y otras entidades, incluyendo resoluciones, permisos y soporte regulatorio para infraestructura y movilidad.',
-    image: 'https://i.imgur.com/pXQd2kW.jpeg',
+    id: '10',
+    category: 'ESTACIONES DE SERVICIO EDS',
+    title: 'Construcción y Diseño de Estaciones de Servicio (EDS)',
+    description: 'Ingeniería, consultoría y ejecución llave en mano de Estaciones de Servicio sobre corredores viales 4G y zonas urbanas. Canopies metálicos de grandes luces, pistas rígidas, tanques subterráneos, redes contra incendio NFPA, PTAR y cumplimiento Resoluciones 1361 y 716.',
+    image: '/images/projects/06_EDS_Guamal_Panoramica_Vial_4K.png',
     images: [
-      'https://i.imgur.com/pXQd2kW.jpeg',
-      'https://i.imgur.com/JtVDBtW.jpeg',
-      'https://i.imgur.com/pKKUadd.jpeg',
-      'https://i.imgur.com/oqjq3w2.jpeg'
+      '/images/projects/06_EDS_Guamal_Panoramica_Vial_4K.png',
+      '/images/projects/eds_guamal_estacion.jpg',
+      '/images/projects/canopy_guamal_lod400.jpg',
+      'https://i.imgur.com/pXQd2kW.jpeg'
     ],
+    route: '/servicios/construccion-estaciones-servicio',
     features: [
-      'Tramitología ANI e INVIAS',
-      'Permisos de Uso de Vía',
-      'Ingeniería de Accesos',
-      'Cumplimiento de Resoluciones'
+      'Diseño Integral EDS y Canopies',
+      'Cumplimiento Res. 1361 y 716',
+      'Pistas, Tanques y Redes Contra Incendio',
+      'Carriles de Aceleración y Accesos 4G'
     ],
     detailedFeatures: [
-      { title: "Soporte Normativo", desc: "Acompañamiento experto en trámites de infraestructura frente a entidades nacionales." },
-      { title: "Permisos de Ocupación de Vía", desc: "Gestión ante ANI, INVIAS y concesionarios para accesos y carriles de aceleración." },
-      { title: "Estudios Técnicos", desc: "Elaboración de expedientes técnicos exigidos por los concesionarios viales." },
-      { title: "Aplicación de Resoluciones", desc: "Cumplimiento estricto de lineamientos técnicos vigentes." }
+      { title: "Estaciones de Servicio Llave en Mano", desc: "Diseño arquitectónico, estructural, eléctrico, hidrosanitario y PTAR para estaciones nuevas o remodeladas." },
+      { title: "Canopies y Cubiertas Metálicas", desc: "Cálculo e ingeniería LOD 400 de canopies de grandes luces (hasta 37 m) y cimentaciones especiales." },
+      { title: "Normativa MME / NTC", desc: "Cumplimiento estricto de reglamentación técnica de combustibles y redes de seguridad NFPA." }
     ],
     icon: 'local_gas_station'
   },
   {
-    id: '2',
-    category: 'INSPECCIÓN Y DIAGNÓSTICO',
-    title: 'Consultoría Técnica y Estudios de Campo',
-    description: 'Servicios de inspección técnica, evaluación de patologías, levantamientos topográficos y estudios preliminares para viabilidad de proyectos.',
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800',
+    id: '9',
+    category: 'INFRAESTRUCTURA VIAL Y CONCESIONES',
+    title: 'Gestión Normativa ANI e INVIAS (Permisos de Vía)',
+    description: 'Acompañamiento técnico-legal y elaboración de expedientes para permisos de ocupación, uso de derecho de vía, carriles de aceleración y desaceleración, cruces de redes y pasos especiales ante ANI, INVIAS y concesionarios viales.',
+    image: '/images/projects/eds_guamal_carriles_rx.png',
     images: [
-      'https://i.imgur.com/AoBxnOX.jpeg',
-      'https://i.imgur.com/Y4aW5ud.jpeg',
-      'https://i.imgur.com/yF6bs24.jpeg',
-      'https://i.imgur.com/taxhIth.jpeg',
-      'https://i.imgur.com/NwW89IY.jpeg'
+      '/images/projects/eds_guamal_carriles_rx.png',
+      'https://i.imgur.com/pXQd2kW.jpeg',
+      'https://i.imgur.com/JtVDBtW.jpeg',
+      'https://i.imgur.com/pKKUadd.jpeg'
     ],
+    route: '/servicios/gestion-ani',
     features: [
-      'Inspección de Obra',
-      'Evaluación de Patologías',
-      'Levantamientos',
-      'Estudios Preliminares'
+      'Tramitología ANI e INVIAS',
+      'Permisos de Ocupación de Vía',
+      'Carriles de Aceleración y Accesos',
+      'Resoluciones 716 y 1361'
     ],
     detailedFeatures: [
-      { title: "Visitas Técnicas", desc: "Inspección detallada en sitio para evaluar condiciones estructurales." },
-      { title: "Estudios de Suelos Coordinados", desc: "Análisis de capacidad portante para cimentaciones seguras." },
-      { title: "Patologías Estructurales", desc: "Ingeniería forense para determinar causas de fallas y fisuras." },
-      { title: "Soporte de Legalización", desc: "Levantamientos y asesoría técnica para legalizar edificaciones existentes." }
+      { title: "Permisos ante ANI e INVIAS", desc: "Estructuración técnica y radicación formal de accesos para EDS, parques industriales y comercios." },
+      { title: "Cruce y Paralelismo de Redes", desc: "Aprobación para tendido de acueducto, gas, energía y fibra sobre fajas de retiro vial." },
+      { title: "Estudios Geométricos y Tránsito", desc: "Diseño en perfil, señalización vial, obras de drenaje en 36\" y muros de contención asociados." },
+      { title: "Defensa Técnica de Expedientes", desc: "Seguimiento directo ante interventorías y concesionarias hasta obtener resolución favorable." }
     ],
-    icon: 'architecture'
+    icon: 'add_road'
   },
   {
-    id: '5',
-    category: 'MANTENIMIENTO INSTITUCIONAL',
-    title: 'Mantenimiento y Gestión de Propiedad Horizontal',
-    description: 'Soluciones integrales de mantenimiento preventivo y correctivo para conjuntos residenciales, edificios comerciales e institucionales.',
-    image: 'https://i.imgur.com/uWQ2lnV.jpeg',
+    id: '11',
+    category: 'PUENTES Y OBRAS CIVILES PESADAS',
+    title: 'Diseño de Puentes Bailey CCP-14 y Muros de Contención',
+    description: 'Cálculo estructural de puentes vehiculares modulares tipo Bailey bajo norma colombiana CCP-14, estribos en concreto reforzado, muros cantilever de gran altura, cárcamos estancos ACI 350 para tráfico pesado C3-S3 y cubiertas industriales en voladizo.',
+    image: '/images/projects/puente_bailey_4k.jpg',
     images: [
-      'https://i.imgur.com/uWQ2lnV.jpeg',
-      'https://i.imgur.com/VQds1N0.jpeg',
-      'https://i.imgur.com/sv5JNpt.jpeg',
-      'https://i.imgur.com/VzAhdFh.jpeg'
+      '/images/projects/puente_bailey_4k.jpg',
+      '/images/projects/puente_bailey_blender_rio.jpg',
+      '/images/projects/carcamo_cubierta_duitama_panoramica.jpg',
+      '/images/projects/eds_guamal_muro_rx.png'
     ],
+    route: '/servicios/puentes-bailey-obras-viales',
     features: [
-      'Mantenimiento de Fachadas',
-      'Impermeabilización',
-      'Mantenimiento Hidrosanitario',
-      'Obras Civiles Menores'
+      'Puentes Bailey Norma CCP-14 (HL-93)',
+      'Estribos y Pilas en Concreto',
+      'Muros en Voladizo (Cantilever)',
+      'Cárcamos Tráfico Pesado ACI 350'
     ],
     detailedFeatures: [
-      { title: "Mantenimiento de Fachadas", desc: "Limpieza técnica, pintura y restauración de acabados." },
-      { title: "Impermeabilización de Cubiertas", desc: "Sistemas técnicos garantizados para techos y terrazas." },
-      { title: "Obras Civiles en Zonas Comunes", desc: "Reparación y modernización de áreas de alto tráfico y porterías." },
-      { title: "Paisajismo y Porterías", desc: "Diseño de jardines sostenibles y adecuación de accesos seguros." }
+      { title: "Puentes Modulares Bailey", desc: "Análisis sísmico, modelado OpenBIM LOD 400 y despiece de armaduras metálicas y estribos hasta 42+ m." },
+      { title: "Muros de Contención Cantilever", desc: "Diseño geotécnico y estructural contra volcamiento, deslizamiento y presiones sísmicas de tierra." },
+      { title: "Cárcamos y Cubiertas Industriales", desc: "Obras subterráneas estancas ACI 350 y cerchas metálicas en voladizo de gran luz." }
     ],
-    icon: 'apartment'
+    icon: 'foundation'
+  },
+  {
+    id: '6',
+    category: 'INGENIERÍA INDUSTRIAL Y FLUIDOS',
+    title: 'Diseño y Suministro de Tanques de Almacenamiento Industrial',
+    description: 'Ingeniería estructural de cimentaciones, cálculo sismorresistente bajo NSR-10 y suministro integral de tanques modulares pernados en acero galvanizado con liner y tanques vitrificados de gran capacidad (de 4 a 4.000 m³). Cumplimiento AWWA D103, NFPA 22 y RAS 2000.',
+    image: '/images/projects/tanque_industrial_master.jpg',
+    images: [
+      '/images/projects/tanque_industrial_master.jpg',
+      '/images/projects/tanque_industrial_vitrificado.jpg',
+      '/images/projects/tanque_industrial_montaje.jpg'
+    ],
+    route: '/servicios/tanques-almacenamiento-industrial',
+    features: [
+      'Tanques Pernados y Vitrificados',
+      'Normativa AWWA D103 y NFPA 22',
+      'Capacidades de 4 a 4.000 m³',
+      'Cálculo Estructural de Cimentación'
+    ],
+    detailedFeatures: [
+      { title: "Tanques Pernados (AWWA D103)", desc: "Sistemas modulares en acero galvanizado en caliente con geomembrana interna para agua potable y RCI." },
+      { title: "Tanques Vitrificados", desc: "Acero fusionado con vidrio a 750°C para resistencia química extrema y máxima vida útil." },
+      { title: "Cimentación y Anclaje NSR-10", desc: "Diseño de losa de fondo, anillo perimetral y verificación sísmica hidrodinámica." },
+      { title: "Suministro y Montaje Integral", desc: "Componentes certificados, escaleras con línea de vida, domo geodésico y pruebas de estanqueidad." }
+    ],
+    icon: 'water_drop'
   },
   {
     id: '4',
     category: 'INFRAESTRUCTURA DE SALUD',
-    title: 'Diseño y Construcción Hospitalario',
-    description: 'Especialistas en diseño y construcción de infraestructura de salud cumpliendo los estándares de habilitación (Res. 3100).',
+    title: 'Diseño y Construcción Hospitalario (Res. 3100)',
+    description: 'Especialistas en diseño, adecuación y reforzamiento sísmico de clínicas, ESE y hospitales bajo estándares de habilitación Resolución 3100 y Grupo de Uso IV NSR-10, incluyendo quirófanos, gases medicinales y blindaje radiológico.',
     image: 'https://i.imgur.com/2MSg8r8.jpeg',
     images: [
       'https://i.imgur.com/ufW0oT0.jpeg',
@@ -196,43 +169,151 @@ export const SERVICES: Service[] = [
       'https://i.imgur.com/QdUq7DJ.jpeg',
       'https://i.imgur.com/NMAw6HO.jpeg'
     ],
+    route: '/servicios/infraestructura-hospitalaria',
     features: [
-      'Adecuación de Quirófanos',
+      'Adecuación de Quirófanos y UCI',
       'Redes de Gases Medicinales',
       'Habilitación Res. 3100',
-      'Blindaje de Salas RX'
+      'Blindaje de Salas RX y Sísmica IV'
     ],
     detailedFeatures: [
-      { title: "Normativa y Habilitación (Res. 3100)", desc: "Diseño riguroso cumpliendo estándares de habilitación en salud." },
-      { title: "Redes Especializadas", desc: "Gases medicinales, aire acondicionado hospitalario y redes de soporte." },
-      { title: "Arquitectura Humanizada", desc: "Espacios diseñados para el bienestar del paciente y eficiencia médica." }
+      { title: "Habilitación Res. 3100", desc: "Cumplimiento técnico integral ante secretarías de salud para apertura o remodelación de IPS." },
+      { title: "Redes Especializadas", desc: "Gases medicinales, climatización con presión positiva/negativa y redes eléctricas hospitalarias." },
+      { title: "Edificaciones Indispensables", desc: "Reforzamiento estructural para hospitales Grupo de Uso IV sin interrumpir operación." }
     ],
     icon: 'local_hospital'
   },
   {
-    id: '6',
-    category: 'INGENIERIA INDUSTRIAL Y FLUIDOS',
-    title: 'Diseño y Suministro de Tanques de Almacenamiento Industrial',
-    description: 'Ingeniería estructural de cimentaciones, cálculo sismorresistente bajo NSR-10 y suministro integral de tanques modulares pernados en acero galvanizado con liner y tanques vitrificados de gran capacidad (hasta 4.000 m³). Cumplimiento de normas AWWA D103, NFPA 22 y RAS 2000.',
-    image: '/images/projects/tanque_industrial_master.jpg',
+    id: '2',
+    category: 'INSPECCIÓN Y DIAGNÓSTICO',
+    title: 'Consultoría Técnica, Patología y Estudios de Campo',
+    description: 'Peritajes forenses de estructuras, evaluación de patologías en concreto y acero (AIS-410), levantamientos topográficos, coordinación de estudios geotécnicos e interventoría técnica para proyectos civiles e industriales.',
+    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800',
     images: [
-      '/images/projects/tanque_industrial_master.jpg',
-      '/images/projects/tanque_industrial_vitrificado.jpg',
-      '/images/projects/tanque_industrial_montaje.jpg'
+      'https://i.imgur.com/AoBxnOX.jpeg',
+      'https://i.imgur.com/Y4aW5ud.jpeg',
+      'https://i.imgur.com/yF6bs24.jpeg',
+      'https://i.imgur.com/taxhIth.jpeg'
     ],
+    route: '/servicios/consultoria-patologia-topografia',
     features: [
-      'Tanques Pernados y Vitrificados',
-      'Normativa AWWA D103 y NFPA 22',
-      'Capacidades de 4 a 4.000 m³',
-      'Calculo Estructural de Cimentacion'
+      'Patología Estructural Forense',
+      'Inspección e Interventoría Técnica',
+      'Levantamientos Topográficos',
+      'Estudios de Viabilidad Predial'
     ],
     detailedFeatures: [
-      { title: "Tanques Pernados (AWWA D103)", desc: "Sistemas modulares en acero galvanizado en caliente con geomembrana interna para agua potable y redes contra incendio." },
-      { title: "Tanques Vitrificados", desc: "Acero fusionado con vidrio a 750°C para resistencia quimica extrema, fluidos corrosivos y maxima vida util." },
-      { title: "Ingenieria de Cimentacion NSR-10", desc: "Diseño estructural de losa de fondo y anillo perimetral de concreto reforzado con verificacion geotecnica." },
-      { title: "Suministro y Montaje Integral", desc: "Provision de componentes certificados, escaleras marinas con linea de vida, domo geodesico y pruebas de estanqueidad." }
+      { title: "Patología y Diagnóstico", desc: "Inspección de fisuras, asentamientos diferenciales, carbonatación y capacidad residual de carga." },
+      { title: "Coordinación Geotécnica", desc: "Sondeos, capacidad portante del suelo y recomendaciones para cimentación segura." },
+      { title: "Soporte de Legalización", desc: "Levantamientos arquitectónicos/estructurales y conceptos técnicos para reconocimiento de obra." }
     ],
-    icon: 'water_drop'
+    icon: 'architecture'
+  },
+  {
+    id: '5',
+    category: 'MANTENIMIENTO INSTITUCIONAL',
+    title: 'Mantenimiento y Gestión de Propiedad Horizontal',
+    description: 'Soluciones integrales de mantenimiento preventivo y correctivo para conjuntos residenciales, edificios comerciales e institucionales: restauración de fachadas, impermeabilización de cubiertas, redes hidrosanitarias y adecuaciones.',
+    image: 'https://i.imgur.com/uWQ2lnV.jpeg',
+    images: [
+      'https://i.imgur.com/uWQ2lnV.jpeg',
+      'https://i.imgur.com/VQds1N0.jpeg',
+      'https://i.imgur.com/sv5JNpt.jpeg',
+      'https://i.imgur.com/VzAhdFh.jpeg'
+    ],
+    route: '/servicios/propiedad-horizontal',
+    features: [
+      'Mantenimiento de Fachadas',
+      'Impermeabilización Certificada',
+      'Mantenimiento Hidrosanitario',
+      'Obras Civiles en Zonas Comunes'
+    ],
+    detailedFeatures: [
+      { title: "Restauración de Fachadas", desc: "Lavado técnico, sellado de juntas, pintura exterior y trabajo seguro en alturas." },
+      { title: "Impermeabilización de Cubiertas", desc: "Sistemas líquidos, mantos y drenajes garantizados para terrazas y losas expuestas." },
+      { title: "Zonas Comunes y Porterías", desc: "Remodelación de accesos, pavimentos peatonales, paisajismo y sistemas hidráulicos." }
+    ],
+    icon: 'apartment'
+  },
+  {
+    id: '12',
+    category: 'ELECTRÓNICA, PYTHON & SQL',
+    title: 'Ingeniería Electrónica, Automatización, Python y SQL',
+    description: 'Soluciones integradas de electrónica, instrumentación industrial, telemetría IoT y desarrollo de software con Python y bases de datos SQL. Unimos hardware de monitoreo y control con backend robusto, APIs, automatización de datos e interfaces web.',
+    image: '/images/services/electronica_python_sql_konte.jpg',
+    images: [
+      '/images/services/electronica_python_sql_konte.jpg',
+      '/images/projects/cad_to_bim_clear_composite.jpg'
+    ],
+    route: '/servicios/electronica-python-sql',
+    features: [
+      'Ingeniería Electrónica, Sensores e IoT',
+      'Desarrollo de Aplicaciones en Python',
+      'Bases de Datos SQL y Pipelines ETL',
+      'Telemetría, Control y Tableros en Tiempo Real'
+    ],
+    detailedFeatures: [
+      { title: "Electrónica, Telemetría e IoT", desc: "Integración de sensores, microcontroladores, instrumentación de campo, control automático y monitoreo remoto." },
+      { title: "Programación Python Profesional", desc: "Motores de cálculo, APIs REST (FastAPI/Streamlit), scraping técnico, ETL y automatización documental PDF/Excel." },
+      { title: "Bases de Datos SQL", desc: "Arquitectura relacional en PostgreSQL, SQL Server, MySQL y Supabase con consultas optimizadas y trazabilidad." },
+      { title: "Hardware + Software + Ingeniería", desc: "Sistemas a medida para monitoreo de tanques, estaciones EDS, inventarios técnicos e industria." }
+    ],
+    icon: 'memory'
+  },
+  {
+    id: '7',
+    category: 'TRANSFORMACIÓN DIGITAL & IA',
+    title: 'Software Python, SQL, OpenBIM e Inteligencia Artificial',
+    description: 'Avances tecnológicos e ingeniería de software empresarial: ecosistema StructoPro (73 módulos y 28 motores SSOT LOD 400), conversión CAD a IFC4, análisis OpenSeesPy, bases de datos SQL, automatización Python, desarrollo web React e IA aplicada.',
+    image: '/images/projects/cad_to_bim_clear_composite.jpg',
+    images: [
+      '/images/projects/cad_to_bim_clear_composite.jpg',
+      '/images/services/electronica_python_sql_konte.jpg',
+      '/images/projects/structopro_oficinas_lod400.jpg'
+    ],
+    route: '/servicios/tecnologia',
+    features: [
+      'Automatización Python y SQL / ETL',
+      'CAD 2D a OpenBIM IFC4 LOD 400',
+      'Integración de IA Gemini y ERP Civil',
+      'Desarrollo Web Full-Stack React + TS'
+    ],
+    detailedFeatures: [
+      { title: "Python, ETL & Bases de Datos SQL", desc: "Pipelines automatizados para procesar PDFs, planos DXF, SQL relacional y reportes corporativos." },
+      { title: "Ecosistema StructoPro OpenBIM", desc: "73 módulos y 28 paquetes desacoplados con OpenSeesPy, despiece LOD 400 y exportación nativa IFC4." },
+      { title: "CAD a OpenBIM (IFC4)", desc: "Conversión algorítmica de planimetría DWG/DXF en modelos 3D georreferenciados MAGNA-SIRGAS." },
+      { title: "Web Full-Stack e IA Aplicada", desc: "Plataformas React + TypeScript, bitácoras asistidas por IA y tableros ejecutivos EVM." }
+    ],
+    icon: 'terminal'
+  },
+  {
+    id: '8',
+    category: 'SOFTWARE SAAS OPENBIM',
+    title: 'StructoPro — Suite de Cálculo Estructural LOD 400',
+    description: 'Plataforma web SaaS de cálculo y diseño sismorresistente bajo 14 normativas internacionales (NSR-10, ACI 318, CCP-14, Eurocódigo). Genera planos DXF R2018, modelos IFC4 nativos, memorias DOCX/PDF y presupuestos APU Nivel 4 desde el navegador.',
+    image: '/images/structopro/banner_structopro_cinematico.png',
+    images: [
+      '/images/structopro/banner_structopro_cinematico.png',
+      '/images/structopro/aac42829-9bfb-4e5c-8b15-397f5c2ad8ac.jpg',
+      '/images/structopro/card_vigas_1779200176486.png',
+      '/images/structopro/card_zapatas_1779200406483.png',
+      '/images/structopro/card_columnas_completo_1779201147159.png',
+      '/images/structopro/card_presupuestos_1779200418044.png'
+    ],
+    route: '/servicios/structopro',
+    features: [
+      '73 Módulos Especializados en la Nube',
+      'Exportación OpenBIM IFC4 y DXF R2018',
+      'Memorias de Cálculo DOCX y PDF',
+      'Control ERP Civil y Presupuesto APU Nivel 4'
+    ],
+    detailedFeatures: [
+      { title: "StructoPro Engineering Suite", desc: "Plataforma SaaS en Python/Streamlit para cálculo estructural de edificios, cimentaciones, muros, puentes y canopies." },
+      { title: "Modelado OpenBIM LOD 400", desc: "Exportación nativa IFC4 con despiece real de varillas, ganchos 135 grados y pernos AISC." },
+      { title: "Suite ERP Civil", desc: "Control financiero, bitácora IA, inventarios SQL en Supabase y actas de obra en tiempo real." },
+      { title: "Documentación Automática", desc: "Memorias legales listas para curaduría con fórmulas, verificaciones D/C y cartilla de acero." }
+    ],
+    icon: 'laptop_chromebook'
   }
 ];
 

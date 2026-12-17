@@ -3,6 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { PROJECTS } from '../constants';
 import { ArrowLeft, MapPin, Calendar, Layout, ZoomIn, CheckCircle } from 'lucide-react';
 import SEO from '../components/SEO';
+import { getProjectSeoMeta } from '../seoRegistry';
 
 interface ProjectDetailProps {
   openLightbox: (index: number, images: string[]) => void;
@@ -34,10 +35,9 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({ openLightbox }) => {
     );
   }
 
-  // SEO Dinámico
-  const pageDescription = project.fullDescription || project.description || '';
-  const pageKeywords = project.seoKeywords || `${project.type}, ${project.location}, Construcción, Ingeniería`;
-  
+  // SEO Dinámico desde SSOT
+  const projectSeo = getProjectSeoMeta(project);
+
   // Mensaje personalizado para WhatsApp
   const waMessage = `Hola KONTE, estoy viendo el proyecto "${project.title}" en su sitio web y me gustaría cotizar un proyecto similar.`;
   const waLink = `https://wa.me/573227696769?text=${encodeURIComponent(waMessage)}`;
@@ -47,12 +47,14 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({ openLightbox }) => {
 
   return (
     <div className="animate-in fade-in duration-500 bg-white dark:bg-gray-900 min-h-screen text-gray-900 dark:text-gray-100 transition-colors duration-300">
-      {/* Meta Tags Dinámicas para Google */}
-      <SEO 
-        title={`${project.title} | Proyectos KONTE`}
-        description={pageDescription.substring(0, 160)}
-        keywords={pageKeywords}
-        image={project.image}
+      {/* Meta Tags y Schema.org Dinámicos para Google */}
+      <SEO
+        title={projectSeo.title}
+        description={projectSeo.description}
+        keywords={projectSeo.keywords}
+        image={projectSeo.image}
+        url={projectSeo.canonical}
+        jsonLd={projectSeo.jsonLd}
       />
 
       {/* Hero Section */}

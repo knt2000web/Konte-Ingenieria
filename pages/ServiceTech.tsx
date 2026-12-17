@@ -89,56 +89,56 @@ const ServiceTech: React.FC<ServiceTechProps> = ({ openLightbox }) => {
     {
       title: 'Desarrollo Web Profesional',
       icon: Globe,
-      desc: 'Diseño y desarrollo de sitios web corporativos, portales de seguimiento (SPAE / clientes) y plataformas web completas con React, TypeScript y optimización SEO real.',
-      items: ['Sitios web corporativos', 'Portales de clientes y trazabilidad', 'Aplicaciones web React + TS', 'SEO técnico y diseño responsive'],
+      desc: 'Diseño y desarrollo de sitios web corporativos, portales de seguimiento (SPAE / clientes) y plataformas web completas con React, TypeScript y optimización SEO técnica.',
+      items: ['Sitios web corporativos', 'Portales de clientes y trazabilidad', 'Aplicaciones web React + TS', 'SEO técnico y pre-renderizado'],
       color: 'from-blue-600 to-blue-700',
     },
     {
-      title: 'Ingeniería de Datos y ETL',
+      title: 'Electrónica, Sensores y Telemetría IoT',
+      icon: Cpu,
+      desc: 'Diseño e integración de soluciones electrónicas, instrumentación de campo, adquisición de señales, control industrial y monitoreo remoto conectado a la nube.',
+      items: ['Instrumentación y sensores IoT', 'Microcontroladores y telemetría', 'Automatización y control técnico', 'Monitoreo de obras y tanques'],
+      color: 'from-sky-600 to-blue-700',
+    },
+    {
+      title: 'Ingeniería de Datos y ETL en Python',
       icon: Database,
-      desc: 'Pipelines automatizados en Python para extraer, transformar y estructurar información técnica desde resoluciones PDF, planos, Excel, bases de datos y APIs.',
-      items: ['Pipelines ETL en Python', 'Extracción masiva de PDFs', 'Limpieza y auditoría de datos', 'Reportes ejecutivos automatizados'],
+      desc: 'Pipelines automatizados en Python para extraer, transformar y estructurar información técnica desde PDFs, planos, Excel, APIs y equipos en tiempo real.',
+      items: ['Pipelines ETL en Python', 'Extracción masiva de PDFs', 'APIs FastAPI y microservicios', 'Reportes ejecutivos automatizados'],
       color: 'from-emerald-600 to-teal-600',
     },
     {
       title: 'Bases de Datos y SQL',
       icon: Layers,
-      desc: 'Diseño, implementación y administración de bases de datos relacionales para inventarios de obra, catálogos APU, registros técnicos y trazabilidad normativa.',
+      desc: 'Diseño, optimización y administración de bases de datos relacionales PostgreSQL, SQL Server, MySQL y Supabase para inventarios, APUs y control empresarial.',
       items: ['Diseño de esquemas relacionales', 'Consultas SQL optimizadas', 'Migración y sincronización JWT', 'Control de integridad de datos'],
       color: 'from-indigo-600 to-blue-600',
     },
     {
-      title: 'Automatización con Python',
+      title: 'Automatización Científica con Python',
       icon: Terminal,
-      desc: 'Motores paramétricos personalizados para eliminar tareas manuales repetitivas: cálculo matricial, generación automática de planos DXF, archivos IFC y memorias PDF/Word.',
+      desc: 'Motores paramétricos personalizados para eliminar tareas manuales repetitivas: cálculo matricial, generación automática de planos DXF, archivos IFC4 y memorias PDF/Word.',
       items: ['Cálculos normativos automáticos', 'Generación DXF R2018 e IFC4', 'Compilación automática DOCX / PDF', 'Scripts de validación y calidad'],
       color: 'from-cyan-600 to-blue-600',
     },
     {
-      title: 'Integración de IA y Gemini',
+      title: 'Integración de IA y Dashboards',
       icon: Bot,
-      desc: 'Soluciones de inteligencia artificial aplicadas a ingeniería y gestión empresarial: bitácoras inteligentes de obra, asistentes técnicos y procesamiento documental.',
-      items: ['Bitácora de obra asistida por IA', 'Análisis documental inteligente', 'Asistentes técnicos especializados', 'Automatización de flujos y actas'],
+      desc: 'Inteligencia artificial aplicada, visores 3D WebGL LOD 400 y tableros financieros EVM con Curva S conectados directamente a bases de datos SQL.',
+      items: ['Bitácora e IA con modelos Gemini', 'Tableros KPI, EVM y Curva S', 'Visores 3D WebGL interactivos', 'Análisis documental inteligente'],
       color: 'from-purple-600 to-indigo-600',
-    },
-    {
-      title: 'Visualización 3D y Dashboards',
-      icon: BarChart3,
-      desc: 'Creación de visores 3D interactivos WebGL (Plotly / Mol*), tableros financieros EVM con Curva S y visualización de KPIs para decisiones basadas en datos.',
-      items: ['Visores 3D WebGL LOD 400', 'Tableros financieros EVM y Curva S', 'Visualización de KPIs de obra', 'Post-procesado estructural gráfico'],
-      color: 'from-teal-600 to-emerald-600',
     },
   ];
 
   const techStack = [
-    { name: 'Python & OpenSeesPy', desc: 'Motores Estructurales', icon: Terminal },
+    { name: 'Electrónica & IoT', desc: 'Sensores · Telemetría · Control', icon: Cpu },
+    { name: 'Python & FastAPI', desc: 'APIs · OpenSeesPy · ETL', icon: Terminal },
+    { name: 'SQL & PostgreSQL', desc: 'Modelado · Consultas · Supabase', icon: Database },
     { name: 'OpenBIM / ifcopenshell', desc: 'IFC4 · LOD 400', icon: Box },
     { name: 'ezdxf & ReportLab', desc: 'DXF R2018 · PDF / DOCX', icon: FileText },
     { name: 'React & TypeScript', desc: 'Web & Portales SaaS', icon: Code },
-    { name: 'SQL & Pipelines ETL', desc: 'Bases de Datos y APIs', icon: Database },
     { name: 'Plotly WebGL 3D', desc: 'Rayos X y Modos SAP', icon: BarChart3 },
     { name: 'IA / Modelos Gemini', desc: 'Bitácora y Análisis', icon: BrainCircuit },
-    { name: 'Pytest & Calidad AST', desc: '+820 Pruebas Activas', icon: Cpu },
   ];
 
   return (
@@ -204,6 +204,13 @@ const ServiceTech: React.FC<ServiceTechProps> = ({ openLightbox }) => {
                   Todo el desarrollo tecnológico que implementamos para nuestros clientes nace de herramientas probadas en proyectos reales: desde el ecosistema <strong>StructoPro</strong> con 73 módulos en operación, hasta motores automáticos que reducen hasta en un <strong>90%</strong> los tiempos de cálculo, dibujo de planos DXF y estructuración de memorias técnicas.
                 </p>
                 <div className="flex flex-wrap gap-3">
+                  <button
+                    onClick={() => navigate('/servicios/electronica-python-sql')}
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-600 hover:bg-cyan-700 text-white text-sm font-bold rounded-xl transition-all shadow-md"
+                  >
+                    <span>Servicios de Electrónica, Python y SQL</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </button>
                   <button
                     onClick={() => navigate('/servicios/structopro')}
                     className="inline-flex items-center gap-2 px-6 py-3 bg-primary hover:bg-secondary dark:bg-blue-600 dark:hover:bg-blue-700 text-white text-sm font-bold rounded-xl transition-all shadow-md"

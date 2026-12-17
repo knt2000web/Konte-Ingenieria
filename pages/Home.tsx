@@ -23,6 +23,7 @@ const SCROLL_IMAGES = [
   '/images/projects/tanque_industrial_master.jpg',
   '/images/projects/puente_bailey_blender_rio.jpg',
   '/images/projects/cad_to_bim_carriles_lod400.jpg',
+  '/images/services/electronica_python_sql_konte.jpg',
   '/images/projects/carcamo_cubierta_duitama_panoramica.jpg',
   '/images/projects/carcamo_cubierta_duitama_rayosx_lod400.jpg'
 ];
@@ -40,6 +41,7 @@ const SCROLL_LABELS = [
   'Tanques de Almacenamiento AWWA D103',
   'Modelo 3D Puente Bailey Doble-Doble sobre Río (CCP-14)',
   'Pavimentos Multicapa y Accesos Viales 5D',
+  'Ingeniería Electrónica, Telemetría IoT, Python y SQL',
   'Cárcamos Estancos y Cubierta Cantilever 8.50 m (Duitama)',
   'Auditoría Estructural OpenBIM LOD 400 Cárcamos Duitama'
 ];
@@ -425,11 +427,19 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
                 </p>
                 
                 {/* Pilares técnicos destacados */}
-                <div className="flex flex-wrap gap-2.5 mb-8 text-xs text-gray-300">
-                  <span className="px-3 py-1.5 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 font-medium">Norma NSR-10 (Títulos A, B, C, H)</span>
-                  <span className="px-3 py-1.5 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 font-medium">OpenBIM IFC LOD 400</span>
-                  <span className="px-3 py-1.5 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 font-medium">Tanques Industriales AWWA / NFPA</span>
-                  <span className="px-3 py-1.5 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 font-medium">Diseño Viales & Contención</span>
+                <div className="flex flex-wrap gap-2.5 mb-8 text-xs text-gray-300" onClick={(e) => e.stopPropagation()}>
+                  <Link to="/servicios/diseno-estructural-nsr-10" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
+                    Norma NSR-10 & Licencias
+                  </Link>
+                  <Link to="/servicios/structopro" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
+                    OpenBIM IFC LOD 400
+                  </Link>
+                  <Link to="/servicios/puentes-bailey-obras-viales" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
+                    Puentes, EDS & Tanques AWWA
+                  </Link>
+                  <Link to="/servicios/electronica-python-sql" className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-primary/80 backdrop-blur-md border border-white/15 font-medium transition-colors">
+                    Electrónica, Python & SQL
+                  </Link>
                 </div>
 
                 <div className="flex flex-col sm:flex-row flex-wrap gap-4 mb-4" onClick={(e) => e.stopPropagation()}>
@@ -765,7 +775,7 @@ const Home: React.FC<HomeProps> = ({ openLightbox }) => {
 
           {/* Proyecto 5: Tanques de Almacenamiento */}
           <div 
-            onClick={() => navigate('/servicios')}
+            onClick={() => navigate('/servicios/tanques-almacenamiento-industrial')}
             className="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700 flex flex-col cursor-pointer"
           >
             <div className="relative h-52 overflow-hidden">
